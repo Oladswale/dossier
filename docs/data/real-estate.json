@@ -1,8 +1,38 @@
 {
   "category": "real-estate",
-  "updated": "2026-11-28T14:37:15.055254+00:00",
+  "updated": "2026-11-28T23:01:00.917399+00:00",
   "count": 150,
   "items": [
+    {
+      "id": "e1048d83dc85e55a",
+      "title": "Chip and Joanna Gaines Reflect on ‘Drowning in Debt’ Early in Their Careers—And Why They’re Glad They Didn’t Find Major Success Until Later",
+      "link": "https://www.realtor.com/news/reality-tv/chip-joanna-gaines-debt-before-successful-career/",
+      "source": "Realtor.com News",
+      "category": "real-estate",
+      "summary": "The Magnolia co-founders opened up about the risky real estate investment that almost ruined their business.",
+      "published": "2026-11-28T18:32:00+00:00",
+      "fetched": "2026-11-28T23:01:00.916835+00:00"
+    },
+    {
+      "id": "68e1ea679f7c20d6",
+      "title": "A $535K Lake Superior Property Comes With Two Homes—and Four Rented-Out Teepees",
+      "link": "https://www.realtor.com/news/unique-homes/marquette-michigan-lake-superior-waterfront-property-teepees/",
+      "source": "Realtor.com News",
+      "category": "real-estate",
+      "summary": "A $535,000 Lake Superior waterfront property in Marquette, MI features two homes, private beach access, and four rented-out teepees.",
+      "published": "2026-11-28T17:01:00+00:00",
+      "fetched": "2026-11-28T23:01:00.916864+00:00"
+    },
+    {
+      "id": "4d6a4da675dc2a1f",
+      "title": "The World’s Lowest-Priced Frank Lloyd Wright Home Is Listed for $975K—Complete With Original Furniture and a Fireplace Designed for Goldfish",
+      "link": "https://www.realtor.com/news/unique-homes/frank-lloyd-wright-eric-v-brown-house-kalamazoo-michigan/",
+      "source": "Realtor.com News",
+      "category": "real-estate",
+      "summary": "Frank Lloyd Wright’s 1951 Eric V. Brown House in Kalamazoo, Mi, is listed for $975,000, complete with original furniture and lake views.",
+      "published": "2026-11-28T15:30:00+00:00",
+      "fetched": "2026-11-28T23:01:00.916892+00:00"
+    },
     {
       "id": "0b4184ca405178fb",
       "title": "EXCLUSIVE: This Miami Condo Tower Will Offer a Concierge That Can Find a Sitter, Stock Your Fridge, and Arrange Dinner for You",
@@ -1472,36 +1502,6 @@
       "summary": "Dengane Omari Jack lived in the Flatbush Avenue apartment building that collapsed last week, killing eight people and wounding 18 more.",
       "published": "2026-11-18T22:42:41+00:00",
       "fetched": "2026-11-18T23:38:25.241540+00:00"
-    },
-    {
-      "id": "375135d08414f255",
-      "title": "Florida Homes Are Flooding in the Dry Season—and Too Many Owners Are Unprepared",
-      "link": "https://www.realtor.com/news/trends/flash-flooding-florida-miami-broward-county-safety-tips/",
-      "source": "Realtor.com News",
-      "category": "real-estate",
-      "summary": "Florida flooding isn't just for hurricane season. Heavy dry-season rains threaten inland homes, making flood insurance reviews crucial.",
-      "published": "2026-11-18T22:35:11+00:00",
-      "fetched": "2026-11-18T23:38:25.241579+00:00"
-    },
-    {
-      "id": "2ebf5406b4a5dd1e",
-      "title": "Kris Jenner Turns Her $20 Million California Mansion Into a Holiday Spectacle With a ‘Magical’ Christmas Light Display",
-      "link": "https://www.realtor.com/news/celebrity-real-estate/kris-jenner-california-mansion-holiday-decorations-transformation/",
-      "source": "Realtor.com News",
-      "category": "real-estate",
-      "summary": "The reality star shared a look at the decorations in a video posted to Instagram on Nov. 13, giving followers a view of the home’s exterior.",
-      "published": "2026-11-18T22:09:55+00:00",
-      "fetched": "2026-11-18T23:38:25.241617+00:00"
-    },
-    {
-      "id": "d6f24aa41f8b0be0",
-      "title": "In Portland, OR, Entry-Level Buyers Suddenly Have More Options",
-      "link": "https://www.realtor.com/advice/hyperlocal/portland-or-starter-home-availability/",
-      "source": "Realtor.com News",
-      "category": "real-estate",
-      "summary": "In the West Coast, most locales are struggling to have enough entry-level inventory for buyers. But things are improving in Portland.",
-      "published": "2026-11-18T21:51:35+00:00",
-      "fetched": "2026-11-18T23:38:25.241645+00:00"
     }
   ]
 }
