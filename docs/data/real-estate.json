@@ -1,8 +1,18 @@
 {
   "category": "real-estate",
-  "updated": "2026-11-29T04:07:07.927344+00:00",
+  "updated": "2026-11-29T14:37:58.393862+00:00",
   "count": 150,
   "items": [
+    {
+      "id": "400a1c608e43dfb2",
+      "title": "How a Former Industrial Neighborhood Became the Hottest Apartment Hub in America",
+      "link": "https://www.realtor.com/news/trends/brooklyn-new-york-apartment-boom-metro-2026/",
+      "source": "Realtor.com News",
+      "category": "real-estate",
+      "summary": "Driven by Brooklyn’s building surge, the New York City metro leads the U.S. in new apartment construction amid record rents.",
+      "published": "2026-11-29T13:01:00+00:00",
+      "fetched": "2026-11-29T14:37:58.393396+00:00"
+    },
     {
       "id": "e1048d83dc85e55a",
       "title": "Chip and Joanna Gaines Reflect on ‘Drowning in Debt’ Early in Their Careers—And Why They’re Glad They Didn’t Find Major Success Until Later",
@@ -1492,16 +1502,6 @@
       "summary": "A West Virginia state auditor has been indicted for his role in an alleged scheme to steal nine properties to benefit his friend.",
       "published": "2026-11-18T23:35:08+00:00",
       "fetched": "2026-11-19T04:41:15.068527+00:00"
-    },
-    {
-      "id": "fbdcf247304bc7fb",
-      "title": "Resident of Collapsed Brooklyn Building Sues for Negligence After Losing $100K Record Collection",
-      "link": "https://www.realtor.com/news/real-estate-news/brooklyn-building-collapse-lawsuit-olufemi-falade/",
-      "source": "Realtor.com News",
-      "category": "real-estate",
-      "summary": "Dengane Omari Jack lived in the Flatbush Avenue apartment building that collapsed last week, killing eight people and wounding 18 more.",
-      "published": "2026-11-18T22:42:41+00:00",
-      "fetched": "2026-11-18T23:38:25.241540+00:00"
     }
   ]
 }
