@@ -1,8 +1,38 @@
 {
   "category": "real-estate",
-  "updated": "2026-11-29T14:37:58.393862+00:00",
+  "updated": "2026-11-29T23:24:14.545260+00:00",
   "count": 150,
   "items": [
+    {
+      "id": "dfef7e5ca45b2524",
+      "title": "The NYC Loft Where ‘I Love NY’ Designer Milton Glaser Lived Lists for $3.995M—See Inside",
+      "link": "https://www.realtor.com/news/unique-homes/milton-glaser-i-love-ny-chelsea-loft-for-sale/",
+      "source": "Realtor.com News",
+      "category": "real-estate",
+      "summary": "Step inside the $3.995M Chelsea loft where late ‘I Love NY’ graphic designer Milton Glaser lived, featuring Empire State Building views.",
+      "published": "2026-11-29T17:02:00+00:00",
+      "fetched": "2026-11-29T23:24:14.544695+00:00"
+    },
+    {
+      "id": "422252787036f70d",
+      "title": "Palm Island’s Most Expensive Listing Returns at $185.5 Million With Plans for a 30,000-Square-Foot Waterfront Estate",
+      "link": "https://www.realtor.com/news/unique-homes/185-million-miami-beach-palm-island-compound-mega-mansion/",
+      "source": "Realtor.com News",
+      "category": "real-estate",
+      "summary": "Palm Island’s priciest listing returns at $185.5M—with plans to bulldoze three Miami Beach mansions for a 30,000-square-foot mega-estate.",
+      "published": "2026-11-29T16:01:00+00:00",
+      "fetched": "2026-11-29T23:24:14.544735+00:00"
+    },
+    {
+      "id": "ec33a119c1f45370",
+      "title": "Inside the $375K Converted Minnesota Church Earning $25K a Year as a Rental—Complete With a Bed on the Altar",
+      "link": "https://www.realtor.com/news/unique-homes/375k-converted-minnesota-church-altar-bed-rental-income/",
+      "source": "Realtor.com News",
+      "category": "real-estate",
+      "summary": "Tour the $375,000 converted Minnesota church turning heads with its bed on the altar, open bathtub, and $25,000 in annual rental potential.",
+      "published": "2026-11-29T15:30:00+00:00",
+      "fetched": "2026-11-29T23:24:14.544769+00:00"
+    },
     {
       "id": "400a1c608e43dfb2",
       "title": "How a Former Industrial Neighborhood Became the Hottest Apartment Hub in America",
@@ -1472,36 +1502,6 @@
       "summary": "Some of the investors financing an AI revolution also stand to profit from a housing market where homeownership is slipping out of reach.",
       "published": "2026-11-19T09:46:00+00:00",
       "fetched": "2026-11-19T14:45:54.038603+00:00"
-    },
-    {
-      "id": "13bc5ecb4e36049d",
-      "title": "You Can Order Room Service From This $29.5 Million Full-Floor Ritz-Carlton Residence on Central Park South",
-      "link": "https://www.realtor.com/news/unique-homes/new-york-city-luxury-condominium-ritz-carlton-for-sale/",
-      "source": "Realtor.com News",
-      "category": "real-estate",
-      "summary": "Spanning an entire floor of the iconic building, this luxury residence offers gorgeous views of Central Park and even has room service.",
-      "published": "2026-11-19T09:32:00+00:00",
-      "fetched": "2026-11-19T14:45:54.038632+00:00"
-    },
-    {
-      "id": "7bfc2a6dd6737557",
-      "title": "Inside Celebrity Chef Dook Chase’s Renovated New Orleans Home—and the Dream Kitchen He Calls His Sanctuary",
-      "link": "https://www.realtor.com/news/celebrity-real-estate/celebrity-chef-dook-chase-new-orleans-home-kitchen/",
-      "source": "Realtor.com News",
-      "category": "real-estate",
-      "summary": "Step inside celebrity chef Dook Chase’s renovated New Orleans home, and see the custom open-concept kitchen he calls his personal sanctuary.",
-      "published": "2026-11-19T09:17:00+00:00",
-      "fetched": "2026-11-19T14:45:54.038665+00:00"
-    },
-    {
-      "id": "5c1d2e9f455280ac",
-      "title": "West Virginia Official Accused of Stealing 9 Properties for Friend With Ties to His Used Car Dealership",
-      "link": "https://www.realtor.com/news/trends/west-virginia-auditor-mark-hunt-indicted-property-theft-scheme/",
-      "source": "Realtor.com News",
-      "category": "real-estate",
-      "summary": "A West Virginia state auditor has been indicted for his role in an alleged scheme to steal nine properties to benefit his friend.",
-      "published": "2026-11-18T23:35:08+00:00",
-      "fetched": "2026-11-19T04:41:15.068527+00:00"
     }
   ]
 }
