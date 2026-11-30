@@ -1,8 +1,18 @@
 {
   "category": "finance",
-  "updated": "2026-11-29T23:23:59.799316+00:00",
+  "updated": "2026-11-30T04:40:54.786125+00:00",
   "count": 150,
   "items": [
+    {
+      "id": "4a9e7807eaade92f",
+      "title": "I hate that Jensen Huang is back at Nvidia, but I love what it’s done for my 401(k). Am I a hypocrite?",
+      "link": "https://www.marketwatch.com/story/i-hate-that-jensen-huang-is-back-at-nvidia-but-i-love-what-its-done-for-my-401-k-am-i-a-hypocrite-f63c0303?mod=mw_rss_topstories",
+      "source": "MarketWatch Top Stories",
+      "category": "finance",
+      "summary": "Doing nothing and maintaining an even temperament is often the work of gods.",
+      "published": "2026-11-29T19:00:00+00:00",
+      "fetched": "2026-11-30T04:40:53.140433+00:00"
+    },
     {
       "id": "87646cb858ec9e66",
       "title": "Emzor offers 22% yield on N10 billion commercial paper",
@@ -1492,16 +1502,6 @@
       "summary": "The Federal Government has begun a N1.45 trillion modernisation and upgrade of the Lagos Port Complex, Apapa, and Tin Can Island Port, in a project expected to generate at least 20,000 direct and indirect jobs. The post FG kicks off N1.45 trillion rehabilitation of Apapa, Tin Can ports appeared first on Nairametrics .",
       "published": "2026-11-26T06:51:42+00:00",
       "fetched": "2026-11-26T15:52:43.957867+00:00"
-    },
-    {
-      "id": "f94770a5bdbc1680",
-      "title": "👨🏿‍🚀TechCabal Daily – A house breach",
-      "link": "https://techcabal.com/2026/11/26/%f0%9f%91%a8%f0%9f%8f%bf%f0%9f%9a%80techcabal-daily-a-house-breach/",
-      "source": "TechCabal",
-      "category": "finance",
-      "summary": "In today's news: SA Home Loans hit by data breach Dangote refinery to list on NGX Raenest secures six US licences WorldRemit founder launches Odola",
-      "published": "2026-11-26T06:39:43+00:00",
-      "fetched": "2026-11-26T15:52:45.199862+00:00"
     }
   ]
 }
