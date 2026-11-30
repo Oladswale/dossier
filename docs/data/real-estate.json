@@ -1,8 +1,98 @@
 {
   "category": "real-estate",
-  "updated": "2026-11-30T04:41:10.569192+00:00",
+  "updated": "2026-11-30T17:31:58.718197+00:00",
   "count": 150,
   "items": [
+    {
+      "id": "4789b2cc67f87011",
+      "title": "Melania Trump Brings ‘America in Bloom’ to the White House for Christmas—With 56 Trees and a Gingerbread Beehive",
+      "link": "https://www.realtor.com/news/celebrity-real-estate/melania-trump-christmas-theme-america-in-bloom-white-house/",
+      "source": "Realtor.com News",
+      "category": "real-estate",
+      "summary": "Melania is no stranger to decorating the pad, having decked the halls five times throughout President Donald Trump's time in office.",
+      "published": "2026-11-30T16:45:54+00:00",
+      "fetched": "2026-11-30T17:31:58.717526+00:00"
+    },
+    {
+      "id": "a6bbbcd36a813869",
+      "title": "Elon Musk and Shivon Zilis Appear to Rekindle Romance—Months After Rumors She’d Moved Out of His $35 Million Austin Compound",
+      "link": "https://www.realtor.com/news/celebrity-real-estate/elon-musk-shivon-zilis-break-up-move-out-of-austin-home/",
+      "source": "Realtor.com News",
+      "category": "real-estate",
+      "summary": "Zilis previously revealed the breakup in an emotional post shared on X on Oct. 2, claiming that the end of their relationship came suddenly.",
+      "published": "2026-11-30T14:55:00+00:00",
+      "fetched": "2026-11-30T17:31:58.717566+00:00"
+    },
+    {
+      "id": "ec49cba1ba37c0f1",
+      "title": "Inside Dakota Johnson’s Hidden Hills Hideaway With Deep Hollywood Roots",
+      "link": "https://www.realtor.com/news/celebrity-real-estate/dakota-johnson-hidden-hills-home-interior-design/",
+      "source": "Realtor.com News",
+      "category": "real-estate",
+      "summary": "The actress, who recently starred in Taylor Swift's newest music video, opened up about the interior design details of her new home.",
+      "published": "2026-11-30T14:03:00+00:00",
+      "fetched": "2026-11-30T17:31:58.717593+00:00"
+    },
+    {
+      "id": "54bf370d9aa522b7",
+      "title": "The Home Equity Tax Trap: Outdated Capital Gains Rules Keep 600,000 Homes Off the Market Each Year, Study Finds",
+      "link": "https://www.realtor.com/news/real-estate-news/capital-gains-tax-study-keeps-600k-homes-off-the-market-nar-study-2026/",
+      "source": "Realtor.com News",
+      "category": "real-estate",
+      "summary": "Outdated capital gains thresholds could hit about 1 in 3 homeowners with a massive home equity tax—and it's locking up supply.",
+      "published": "2026-11-30T14:00:00+00:00",
+      "fetched": "2026-11-30T17:31:58.717622+00:00"
+    },
+    {
+      "id": "b95053a8b6085893",
+      "title": "Beach Boys Star Mike Love Fought to Protect His $43 Million Lake Tahoe Estate—Just One Month Before His Death at Malibu Home",
+      "link": "https://www.realtor.com/news/celebrity-real-estate/beach-boys-mike-love-lake-tahoe-estate-expansion-protection-developers/",
+      "source": "Realtor.com News",
+      "category": "real-estate",
+      "summary": "The 85-year-old musician took several steps to protect the dwelling and the surrounding forest and wildlife before he died.",
+      "published": "2026-11-30T13:19:00+00:00",
+      "fetched": "2026-11-30T17:31:58.717648+00:00"
+    },
+    {
+      "id": "96de2a3cc051953f",
+      "title": "This One Property Pays Us $100K+/Year in Rent (with One Big Catch)",
+      "link": "https://www.biggerpockets.com/blog/rookie-803",
+      "source": "BiggerPockets Blog",
+      "category": "real-estate",
+      "summary": "What if your next rental property is the one you’re already living in? Renting out your own home, even for just part of the year, could cover your mortgage, boost [ ]",
+      "published": "2026-11-30T12:00:28+00:00",
+      "fetched": "2026-11-30T17:31:58.445360+00:00"
+    },
+    {
+      "id": "bc7518e18a48d1eb",
+      "title": "She Quit Her Job (and Started a Family) with Just 5 Small Multifamily Rentals",
+      "link": "https://www.biggerpockets.com/blog/real-estate-1363",
+      "source": "BiggerPockets Blog",
+      "category": "real-estate",
+      "summary": "Violeta Sandoval never set out to become a real estate investor. She just wanted her own home, and getting a roommate to offset the mortgage seemed like a pretty sweet [ ]",
+      "published": "2026-11-30T12:00:13+00:00",
+      "fetched": "2026-11-30T17:31:58.445398+00:00"
+    },
+    {
+      "id": "558467522e8292a3",
+      "title": "Jeff Bezos Has a Solution to America’s Housing Crisis. Can Corporate America Help Deliver It?",
+      "link": "https://www.realtor.com/news/trends/jeff-bezos-housing-crisis-solution/",
+      "source": "Realtor.com News",
+      "category": "real-estate",
+      "summary": "Corporate America is committing billions to housing affordability, but getting more homes built may hinge on decisions made at city hall.",
+      "published": "2026-11-30T10:00:00+00:00",
+      "fetched": "2026-11-30T17:31:58.717673+00:00"
+    },
+    {
+      "id": "d6a1767846603919",
+      "title": "Retired and Own a Home? Your Year-End Required Withdrawals Could Make or Break Your Finances",
+      "link": "https://www.realtor.com/advice/finance/required-minimum-distribution-year-end-mistake/",
+      "source": "Realtor.com News",
+      "category": "real-estate",
+      "summary": "As the end of the year approaches, retirees need to take stock of their required minimum distributions—or face the IRS.",
+      "published": "2026-11-30T09:48:00+00:00",
+      "fetched": "2026-11-30T17:31:58.717698+00:00"
+    },
     {
       "id": "dfef7e5ca45b2524",
       "title": "The NYC Loft Where ‘I Love NY’ Designer Milton Glaser Lived Lists for $3.995M—See Inside",
@@ -1412,96 +1502,6 @@
       "summary": "The reality star-turned Broadway actress has purchased a newly renovated New York City home with boyfriend Daniel Wai.",
       "published": "2026-11-19T17:05:17+00:00",
       "fetched": "2026-11-19T23:56:46.575023+00:00"
-    },
-    {
-      "id": "457238675ec3f206",
-      "title": "Mortgage Rates Surge Again as Stubborn Inflation Ends Brief Reprieve",
-      "link": "https://www.realtor.com/news/trends/mortgage-rates-this-week-november-19-2026/",
-      "source": "Realtor.com News",
-      "category": "real-estate",
-      "summary": "The average rate on 30-year fixed mortgages climbed to 7.28% for the week ending Nov. 19, reversing a four-week downward trend.",
-      "published": "2026-11-19T17:00:00+00:00",
-      "fetched": "2026-11-19T23:56:46.575050+00:00"
-    },
-    {
-      "id": "05a38d1a0b9c22ab",
-      "title": "Damaged Building Next to Brooklyn Collapse Scene Will Be Demolished",
-      "link": "https://www.realtor.com/news/real-estate-news/brooklyn-building-collapse-demolition-order-1321-flatbush/",
-      "source": "Realtor.com News",
-      "category": "real-estate",
-      "summary": "Following last week's deadly Brooklyn building collapse, the Department of Buildings has ordered an adjacent property to be demolished.",
-      "published": "2026-11-19T16:38:43+00:00",
-      "fetched": "2026-11-19T23:56:46.575076+00:00"
-    },
-    {
-      "id": "f9727ac9365da35b",
-      "title": "‘Vanderpump Rules’ Star Jax Taylor Reveals Secret Cancer Battle—Inside the L.A. Home Where He’ll Recover",
-      "link": "https://www.realtor.com/news/reality-tv/jax-taylor-cancer-diagnosis-los-angeles-home/",
-      "source": "Realtor.com News",
-      "category": "real-estate",
-      "summary": "Taylor, 47, took to Instagram on Nov. 18, to share his diagnosis, explaining that the discovery came after he was hospitalized.",
-      "published": "2026-11-19T16:15:57+00:00",
-      "fetched": "2026-11-19T23:56:46.575104+00:00"
-    },
-    {
-      "id": "32cc2d770672067e",
-      "title": "Family Found Dead in Foreclosed Home Survived Months Longer Than Previously Thought",
-      "link": "https://www.realtor.com/news/trends/cash-family-foreclosed-home-bodies-connecticut/",
-      "source": "Realtor.com News",
-      "category": "real-estate",
-      "summary": "The Cash family was found dead in a foreclosed Connecticut property. They survived for months with little outside contact.",
-      "published": "2026-11-19T14:52:56+00:00",
-      "fetched": "2026-11-19T23:56:46.575129+00:00"
-    },
-    {
-      "id": "567a9946eadb7c02",
-      "title": "I Was Underpricing My Houston Rentals by $2,460/Year—A $20 Report Caught It",
-      "link": "https://www.biggerpockets.com/blog/i-was-underpricing-my-houston-rentals-by-2460-year-a-20-report-caught-it",
-      "source": "BiggerPockets Blog",
-      "category": "real-estate",
-      "summary": "I own three new-construction rentals in the Houston area. The tenants are good, and until recently my pricing method was one I d be embarrassed to explain at a BiggerPockets meetup: [ ]",
-      "published": "2026-11-19T14:38:13+00:00",
-      "fetched": "2026-11-19T23:56:46.257401+00:00"
-    },
-    {
-      "id": "4b493af47119795b",
-      "title": "Police Race to Madison Beer and Justin Herbert’s Los Angeles Home After Burglary Report",
-      "link": "https://www.realtor.com/news/celebrity-real-estate/madison-beer-justin-herbert-california-home-burglary/",
-      "source": "Realtor.com News",
-      "category": "real-estate",
-      "summary": "The Los Angeles Police Department rushed to the sprawling property after receiving a call about a break-in.",
-      "published": "2026-11-19T14:28:12+00:00",
-      "fetched": "2026-11-19T14:45:54.038531+00:00"
-    },
-    {
-      "id": "231d061ab0079e0f",
-      "title": "If the Stock Market Crashes, What Happens to Real Estate?",
-      "link": "https://www.biggerpockets.com/blog/on-the-market-479",
-      "source": "BiggerPockets Blog",
-      "category": "real-estate",
-      "summary": "The stock market just had its worst month in years. The S P 500 is down 5% since its recent high, the Nasdaq is down 11%, and the AI bubble still [ ]",
-      "published": "2026-11-19T12:00:29+00:00",
-      "fetched": "2026-11-19T14:45:53.686276+00:00"
-    },
-    {
-      "id": "bed13e884350a5bb",
-      "title": "Anthropic’s Blockbuster IPO Set To Spark a New San Francisco Housing Frenzy: ‘Expect More All-Cash Offers’ and Bidding Wars",
-      "link": "https://www.realtor.com/news/trends/anthropic-ipo-bring-new-real-estate-gold-rush-san-francisco/",
-      "source": "Realtor.com News",
-      "category": "real-estate",
-      "summary": "The influx of new wealth has been compounded by a limited number of desirable homes, making the market fiercely competitive.",
-      "published": "2026-11-19T10:00:00+00:00",
-      "fetched": "2026-11-19T14:45:54.038572+00:00"
-    },
-    {
-      "id": "4c9299c22b496b3c",
-      "title": "Anthropic’s Backers Have Another Big Bet: Americans Staying Renters",
-      "link": "https://www.realtor.com/news/trends/anthropic-investors-private-equity-rental-housing/",
-      "source": "Realtor.com News",
-      "category": "real-estate",
-      "summary": "Some of the investors financing an AI revolution also stand to profit from a housing market where homeownership is slipping out of reach.",
-      "published": "2026-11-19T09:46:00+00:00",
-      "fetched": "2026-11-19T14:45:54.038603+00:00"
     }
   ]
 }
