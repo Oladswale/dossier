@@ -1,8 +1,208 @@
 {
   "category": "entertainment",
-  "updated": "2026-11-30T17:31:57.239893+00:00",
+  "updated": "2026-12-01T07:58:04.113620+00:00",
   "count": 150,
   "items": [
+    {
+      "id": "d73e5edf205e6b03",
+      "title": "Watch Busta Rhymes Showcase ‘This Woman,’ What We Got in Common’ on ‘Fallon’",
+      "link": "https://www.rollingstone.com/music/music-news/busta-rhymes-this-woman-what-we-got-in-common-fallon-1235666684/",
+      "source": "Rolling Stone",
+      "category": "entertainment",
+      "summary": "The rapper tapped Common and Jon Batiste for the lively performance",
+      "published": "2026-12-01T07:49:59+00:00",
+      "fetched": "2026-12-01T07:58:03.945993+00:00"
+    },
+    {
+      "id": "34468ef7d40cc423",
+      "title": "Raindance Film Festival Backs India’s Platoon One Horror Lab for New Screenwriters (EXCLUSIVE)",
+      "link": "https://variety.com/2026/film/news/raindance-india-platoon-one-horror-lab-1236961692/",
+      "source": "Variety",
+      "category": "entertainment",
+      "summary": "The U.K. s Raindance Film Festival has come on board as a supporter of the Platoon One Horror Lab, a three-month online screenwriting program from Mumbai-based Platoon One Films that will develop original horror scripts. The lab is the first genre-specific initiative from Platoon One, the independent outfit founded by Berlinale Talents alumnus Shiladitya Bora.",
+      "published": "2026-12-01T07:32:15+00:00",
+      "fetched": "2026-12-01T07:58:03.744252+00:00"
+    },
+    {
+      "id": "ca3bab95bfaa90bd",
+      "title": "Jon Stewart Critiques Jensen Huang and His Fellow ‘Lunatic’ Billionaire Tech CEOs",
+      "link": "https://www.rollingstone.com/tv-movies/tv-movie-news/jon-stewart-jensen-huang-billionaire-tech-ceos-daily-show-1235666679/",
+      "source": "Rolling Stone",
+      "category": "entertainment",
+      "summary": "The Daily Show host focused on the Nvidia CEO and the claim that the fate of humanity rests of AI dominance",
+      "published": "2026-12-01T07:29:15+00:00",
+      "fetched": "2026-12-01T07:58:03.946024+00:00"
+    },
+    {
+      "id": "05edaad6de8a1353",
+      "title": "Matt Johnson Criticizes Christopher Nolan Movies for Being ‘Cold and Dead’: ‘They All Have No Soul’",
+      "link": "https://variety.com/2026/film/news/matt-johnson-criticizes-christopher-nolan-movies-cold-dead-1236961675/",
+      "source": "Variety",
+      "category": "entertainment",
+      "summary": "Christopher Nolan’s “The Odyssey” might be a frontrunner for this year’s best picture Oscar, but that isn’t stopping “Tony” director and “Nirvana the Show the Band” co-creator Matt Johnson from voicing his true feelings about the Greek epic — and Nolan’s films as a whole. In a new interview with Vulture, when asked how he [ ]",
+      "published": "2026-12-01T05:41:09+00:00",
+      "fetched": "2026-12-01T07:58:03.744300+00:00"
+    },
+    {
+      "id": "36a6744b6e9fd112",
+      "title": "‘The MAD World of Harvey Kurtzman’ Review: The Master of Irreverence Who Created Mad Magazine, the Graphic Novel and Little Annie Fanny",
+      "link": "https://variety.com/2026/film/reviews/the-mad-world-of-harvey-kurtzman-review-1236960952/",
+      "source": "Variety",
+      "category": "entertainment",
+      "summary": "\"The MAD World of Harvey Kurtzman\" colors in essential pop history. The documentary, which premiered recently at the DOC NYC Festival, presents Harvey Kurtzman as what he was: the visionary who almost singlehandedly transformed comic books from a universe of fantasy — superheroes, horror, suspense — into a world of satire that took off from the universe around us.",
+      "published": "2026-12-01T05:16:41+00:00",
+      "fetched": "2026-12-01T07:58:03.744341+00:00"
+    },
+    {
+      "id": "c46ade84f936d5c0",
+      "title": "Bob Iger Book Revelations: His Marvel Movie Critiques, David Lynch’s ‘Twin Peaks’ Resentment and More",
+      "link": "https://variety.com/2026/tv/news/bob-iger-book-reveals-employee-relationship-david-lynch-marvel-1236961121/",
+      "source": "Variety",
+      "category": "entertainment",
+      "summary": "A new book detailing Bob Iger s years at Disney including both his first and second rounds as CEO releases Tuesday from Wall Street Journal reporter Robbie Whelan and reveals some new anecdotes about Iger s years running the Mouse House. Titled The House of Mouse: Bob Iger and the War of Succession at Disney, [ ]",
+      "published": "2026-12-01T05:01:00+00:00",
+      "fetched": "2026-12-01T07:58:03.744374+00:00"
+    },
+    {
+      "id": "dfc4ee2b1f30db7a",
+      "title": "Jon Stewart Slams Jensen Huang’s Return to Nvidia: ‘Has the Fate of So Many Ever Rested on the Dicks of So Few?’",
+      "link": "https://variety.com/2026/tv/news/jon-stewart-jensen-huangs-nvidia-reinstatement-1236961641/",
+      "source": "Variety",
+      "category": "entertainment",
+      "summary": "Jon Stewart was back behind the desk of “The Daily Show” Monday night and ready to catch audiences up on everything they missed over his Thanksgiving break. First up was the rescheduled Macy’s Thanksgiving Day Parade, which moved from its typical Thursday to Saturday for the first time in its 100-year history. “The weather was [ ]",
+      "published": "2026-12-01T04:53:55+00:00",
+      "fetched": "2026-12-01T07:58:03.744412+00:00"
+    },
+    {
+      "id": "d51e4d78efd5051d",
+      "title": "Jon Landau Remembers U2’s Manager Paul McGuinness: ‘We Should Have Put Him in the Hall of Fame’",
+      "link": "https://www.rollingstone.com/music/music-news/u2-manager-paul-mcguinness-jon-landau-tribute-1235666659/",
+      "source": "Rolling Stone",
+      "category": "entertainment",
+      "summary": "Bruce Springsteen manager paid tribute to McGuinness, who died at age 75 on Monday",
+      "published": "2026-12-01T03:21:25+00:00",
+      "fetched": "2026-12-01T07:58:03.946046+00:00"
+    },
+    {
+      "id": "ec119cd6f5bfe60c",
+      "title": "How ‘La Bola Negra’ Costume Designer Crafted Distinct Looks for Three Periods, From a Nationalist Soldier Uniform to Penélope Cruz’s Feathers",
+      "link": "https://variety.com/2026/artisans/news/la-bola-negra-costume-soldier-uniform-penelope-cruz-1236961416/",
+      "source": "Variety",
+      "category": "entertainment",
+      "summary": "“La Bola Negra, by Spanish filmmakers Javier Calvo and Javier Ambrossi (known as Los Javis), is inspired by the life and work of Spanish poet and playwright Federico García Lorca. The film spans three different periods in Spanish history, centering on Sebastián (Guitarricadelafuente), Carlos (Milo Quifes), and Alberto (Carlos González) — three gay men living [ ]",
+      "published": "2026-12-01T02:45:57+00:00",
+      "fetched": "2026-12-01T07:58:03.744451+00:00"
+    },
+    {
+      "id": "4e8dcd31fede1af3",
+      "title": "Universal Studios Hollywood to Close Tuesday Due to Extreme Weather in L.A.",
+      "link": "https://variety.com/2026/film/news/universal-studios-hollywood-close-los-angeles-weather-1236961601/",
+      "source": "Variety",
+      "category": "entertainment",
+      "summary": "Universal Studios Hollywood will close its doors on Tuesday as Los Angeles prepares for severe weather. The theme park will reopen Wednesday. A statement was posted to the Universal Studios Instagram account announcing the looming closure on Monday, reading: “Due to extreme weather conditions expected tomorrow, Tuesday, December 1, 2026, Universal Studios Hollywood will be [ ]",
+      "published": "2026-12-01T02:37:55+00:00",
+      "fetched": "2026-12-01T07:58:03.744492+00:00"
+    },
+    {
+      "id": "9ab9bc7f3a99880d",
+      "title": "11 Stylish Gifts from Nike for Everyone on Your List",
+      "link": "https://www.rollingstone.com/product-recommendations/lifestyle/best-nike-gifts-present-ideas-2026-1235666553/",
+      "source": "Rolling Stone",
+      "category": "entertainment",
+      "summary": "Knock out multiple presents in one place by shopping at Nike right now, whether you're buying for a frequent flier or a gym rat",
+      "published": "2026-12-01T02:28:27+00:00",
+      "fetched": "2026-12-01T07:58:03.946082+00:00"
+    },
+    {
+      "id": "4356dfb2a98bd134",
+      "title": "‘Avengers: Doomsday’ Starts With the ‘Highest Stakes You Could Possibly Imagine’ in First Scene and ‘There’s a Reason’ There Are No Marvel Movies After Until ‘Secret Wars’",
+      "link": "https://variety.com/2026/film/news/avengers-doomsday-opening-scene-highest-stakes-secret-war-1236961587/",
+      "source": "Variety",
+      "category": "entertainment",
+      "summary": "“Avengers: Doomsday” directors Joe and Anthony Russo are continuing to pull back the curtain on their forthcoming Marvel Studios film, which remains largely mysterious despite its looming premiere date. Speaking with SFX Magazine, Joe explained that they wanted the film’s opening to be “propulsive.” “You ll see when you watch the movie, it starts immediately, he [ ]",
+      "published": "2026-12-01T02:17:32+00:00",
+      "fetched": "2026-12-01T07:58:03.744534+00:00"
+    },
+    {
+      "id": "10c9d908fdc94fef",
+      "title": "Rolling Stone Editors’ Picks, November 2026: Our Favorite Products, Sips, and Services of the Month",
+      "link": "https://www.rollingstone.com/product-recommendations/lifestyle/shop-best-products-to-buy-online-november-2026-1235666387/",
+      "source": "Rolling Stone",
+      "category": "entertainment",
+      "summary": "From clothing rentals and subscriptions to new tech finds and home decor upgrades, here's what we've been loving this month",
+      "published": "2026-12-01T01:50:39+00:00",
+      "fetched": "2026-12-01T07:58:03.946105+00:00"
+    },
+    {
+      "id": "dbcb498f1b2b193f",
+      "title": "‘The Great British Bake Off,’ ‘Ghosts,’ ‘The 1% Club’ Head to Southeast Asia as BBC Studios Extends Banijay Asia Pact (EXCLUSIVE)",
+      "link": "https://variety.com/2026/tv/news/bake-off-ghosts-1-club-southeast-asian-remakes-bbc-studios-banijay-asia-1236960782/",
+      "source": "Variety",
+      "category": "entertainment",
+      "summary": "Local versions of BBC Studios hits including The 1% Club, Ghosts, The Great British Bake Off and Dancing With the Stars are headed for Southeast Asia after Banijay Asia widened its production alliance with the British company beyond India. Under the multi-year pact, Banijay Asia gets exclusive rights to remake titles from BBC Studios scripted [ ]",
+      "published": "2026-12-01T01:50:00+00:00",
+      "fetched": "2026-12-01T07:58:03.744570+00:00"
+    },
+    {
+      "id": "4d6fce5f8f6e7879",
+      "title": "‘The Violinist’: What Spain Brought to the Table on an Animated Film Steeped in Singapore’s History",
+      "link": "https://variety.com/2026/film/global/the-violinist-raul-garcia-ervin-han-paloma-mora-1236961548/",
+      "source": "Variety",
+      "category": "entertainment",
+      "summary": "After the Oscar-nominated “Klaus” and “Robot Dreams,” Spain has another awards standout, “The Violinist,” winner of the 2026 Annecy Cristal, the top prize at the world’s top animation festival, plus two Golden Horse Awards, China’s Oscars. A sweeping love story covering nearly 80 years and several continents, “The Violinist,” also selected for TIFF and Busan, [ ]",
+      "published": "2026-12-01T01:37:57+00:00",
+      "fetched": "2026-12-01T07:58:03.744608+00:00"
+    },
+    {
+      "id": "5c214671769dcdcb",
+      "title": "Inside Fuerza Regida’s Legal War With Rancho Humilde as Two Related Lawsuits Fly",
+      "link": "https://www.rollingstone.com/music/music-news/fuerza-regida-legal-war-rancho-humilde-jop-sony-1235666240/",
+      "source": "Rolling Stone",
+      "category": "entertainment",
+      "summary": "The band scored a major court victory when a judge ruled its members were no longer bound by their personal-services contract, but label Rancho Humilde vowed to appeal",
+      "published": "2026-12-01T00:41:41+00:00",
+      "fetched": "2026-12-01T07:58:03.946127+00:00"
+    },
+    {
+      "id": "4bdab7e50d82981a",
+      "title": "The 20+ Best Gifts for Girlfriends, According to a Former Girlfriend (Now Wife)",
+      "link": "https://www.rollingstone.com/product-recommendations/gift-guide/best-christmas-gifts-for-girlfriends-2026-1235665815/",
+      "source": "Rolling Stone",
+      "category": "entertainment",
+      "summary": "From custom artwork to editor-loved jewelry and a few funny finds, these are the gifts she'll actually want",
+      "published": "2026-11-30T23:01:16+00:00",
+      "fetched": "2026-12-01T07:58:03.946145+00:00"
+    },
+    {
+      "id": "f49400a3894a8331",
+      "title": "The Disney+ and Hulu Bundle Is Just $5 a Month for a Whole Year",
+      "link": "https://www.rollingstone.com/product-recommendations/streaming/best-disney-plus-deal-bundle-1000853/",
+      "source": "Rolling Stone",
+      "category": "entertainment",
+      "summary": "With Disney continuing to hike the prices of its streaming services, you can get a significant discount on the ad-supported streaming bundle",
+      "published": "2026-11-30T22:08:47+00:00",
+      "fetched": "2026-12-01T07:58:03.946164+00:00"
+    },
+    {
+      "id": "49858be01c430844",
+      "title": "How to Watch Kate Middleton’s Documentary ‘Heal’ Online in the U.S.",
+      "link": "https://www.rollingstone.com/tv-movies/tv-movie-news/stream-kate-middleton-documentary-heal-online-free-in-us-1235666409/",
+      "source": "Rolling Stone",
+      "category": "entertainment",
+      "summary": "The Princess of Wales opens up about her battle with cancer in the new documentary",
+      "published": "2026-11-30T22:00:00+00:00",
+      "fetched": "2026-12-01T07:58:03.946181+00:00"
+    },
+    {
+      "id": "50f68e8734b1fed8",
+      "title": "Al Jardine Pens Moving Tribute to Mike Love: ‘So Long, Dear Brother’",
+      "link": "https://www.rollingstone.com/music/music-news/al-jardine-tribute-mike-love-beach-boys-1235666419/",
+      "source": "Rolling Stone",
+      "category": "entertainment",
+      "summary": "\"Our love of the music was always more important than anything else,\" Jardine wrote, subtly acknowledging their acrimonious history",
+      "published": "2026-11-30T21:31:05+00:00",
+      "fetched": "2026-12-01T07:58:03.946200+00:00"
+    },
     {
       "id": "0898182ceb218313",
       "title": "Cinema United Hires Meg Michiels as State Government Affairs Director",
@@ -1302,206 +1502,6 @@
       "summary": "The native Texan tackled songs like \"Gunpowder Lead\" and \"Little Red Wagon\" in her first NFL appearance during the annual Thanksgiving tradition",
       "published": "2026-11-27T00:00:49+00:00",
       "fetched": "2026-11-27T01:11:43.222118+00:00"
-    },
-    {
-      "id": "45d070f37fb9bd91",
-      "title": "Gerald R. Molen, Oscar-Winning ‘Schindler’s List’ Producer, Dies at 91",
-      "link": "https://variety.com/2026/film/news/gerald-r-molen-dead-schindlers-list-producer-1236959200/",
-      "source": "Variety",
-      "category": "entertainment",
-      "summary": "Gerald R. Molen, the Oscar-winning producer behind Steven Spielberg’s “Schindler’s List,” has died. He was 91.",
-      "published": "2026-11-26T23:33:00+00:00",
-      "fetched": "2026-11-27T01:11:43.096244+00:00"
-    },
-    {
-      "id": "8a57078bc99aa8c8",
-      "title": "Lola Blankets’ Black Friday Sale Is Officially Live — and Everything Is 50% Off",
-      "link": "https://www.rollingstone.com/product-recommendations/lifestyle/shop-lola-blankets-black-friday-sale-get-50-percent-off-1235664228/",
-      "source": "Rolling Stone",
-      "category": "entertainment",
-      "summary": "From the bestselling Lola Original to cozy pet beds and even holiday stockings, you can save hundreds on the brand's viral favorites right now",
-      "published": "2026-11-26T23:00:00+00:00",
-      "fetched": "2026-11-27T01:11:43.222150+00:00"
-    },
-    {
-      "id": "fd2318a3f3032c50",
-      "title": "Asha Bhosle and S. Janaki Remembered by Singer K.S. Chithra and Suhasini Maniratnam at IFFI’s Lata Mangeshkar Talk",
-      "link": "https://variety.com/2026/film/festivals/asha-bhosle-s-janaki-ks-chithra-suhasini-iffi-1236959192/",
-      "source": "Variety",
-      "category": "entertainment",
-      "summary": "Asha Bhosle and S. Janaki, two of Indian cinema s most celebrated playback singers, were remembered at the 57th International Film Festival of India (IFFI) in Goa by singer K.S. Chithra and actor-filmmaker Suhasini Maniratnam.",
-      "published": "2026-11-26T22:34:41+00:00",
-      "fetched": "2026-11-27T01:11:43.096284+00:00"
-    },
-    {
-      "id": "89a1ef56769a3463",
-      "title": "Jesse Plemons on the ‘Honor’ of Playing Plutarch in ‘The Hunger Games’ After Philip Seymour Hoffman and Debating Director Francis Lawrence Over the Character’s Motivations",
-      "link": "https://variety.com/2026/film/features/hunger-games-jesse-plemons-philip-seymour-hoffman-plutarch-1236957335/",
-      "source": "Variety",
-      "category": "entertainment",
-      "summary": "“The Hunger Games: Sunrise on the Reaping” might be Haymitch Abernathy’s prequel movie, but Oscar nominee Jesse Plemons was the first person cast in the film. Plemons plays Plutarch Heavensbee, a Capitol insider, who becomes a key figure in the rebellion that sparks in the latter half of Suzanne Collins’ original trilogy of dystopian novels. [ ]",
-      "published": "2026-11-26T22:30:37+00:00",
-      "fetched": "2026-11-27T01:11:43.096327+00:00"
-    },
-    {
-      "id": "c19ccedaaaef36c8",
-      "title": "John Travolta Didn’t Recognize Himself as Alleged JFK Assassin Johnny Roselli in ‘November 1963’: ‘I Went, “Oh My God, He’s the Devil”’",
-      "link": "https://variety.com/2026/film/festivals/john-travolta-jfk-assassin-johnny-roselli-november-1963-1236959137/",
-      "source": "Variety",
-      "category": "entertainment",
-      "summary": "John Travolta rarely connects with all his characters. Sometimes, he even loves to hate them. “They say you have to find something you like,” the actor explains.",
-      "published": "2026-11-26T22:05:47+00:00",
-      "fetched": "2026-11-27T01:11:43.096369+00:00"
-    },
-    {
-      "id": "29f36213cb3f5e18",
-      "title": "Chiwetel Ejiofor on How Stephen Frears’ ‘Dirty Pretty Things’ Led Him to Fall in Love With Film",
-      "link": "https://variety.com/2026/film/awards/chiwetel-ejiofor-stephen-frears-dirty-pretty-things-1236959080/",
-      "source": "Variety",
-      "category": "entertainment",
-      "summary": "Chiwetel Ejiofor started his film career by doing something that many would consider as the absolute peak: he made a film with Steven Spielberg. “Amistad” was his very first film and, understandably, he was afraid of peaking too soon. “I was definitely worried about it at the time,” he said at Torino Film Festival.",
-      "published": "2026-11-26T20:58:05+00:00",
-      "fetched": "2026-11-27T01:11:43.096408+00:00"
-    },
-    {
-      "id": "80b3329db0279ec2",
-      "title": "Luca Guadagnino Wants Next Movie to Be a ‘Love Story,’ Confirms ‘American Psycho’ and ‘Separate Rooms’ Not Happening",
-      "link": "https://variety.com/2026/film/news/luca-guadagnino-next-movie-love-story-1236959119/",
-      "source": "Variety",
-      "category": "entertainment",
-      "summary": "Luca Guadagnino wants to return to romance. Speaking to Variety at the Marrakech Film Festival where he s presenting Artificial, the Italian filmmaker behind “Call Me by Your Name,” “Bones and All” and “Queer” revealed that he hopes his next directorial endeavor will be another love story. “I think a lot of inspiration could come from [ ]",
-      "published": "2026-11-26T20:47:42+00:00",
-      "fetched": "2026-11-27T01:11:43.096448+00:00"
-    },
-    {
-      "id": "dcf1d0ec5175d74a",
-      "title": "What’s New on Netflix for December 2026",
-      "link": "https://variety.com/feature/whats-on-netflix-movies-shows-1203517873/",
-      "source": "Variety",
-      "category": "entertainment",
-      "summary": "Winter is here, and December is the perfect time to get cozy and hunker down for the holidays. What better way to do so than surfing the streaming platforms for a new show to binge or movie to obsess over? “La Bola Negra,” which has garnered significant attention in its festival run, is one of [ ]",
-      "published": "2026-11-26T20:35:00+00:00",
-      "fetched": "2026-11-27T01:11:43.096483+00:00"
-    },
-    {
-      "id": "7bfbf5336efe5e0c",
-      "title": "‘Hejira’ at 50: Beck, Cameron Crowe, Clairo, and More Honor Joni Mitchell’s 1976 Masterpiece",
-      "link": "https://www.rollingstone.com/music/music-features/joni-mitchell-hejira-anniversary-1235656052/",
-      "source": "Rolling Stone",
-      "category": "entertainment",
-      "summary": "Jamie Lee Curtis, producer Nigel Godrich, Fleet Foxes' Robin Pecknold, and more discuss the road-trip classic",
-      "published": "2026-11-26T20:23:59+00:00",
-      "fetched": "2026-11-27T01:11:43.222172+00:00"
-    },
-    {
-      "id": "23bbb41ef146cdac",
-      "title": "Watch Wu-Tang Clan Perform ‘Triumph,’ ‘Bring Da Ruckus’ at NFL Thanksgiving Halftime Show",
-      "link": "https://www.rollingstone.com/music/music-news/wu-tang-clan-nfl-thanksgiving-game-halftime-show-1235664856/",
-      "source": "Rolling Stone",
-      "category": "entertainment",
-      "summary": "The New York hip-hop group were joined by Red Hot Chili Peppers' Chad Smith on drums",
-      "published": "2026-11-26T20:21:52+00:00",
-      "fetched": "2026-11-27T01:11:43.222193+00:00"
-    },
-    {
-      "id": "ffa0d04844e31729",
-      "title": "What’s New on Disney+ in December 2026",
-      "link": "https://variety.com/feature/whats-on-disney-plus-new-shows-movies-1203517920/",
-      "source": "Variety",
-      "category": "entertainment",
-      "summary": "Disney+ is back to bring festive cheer home with holly jolly favorites and new seasonal premieres to watch with the whole family. Fans can stream classics like “Home Alone 2: Lost in New York” and “Die Hard,” or make the season merry with new releases including “Mickey’s Home Alone” and “Diary of a Wimpy Kid [ ]",
-      "published": "2026-11-26T20:20:00+00:00",
-      "fetched": "2026-11-27T01:11:43.096518+00:00"
-    },
-    {
-      "id": "1fe53ee82f1def01",
-      "title": "Jessy Moussallem’s ‘Faux Bijoux,’ Laila Abbas’ ‘America Is Behind the Door’ Take Top Prizes at Marrakech’s Atlas Workshops",
-      "link": "https://variety.com/2026/film/global/faux-bijoux-america-is-behind-the-door-prizes-atlas-workshops-1236959077/",
-      "source": "Variety",
-      "category": "entertainment",
-      "summary": "Jessy Moussallem’s “Faux Bijoux” and Laila Abbas’ “America Is Behind the Door” claimed the top post-production and development prizes, respectively, at this year’s Atlas Workshops, the industry strand running Nov. 22 – 26 as part of the Marrakech Film Festival. The winner of a post-production grant in the amount of €30,000 ($33,000), Moussallem’s debut feature [ ]",
-      "published": "2026-11-26T20:13:14+00:00",
-      "fetched": "2026-11-27T01:11:43.096558+00:00"
-    },
-    {
-      "id": "bf56b90467f77c78",
-      "title": "Ariana Grande’s Best Screen Roles",
-      "link": "https://www.rollingstone.com/tv-movies/tv-movie-lists/ariana-grande-focker-in-law-best-acting-roles-1235663043/",
-      "source": "Rolling Stone",
-      "category": "entertainment",
-      "summary": "With Focker In-Law out this week, we look back at some of the singer's most memorable characters and cameos",
-      "published": "2026-11-26T18:00:00+00:00",
-      "fetched": "2026-11-27T15:41:19.450422+00:00"
-    },
-    {
-      "id": "11b21196246d9ff3",
-      "title": "Ariana Grande’s Best On-Screen Roles",
-      "link": "https://www.rollingstone.com/tv-movies/tv-movie-lists/ariana-grande-focker-in-law-best-acting-roles-1235663043/",
-      "source": "Rolling Stone",
-      "category": "entertainment",
-      "summary": "With Focker-In-Law out this week, we look back at some of the singer's most memorable characters and cameos",
-      "published": "2026-11-26T18:00:00+00:00",
-      "fetched": "2026-11-27T01:11:43.222212+00:00"
-    },
-    {
-      "id": "2e9b1a00b19d9d91",
-      "title": "Snoop Dogg Teams Up With Feid for Thanksgiving Single ‘Gracias x Todo’",
-      "link": "https://www.rollingstone.com/music/music-news/snoop-dogg-feid-gracias-x-todo-single-thanksgiving-1235664907/",
-      "source": "Rolling Stone",
-      "category": "entertainment",
-      "summary": "The musicians recently previewed the track during a performance at the Latin Grammy Awards",
-      "published": "2026-11-26T17:40:02+00:00",
-      "fetched": "2026-11-27T01:11:43.222230+00:00"
-    },
-    {
-      "id": "dfbc2f6f0d1a50f0",
-      "title": "Donald Trump Rants About ‘Radical Far Left,’ Ballroom Critics in Thanksgiving Post",
-      "link": "https://www.rollingstone.com/politics/politics-news/donald-trump-thanksgiving-post-rant-radical-far-left-1235664889/",
-      "source": "Rolling Stone",
-      "category": "entertainment",
-      "summary": "He added his thanks that \"murders, drug dealers, and criminals ... are mostly gone now, brought back to their point of origin\"",
-      "published": "2026-11-26T16:56:08+00:00",
-      "fetched": "2026-11-27T01:11:43.222251+00:00"
-    },
-    {
-      "id": "8f347b793942d06c",
-      "title": "Jalen Brunson Is Teaming Up With Lowe’s for a Black Friday Giveaway Worth Millions",
-      "link": "https://www.rollingstone.com/product-recommendations/lifestyle/best-lowes-black-friday-deals-2026-shop-online-1235664845/",
-      "source": "Rolling Stone",
-      "category": "entertainment",
-      "summary": "We sat down with the NBA superstar to talk about his latest campaign, his favorite holiday traditions, and why he’s a proud \"Belieber\"",
-      "published": "2026-11-26T15:56:52+00:00",
-      "fetched": "2026-11-27T01:11:43.222275+00:00"
-    },
-    {
-      "id": "ddac356a1b1211e1",
-      "title": "The Best Audible Books to Listen to Right Now: ‘ACOTAR,’ ‘Hunger Games,’ ‘Pride & Prejudice’ and More",
-      "link": "https://variety.com/shop/best-audible-books-1234982981/",
-      "source": "Variety",
-      "category": "entertainment",
-      "summary": "If you&#x2019;re looking to get through a few more books before the end of the year, now is a particularly good time to sign up for Audible. As part of its Black Friday sale, the Amazon-owned audiobook platform is offering eligible subscribers three months of its Standard membership for just 99 cents a month, plus [ ]",
-      "published": "2026-11-26T15:43:04+00:00",
-      "fetched": "2026-11-26T15:52:58.705287+00:00"
-    },
-    {
-      "id": "b18ab152a79e5e2a",
-      "title": "Hoda Kotb Defends Macy’s Thanksgiving Day Parade Postponement: ‘I’m Relieved’",
-      "link": "https://www.rollingstone.com/tv-movies/tv-movie-news/hoda-kotb-macys-thanksgiving-parade-meyers-interview-1235664863/",
-      "source": "Rolling Stone",
-      "category": "entertainment",
-      "summary": "The annual event was delayed for the first time due to weather in its hundred-year history",
-      "published": "2026-11-26T15:42:27+00:00",
-      "fetched": "2026-11-26T15:52:58.878136+00:00"
-    },
-    {
-      "id": "0ee720d68424b74c",
-      "title": "Where to Stream Thanksgiving NFL Games for Free Online",
-      "link": "https://www.rollingstone.com/tv-movies/tv-movie-news/watch-thanksgiving-nfl-football-games-online-free-2026-1235664090/",
-      "source": "Rolling Stone",
-      "category": "entertainment",
-      "summary": "Turkey Day is delivering a trio of big NFL games — here’s where to stream all of them without cable",
-      "published": "2026-11-26T15:30:00+00:00",
-      "fetched": "2026-11-26T15:52:58.878174+00:00"
     }
   ]
 }
