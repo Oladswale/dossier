@@ -1,8 +1,88 @@
 {
   "category": "education",
-  "updated": "2026-12-01T07:58:05.168885+00:00",
+  "updated": "2026-12-02T09:33:47.383937+00:00",
   "count": 150,
   "items": [
+    {
+      "id": "368b54ecbe9f9c10",
+      "title": "Father Writes a Brilliant Letter About Censorship After Son Brings Home Permission Slip to Read Fahrenheit 451",
+      "link": "https://www.openculture.com/2026/12/father-letter-censorship-fahrenheit-451-permission-slip.html",
+      "source": "Open Culture",
+      "category": "education",
+      "summary": "How does censorship come about in advanced, ostensibly democratic societies? In some cases, through institutions colluding in ways that go unnoticed by the general public. As Noam Chomsky argued for decades, state agencies often collude with the press to spread certain narratives and suppress others.",
+      "published": "2026-12-02T09:01:02+00:00",
+      "fetched": "2026-12-02T09:33:47.383141+00:00"
+    },
+    {
+      "id": "998645c85e634bae",
+      "title": "Children, AI, and chatbots",
+      "link": "https://news.mit.edu/2026/children-ai-and-chatbots-1201",
+      "source": "MIT News",
+      "category": "education",
+      "summary": "During this year’s Arthur Miller Lecture on Science and Ethics, experts discussed AI and its impacts on children, children’s devices, and their behaviors.",
+      "published": "2026-12-01T22:00:00+00:00",
+      "fetched": "2026-12-02T09:33:46.854496+00:00"
+    },
+    {
+      "id": "45cf835aaa049477",
+      "title": "A new form of memory helps robots learn complex skills",
+      "link": "https://news.mit.edu/2026/new-form-memory-helps-robots-learn-complex-skills-1201",
+      "source": "MIT News",
+      "category": "education",
+      "summary": "The method uses large vision-language models to teach smaller models how to remember key details about a robot’s surroundings, making the machines more reactive and resourceful.",
+      "published": "2026-12-01T21:35:00+00:00",
+      "fetched": "2026-12-02T09:33:46.854523+00:00"
+    },
+    {
+      "id": "5ccfd55bf710d347",
+      "title": "Balancing performance while transforming as an integrated power business",
+      "link": "https://news.mit.edu/2026/balancing-performance-while-transforming-integrated-power-business-1201",
+      "source": "MIT News",
+      "category": "education",
+      "summary": "At MIT, Equinor U.S. SVP Molly Morris outlined how the company leverages operational expertise to become a broader energy company and continue to evolve within the energy market.",
+      "published": "2026-12-01T21:10:00+00:00",
+      "fetched": "2026-12-02T09:33:46.854542+00:00"
+    },
+    {
+      "id": "20c2a4bbaaebe505",
+      "title": "An unexpected player in the response to low oxygen",
+      "link": "https://news.mit.edu/2026/unexpected-player-response-to-low-oxygen-1201",
+      "source": "MIT News",
+      "category": "education",
+      "summary": "To cope with low levels of oxygen, cells call on a quality-control system for RNA, new research finds.",
+      "published": "2026-12-01T21:00:00+00:00",
+      "fetched": "2026-12-02T09:33:46.854563+00:00"
+    },
+    {
+      "id": "3d1e32aadc98ab7d",
+      "title": "Lincoln Laboratory’s Pamela Evans appointed chair of Air Force Scientific Advisory Board",
+      "link": "https://news.mit.edu/2026/pamela-evans-appointed-air-force-scientific-advisory-board-chair-1201",
+      "source": "MIT News",
+      "category": "education",
+      "summary": "She will lead an independent panel advising senior US Air Force and US Space Force leadership.",
+      "published": "2026-12-01T20:45:00+00:00",
+      "fetched": "2026-12-02T09:33:46.854586+00:00"
+    },
+    {
+      "id": "67da7f431752b7da",
+      "title": "Humans Have Existed for 300,000 Years. So Why Did Civilization Emerge Only 12,000 Years Ago?",
+      "link": "https://www.openculture.com/2026/12/why-did-civilization-emerge-only-12000-years-ago.html",
+      "source": "Open Culture",
+      "category": "education",
+      "summary": "You may have heard of something called Dunbar’s number, which estimates how many relationships a human being can simultaneously maintain at 150. Its namesake, anthropologist Robin Dunbar, sometimes frames it as “the number of people you would not feel embarrassed about joining uninvited for a drink if you happened to bump into them in a [ ]",
+      "published": "2026-12-01T10:00:33+00:00",
+      "fetched": "2026-12-02T09:33:47.383359+00:00"
+    },
+    {
+      "id": "3c553cad1a34086d",
+      "title": "When Boris Pasternak Won the Nobel Prize and the Soviets Forced Him to Turn It Down (1958)",
+      "link": "https://www.openculture.com/2026/12/boris-pasternak-nobel-prize-soviets-forced-him-turn-it-down-1958.html",
+      "source": "Open Culture",
+      "category": "education",
+      "summary": "Behind the awarding of the Nobel Prize in Literature, there are stories upon stories, some as juicy as those in the work of winners like William Faulkner or Gabriel García Márquez—and some just as devastating to the parties involved. The secretive committee behind the selections has weathered its own scandals over the years, but if [ ]",
+      "published": "2026-12-01T09:00:00+00:00",
+      "fetched": "2026-12-02T09:33:47.383389+00:00"
+    },
     {
       "id": "4fce6172605faf2c",
       "title": "New study improves error correction in quantum systems",
@@ -1422,86 +1502,6 @@
       "summary": "The modular approach could be used to erect emergency shelters or fabricate aerospace components more quickly and with less material than some techniques.",
       "published": "2026-10-27T04:00:00+00:00",
       "fetched": "2026-10-27T11:08:12.246296+00:00"
-    },
-    {
-      "id": "d32b81a1c253dd9f",
-      "title": "J-PAL North America launches Homelessness Evaluation Resource Hub to drive evidence-informed approaches to housing stability",
-      "link": "https://news.mit.edu/2026/j-pal-north-america-launches-homelessness-evaluation-resource-hub-1026",
-      "source": "MIT News",
-      "category": "education",
-      "summary": "The hub serves as a free, online repository of essential content for policymakers, practitioners, and researchers seeking to leverage rigorous research to inform their approaches to homelessness.",
-      "published": "2026-10-26T23:00:00+00:00",
-      "fetched": "2026-10-27T02:33:59.487010+00:00"
-    },
-    {
-      "id": "a299f940c1bcef69",
-      "title": "Hashim Sarkis to step down as dean of the School of Architecture and Planning",
-      "link": "https://news.mit.edu/2026/hashim-sarkis-steps-down-dean-school-architecture-planning-1026",
-      "source": "MIT News",
-      "category": "education",
-      "summary": "During a dozen years of leadership, Sarkis championed projects that advanced research, education, and public engagement, and helped design thrive at MIT.",
-      "published": "2026-10-26T20:30:00+00:00",
-      "fetched": "2026-10-26T21:58:05.176007+00:00"
-    },
-    {
-      "id": "23f27f38cbc124d0",
-      "title": "At New York Climate Week 2026, MIT connects with a global network",
-      "link": "https://news.mit.edu/2026/at-new-york-climate-week-mit-connects-global-network-1026",
-      "source": "MIT News",
-      "category": "education",
-      "summary": "A cross-section of the MIT community convened discussions on topics ranging from data centers and super pollutants to agriculture and education.",
-      "published": "2026-10-26T19:00:00+00:00",
-      "fetched": "2026-10-26T21:58:05.176044+00:00"
-    },
-    {
-      "id": "39e76c19c50742d6",
-      "title": "Implantable device uses ultrasound to improve drug delivery to the brain",
-      "link": "https://news.mit.edu/2026/implantable-device-uses-ultrasound-improve-drug-delivery-brain-1026",
-      "source": "MIT News",
-      "category": "education",
-      "summary": "This targeted approach could offer a way to prevent the recurrence of aggressive brain tumors.",
-      "published": "2026-10-26T15:00:00+00:00",
-      "fetched": "2026-10-26T17:43:10.263141+00:00"
-    },
-    {
-      "id": "54bdda232fb48e9b",
-      "title": "Harry Houdini Died 100 Years Ago This Halloween: Was He Really Killed by a Punch to the Stomach?",
-      "link": "https://www.openculture.com/2026/10/harry-houdini-died-100-years-ago-this-halloween.html",
-      "source": "Open Culture",
-      "category": "education",
-      "summary": "This Halloween marks the 100th anniversary of the death of famed escape artist Harry Houdini. Today, most of us know more about the manner of that death than we do about any of the feats of escape artistry that made him famous in the first place. As the story goes, he’d mastered his own body [ ]",
-      "published": "2026-10-26T09:00:06+00:00",
-      "fetched": "2026-10-26T11:38:20.784729+00:00"
-    },
-    {
-      "id": "91c42625422cc578",
-      "title": "Hear an Hour of the Jazzy Background Music from the Original 1967 Spider-Man Cartoon",
-      "link": "https://www.openculture.com/2026/10/an-hour-of-the-jazzy-background-music-from-the-original-1967-spider-man-cartoon.html",
-      "source": "Open Culture",
-      "category": "education",
-      "summary": "Ray Ellis had a six-decade career as a producer, arranger, and jazz composer. And while he’s best known for arranging music for Billie Holiday’s Lady in Satin (1958), he also enjoyed a long career orchestrating music for television. Working under a pseudonym “Yvette Blais” (his wife’s name), Ellis composed background music for the cartoon studio Filmation between 1968 and 1982.",
-      "published": "2026-10-26T08:00:29+00:00",
-      "fetched": "2026-10-26T11:38:20.784799+00:00"
-    },
-    {
-      "id": "57b89cc2f28a668f",
-      "title": "Watch the universe emerge from the dark ages, with Lumina",
-      "link": "https://news.mit.edu/2026/watch-universe-emerge-from-dark-ages-with-lumina-1026",
-      "source": "MIT News",
-      "category": "education",
-      "summary": "The new simulation tracks dark matter, galaxies, stars, and cosmic structures over the universe’s first 2 billion years, in greater detail and volume than ever before.",
-      "published": "2026-10-26T04:00:00+00:00",
-      "fetched": "2026-10-26T11:38:19.978377+00:00"
-    },
-    {
-      "id": "f0bc66d2e66ca80a",
-      "title": "At MIT, Martha Minow speaks on sustaining democracy, both by using and overcoming AI",
-      "link": "https://news.mit.edu/2026/martha-minow-speaks-on-sustaining-democracy-using-overcoming-ai-1023",
-      "source": "MIT News",
-      "category": "education",
-      "summary": "In Compton Lecture, the distinguished legal scholar warns of potential “loss of the Enlightenment” while suggesting ways innovations can meet our civic and cultural needs.",
-      "published": "2026-10-23T21:00:00+00:00",
-      "fetched": "2026-10-24T02:08:12.949086+00:00"
     }
   ]
 }
