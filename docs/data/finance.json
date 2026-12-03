@@ -1,8 +1,408 @@
 {
   "category": "finance",
-  "updated": "2026-12-02T09:33:36.920628+00:00",
+  "updated": "2026-12-03T13:56:30.170461+00:00",
   "count": 150,
   "items": [
+    {
+      "id": "136f7e91994b2def",
+      "title": "The Fed is ready to raise interest rates. Could the November jobs report throw a curveball?",
+      "link": "https://www.marketwatch.com/story/the-fed-is-ready-to-raise-interest-rates-could-the-november-jobs-report-throw-a-curveball-ffc5e61f?mod=mw_rss_topstories",
+      "source": "MarketWatch Top Stories",
+      "category": "finance",
+      "summary": "The U.S. stock market has rebounded after a huge selloff and the economy is growing at a surprisingly fast pace. Now the Federal Reserve would like to see a “Goldilocks” November jobs report that allows the Fed to keep its focus on fighting inflation.",
+      "published": "2026-12-03T13:53:00+00:00",
+      "fetched": "2026-12-03T13:56:27.049007+00:00"
+    },
+    {
+      "id": "e8b5849cae9f8e2e",
+      "title": "Bitcoin crashes below $51,000 as quantum computing fears triggers sell-off",
+      "link": "https://nairametrics.com/2026/12/03/bitcoin-crashes-below-51000-as-quantum-computing-fears-triggers-sell-off/",
+      "source": "Nairametrics",
+      "category": "finance",
+      "summary": "Bitcoin plunged to its lowest level in more than two years on Thursday, falling below $51,000 as concerns over artificial intelligence and quantum computing threats to cryptocurrency security triggered a fresh wave of selling across digital asset markets. The post Bitcoin crashes below $51,000 as quantum computing fears triggers sell-off appeared first on Nairametrics .",
+      "published": "2026-12-03T13:52:25+00:00",
+      "fetched": "2026-12-03T13:56:28.202396+00:00"
+    },
+    {
+      "id": "b45f66a3c184c02b",
+      "title": "Access Bank wins Bank of The Year in Africa, Cameroon, and Mozambique by The Banker",
+      "link": "https://nairametrics.com/2026/12/03/access-bank-wins-bank-of-the-year-in-africa-cameroon-and-mozambique-by-the-banker/",
+      "source": "Nairametrics",
+      "category": "finance",
+      "summary": "The three recognitions affirm the Bank’s strong execution, customer focus, and commitment to creating sustainable value across its markets. Access Bank Plc has been named Bank of the Year in Africa, Cameroon, and Mozambique at The Banker’s 2026 Bank of the Year Awards, earning recognition for its performance, strategic execution, innovation, customer impact, and market [ ] The post Access Bank wins Bank of The Year in Africa, Cameroon, and Mozambique by The Banker appeared first on Nairametrics .",
+      "published": "2026-12-03T13:45:17+00:00",
+      "fetched": "2026-12-03T13:56:28.202472+00:00"
+    },
+    {
+      "id": "136cdb819eeef520",
+      "title": "I have a $700,000 investment account. My adviser wants me to sell my mutual funds and start tax-loss harvesting. Is that wise?",
+      "link": "https://www.marketwatch.com/story/i-have-a-700-000-investment-account-my-adviser-wants-me-to-sell-my-mutual-funds-and-start-tax-loss-harvesting-is-that-wise-16ee8191?mod=mw_rss_topstories",
+      "source": "MarketWatch Top Stories",
+      "category": "finance",
+      "summary": "“I’ve read that this strategy is not always as successful as it sounds.”",
+      "published": "2026-12-03T13:45:00+00:00",
+      "fetched": "2026-12-03T13:56:27.049067+00:00"
+    },
+    {
+      "id": "84b5e9ddd0694551",
+      "title": "‘He wants to play golf’: My husband broke his promise to retire by the ocean. Do I go to battle over this?",
+      "link": "https://www.marketwatch.com/story/he-wants-to-play-golf-my-husband-and-i-agreed-to-retire-to-a-condo-by-the-ocean-now-hes-changed-his-mind-6dde7a35?mod=mw_rss_topstories",
+      "source": "MarketWatch Top Stories",
+      "category": "finance",
+      "summary": "“He said I’m treating a conversation we had 10 years ago as a contract.”",
+      "published": "2026-12-03T13:30:00+00:00",
+      "fetched": "2026-12-03T13:56:27.049105+00:00"
+    },
+    {
+      "id": "3e74b3078cab740c",
+      "title": "Social Security’s full retirement age is now 67 for everyone — and it may need to change again",
+      "link": "https://www.marketwatch.com/story/social-securitys-full-retirement-age-is-now-67-for-everyone-and-it-may-need-to-change-again-0c39a605?mod=mw_rss_topstories",
+      "source": "MarketWatch Top Stories",
+      "category": "finance",
+      "summary": "The trust funds that support Social Security are expected to run out of money within the next six years.",
+      "published": "2026-12-03T13:30:00+00:00",
+      "fetched": "2026-12-03T13:56:27.049137+00:00"
+    },
+    {
+      "id": "13aa5a14f0cb5668",
+      "title": "Warren Buffett found 3 ‘magic beans’ to grow your wealth. I find them invaluable.",
+      "link": "https://www.marketwatch.com/story/i-found-three-magic-beans-to-grow-my-finances-warren-buffett-would-approve-1b53e22f?mod=mw_rss_topstories",
+      "source": "MarketWatch Top Stories",
+      "category": "finance",
+      "summary": "The Oracle of Omaha famously liked fast food, but he took a slow approach to finance.",
+      "published": "2026-12-03T13:30:00+00:00",
+      "fetched": "2026-12-03T13:56:27.049165+00:00"
+    },
+    {
+      "id": "84b2b18cccc7bb61",
+      "title": "‘I’m appalled’: Why were people so mean to this 66-year-old nurse with just $500 to her name?",
+      "link": "https://www.marketwatch.com/story/im-appalled-why-were-people-so-mean-to-this-66-year-old-nurse-with-just-500-to-her-name-e6feaf1b?mod=mw_rss_topstories",
+      "source": "MarketWatch Top Stories",
+      "category": "finance",
+      "summary": "“The paucity of her personal details makes it impossible to stand in judgment.”",
+      "published": "2026-12-03T13:15:00+00:00",
+      "fetched": "2026-12-03T13:56:27.049193+00:00"
+    },
+    {
+      "id": "a496374adf14d20e",
+      "title": "Stocks try to shrug off November’s AI scare — but bonds are still stressed out",
+      "link": "https://www.marketwatch.com/story/stocks-are-shrugging-off-novembers-ai-scare-but-bonds-are-still-stressed-out-6cd81fb3?mod=mw_rss_topstories",
+      "source": "MarketWatch Top Stories",
+      "category": "finance",
+      "summary": "“Credit needs to stay calm,” says one strategist. “Otherwise, the Fed becomes the Grinch as it relates to markets.”",
+      "published": "2026-12-03T13:04:00+00:00",
+      "fetched": "2026-12-03T13:56:27.049224+00:00"
+    },
+    {
+      "id": "e83bb068c8b69c76",
+      "title": "Will home prices and mortgage rates fall in 2027? This is your new real-estate playbook.",
+      "link": "https://www.marketwatch.com/story/will-home-prices-and-mortgage-rates-fall-in-2027-this-is-your-new-real-estate-playbook-046bb04a?mod=mw_rss_topstories",
+      "source": "MarketWatch Top Stories",
+      "category": "finance",
+      "summary": "Most experts expect housing-market conditions to improve in 2027, but buyers and sellers will continue to face some familiar pressures.",
+      "published": "2026-12-03T13:01:00+00:00",
+      "fetched": "2026-12-03T13:56:27.049251+00:00"
+    },
+    {
+      "id": "06341f9a49dfb12a",
+      "title": "Cybersecurity stocks jump and bitcoin slumps after Big Tech warns of encryption dangers",
+      "link": "https://www.marketwatch.com/story/cybersecurity-stocks-jump-bitcoin-slumps-after-big-tech-warns-on-encryption-danger-3538f69d?mod=mw_rss_topstories",
+      "source": "MarketWatch Top Stories",
+      "category": "finance",
+      "summary": "Anthropic, Microsoft and OpenAI are among those saying organizations must beef up security now.",
+      "published": "2026-12-03T12:56:00+00:00",
+      "fetched": "2026-12-03T13:56:27.049275+00:00"
+    },
+    {
+      "id": "b607484725a98d20",
+      "title": "GBfoods Turns to Nigerian Innovators for Solutions to Food Industry Challenges, Opens Investment Pathways for Startups",
+      "link": "https://nairametrics.com/2026/12/03/gbfoods-turns-to-nigerian-innovators-for-solutions-to-food-industry-challenges-opens-investment-pathways-for-startups/",
+      "source": "Nairametrics",
+      "category": "finance",
+      "summary": "Global food company GBfoods is turning to Nigerian entrepreneurs and technology innovators to develop solutions to challenges across the country s food value chain, offering selected startups potential access to equity funding, mentorship and business development support.The initiative, driven by GBHub Africa, the company s impact-focused investment vehicle, took centre stage on Monday, November 30, 2026, as [ ] The post GBfoods Turns to Nigerian Innovators for Solutions to Food Industry Challenges, Opens Investment Pathways for Startups appeared first on Nairametrics .",
+      "published": "2026-12-03T12:33:52+00:00",
+      "fetched": "2026-12-03T13:56:28.202534+00:00"
+    },
+    {
+      "id": "d8dc565b335c4a0c",
+      "title": "Nvidia’s boardroom drama heads to the Senate. This time, the cameras are on.",
+      "link": "https://www.marketwatch.com/story/nvidias-boardroom-drama-heads-to-the-senate-this-time-the-cameras-are-on-7c3e6fbb?mod=mw_rss_topstories",
+      "source": "MarketWatch Top Stories",
+      "category": "finance",
+      "summary": "Jensen Huang’s Capitol Hill testimony could be the main event for Thursday. Earnings are out from big software names and a question on tax-loss harvesting.",
+      "published": "2026-12-03T12:28:00+00:00",
+      "fetched": "2026-12-03T13:56:27.049308+00:00"
+    },
+    {
+      "id": "65dcd8aafdd271b9",
+      "title": "Standard Bank’s Liberty agrees to sell Sandton City, four other properties for $823 million",
+      "link": "https://nairametrics.com/2026/12/03/standard-banks-liberty-agrees-to-sell-sandton-city-four-other-properties-for-823-million/",
+      "source": "Nairametrics",
+      "category": "finance",
+      "summary": "Standard Bank Group's insurance subsidiary, Liberty, has agreed to sell a portfolio of prime commercial properties in Johannesburg, including the iconic Sandton City shopping centre, for 14.3 billion rand ($823 million). The post Standard Bank s Liberty agrees to sell Sandton City, four other properties for $823 million appeared first on Nairametrics .",
+      "published": "2026-12-03T12:10:07+00:00",
+      "fetched": "2026-12-03T13:56:28.202589+00:00"
+    },
+    {
+      "id": "5904f30e9bd41567",
+      "title": "UK-Backed Climate Finance Blending Facility unlocks nearly N27b to bring clean power to communities across Nigeria",
+      "link": "https://nairametrics.com/2026/12/03/uk-backed-climate-finance-blending-facility-unlocks-nearly-n27b-to-bring-clean-power-to-communities-across-nigeria/",
+      "source": "Nairametrics",
+      "category": "finance",
+      "summary": "A UK-funded climate finance facility managed by InfraCredit has unlocked nearly N27 billion in long-term local-currency financing for renewable energy in Nigeria, bringing reliable electricity and creating economic opportunities to underserved communities. Since 2022, the Climate Finance Blending Facility (CFBF), has financed 10 Nigerian renewable energy developers delivering solar mini-grids and solar-powered telecommunications infrastructure. By [ ] The post UK-Backed Climate Finance Blending Facility unlocks nearly N27b to bring clean power to communities across Nigeria appeared first on Nairametrics .",
+      "published": "2026-12-03T12:00:16+00:00",
+      "fetched": "2026-12-03T13:56:28.202647+00:00"
+    },
+    {
+      "id": "44c8c728b7a66160",
+      "title": "Bitcoin vs. AI: Inside the high-stakes competition for capital",
+      "link": "https://www.cnbc.com/2026/12/03/bitcoin-vs-ai-inside-the-high-stakes-competition-for-capital.html",
+      "source": "CNBC Finance",
+      "category": "finance",
+      "summary": "Bitcoin's latest bear market may reflect a broader dynamic underway on Wall Street.",
+      "published": "2026-12-03T12:00:01+00:00",
+      "fetched": "2026-12-03T13:56:27.799327+00:00"
+    },
+    {
+      "id": "085fa2a6636bf548",
+      "title": "What Kenya and Ethiopia see in each other’s economies",
+      "link": "https://techcabal.com/2026/12/03/what-kenya-and-ethiopia-see-in-each-others-economies/",
+      "source": "TechCabal",
+      "category": "finance",
+      "summary": "Ayenew, an Ethiopian early-stage technology investor and venture builder, had moved to Nairobi in 2019 to help open Antler’s first East African office. She had been visiting Kenya for years, sometimes every few months, and watched entire blocks of Nairobi change between visits.",
+      "published": "2026-12-03T11:45:12+00:00",
+      "fetched": "2026-12-03T13:56:30.170042+00:00"
+    },
+    {
+      "id": "a26dc1e346342000",
+      "title": "Lagos Grade A+ offices rent for up to $800 per sqm in 2026 – Report",
+      "link": "https://nairametrics.com/2026/12/03/lagos-grade-a-offices-rent-for-up-to-800-per-sqm-in-2026-report/",
+      "source": "Nairametrics",
+      "category": "finance",
+      "summary": "Grade A+ office rents in Lagos range from $600 to $800 per square metre annually in 2026, reflecting the premium businesses pay for high-quality office spaces in the city's major commercial districts. The post Lagos Grade A+ offices rent for up to $800 per sqm in 2026 – Report appeared first on Nairametrics .",
+      "published": "2026-12-03T11:18:40+00:00",
+      "fetched": "2026-12-03T13:56:28.202696+00:00"
+    },
+    {
+      "id": "fdce9b6612d9b46a",
+      "title": "Dangote Refinery (DANGREF): Buy, Sell or Hold",
+      "link": "https://nairametrics.com/2026/12/03/dangote-refinery-dangref-buy-sell-or-hold/",
+      "source": "Nairametrics",
+      "category": "finance",
+      "summary": "Africa s biggest IPO has had a lively first week. Dangote Refinery rose 20% on debut to N629, then fell 10% the next day to N566.10. Early buyers took their profit, and latecomers got a second chance.",
+      "published": "2026-12-03T10:26:10+00:00",
+      "fetched": "2026-12-03T13:56:28.202748+00:00"
+    },
+    {
+      "id": "fac27862de9ea1ed",
+      "title": "Vetiva ETFs sweep top three spots with over 80% returns so far in 2026",
+      "link": "https://nairametrics.com/2026/12/03/vetiva-etfs-sweep-top-three-spots-with-over-80-returns-so-far-in-2026/",
+      "source": "Nairametrics",
+      "category": "finance",
+      "summary": "Three exchange-traded funds managed by Vetiva emerged as the best-performing ETFs listed on the Nigerian Exchange in the first eleven months of 2026, with each recording price gains above 80%. The post Vetiva ETFs sweep top three spots with over 80% returns so far in 2026 appeared first on Nairametrics .",
+      "published": "2026-12-03T09:58:45+00:00",
+      "fetched": "2026-12-03T13:56:28.202789+00:00"
+    },
+    {
+      "id": "f75e60f6b2fe50f6",
+      "title": "Mixta Africa Hands Over 60+ Homes at Ibudo Wura and Marula Park, Reinforcing Commitment to Home Delivery",
+      "link": "https://nairametrics.com/2026/12/03/mixta-africa-hands-over-60-homes-at-ibudo-wura-and-marula-park-reinforcing-commitment-to-home-delivery/",
+      "source": "Nairametrics",
+      "category": "finance",
+      "summary": "Mixta Africa, one of West Africa s leading real estate developers, has handed over more than 60 homes to homeowners at its Ibudo Wura and Marula Park developments in Lagos, reinforcing its track record of delivering residential developments and its commitment to helping customers achieve homeownership. The handover ceremony, held at Ibudo Wura, Lakowe, along the [ ] The post Mixta Africa Hands Over 60+ Homes at Ibudo Wura and Marula Park, Reinforcing Commitment to Home Delivery appeared first on Nairametrics .",
+      "published": "2026-12-03T09:53:08+00:00",
+      "fetched": "2026-12-03T13:56:28.202842+00:00"
+    },
+    {
+      "id": "e55f8d5250dde5b9",
+      "title": "Mastercard study highlights growth opportunities for SMEs across Africa",
+      "link": "https://nairametrics.com/2026/12/03/mastercard-study-highlights-growth-opportunities-for-smes-across-africa/",
+      "source": "Nairametrics",
+      "category": "finance",
+      "summary": "The case study, developed with Ipsos, covers Kenya, Nigeria, Morocco and South Africa, exploring the opportunities and challenges shaping SME growth across these markets 90% of SMEs say digital and online payments help their business grow and 91% say the same of secure transactions Capability, connectivity, capital and confidence emerge as the four foundations of [ ] The post Mastercard study highlights growth opportunities for SMEs across Africa appeared first on Nairametrics .",
+      "published": "2026-12-03T09:48:44+00:00",
+      "fetched": "2026-12-03T13:56:28.202890+00:00"
+    },
+    {
+      "id": "a0da42371b2cedfb",
+      "title": "Dangote Refinery shares tumble to N526 in early trading",
+      "link": "https://nairametrics.com/2026/12/03/dangote-refinery-shares-tumble-to-n526-in-early-trading/",
+      "source": "Nairametrics",
+      "category": "finance",
+      "summary": "Dangote Petroleum Refinery shares fell to as low as N526 per share in early market trading on Thursday, December 3, 2026, close to their initial public offering (IPO) price amid mounting selling pressure. The post Dangote Refinery shares tumble to N526 in early trading appeared first on Nairametrics .",
+      "published": "2026-12-03T09:43:52+00:00",
+      "fetched": "2026-12-03T13:56:28.202928+00:00"
+    },
+    {
+      "id": "5afab1084650ad62",
+      "title": "OPay awards N18 million to student innovators in national competition",
+      "link": "https://nairametrics.com/2026/12/03/opay-awards-n18-million-to-student-innovators-in-national-competition/",
+      "source": "Nairametrics",
+      "category": "finance",
+      "summary": "OPay has awarded N18 million to three teams of Nigerian university students who emerged winners of its 2026 National Innovation Challenge, organised in partnership with Google and the Federal Government s 3 Million Technical Talent (3MTT) programme. Team Lyrclip from Miva Open University won the competition and received the grand prize of N10 million. Team CampusCheck [ ] The post OPay awards N18 million to student innovators in national competition appeared first on Nairametrics .",
+      "published": "2026-12-03T09:20:00+00:00",
+      "fetched": "2026-12-03T13:56:28.202977+00:00"
+    },
+    {
+      "id": "f07f0f637a65c6ef",
+      "title": "UK universities face £1.4 billion income shortfall as international student numbers drop",
+      "link": "https://nairametrics.com/2026/12/03/uk-universities-face-1-4-billion-income-shortfall-as-international-student-numbers-drop/",
+      "source": "Nairametrics",
+      "category": "finance",
+      "summary": "English universities are facing a £1.4 billion reduction in projected income for the 2026/2027 academic year following a decline in international student recruitment. The post UK universities face £1.4 billion income shortfall as international student numbers drop appeared first on Nairametrics .",
+      "published": "2026-12-03T09:11:30+00:00",
+      "fetched": "2026-12-03T13:56:28.203019+00:00"
+    },
+    {
+      "id": "dc6204728c3a0cd9",
+      "title": "Visa Report: AI-Enabled Fraud and Third-Party Attacks Are Scaling Worldwide",
+      "link": "https://nairametrics.com/2026/12/03/visa-report-ai-enabled-fraud-and-third-party-attacks-are-scaling-worldwide/",
+      "source": "Nairametrics",
+      "category": "finance",
+      "summary": "Third-party incidents surged 62%., while Visa Scam Disruption identified more than $1.4 billion in potential fraud Fraud is becoming more automated, targeted and global as criminals use AI to exploit weak points across the payments ecosystem and target third-party providers that can provide access to multiple downstream payment organizations, according to the Visa (NYSE: V2026 [ ] The post Visa Report: AI-Enabled Fraud and Third-Party Attacks Are Scaling Worldwide appeared first on Nairametrics .",
+      "published": "2026-12-03T08:54:24+00:00",
+      "fetched": "2026-12-03T13:56:28.203083+00:00"
+    },
+    {
+      "id": "23276e7bd2146d2c",
+      "title": "CREDICORP Summit Declares November 30 National Consumer Credit Day, Launches SPARK in Abuja",
+      "link": "https://nairametrics.com/2026/12/03/credicorp-summit-declares-november-30-national-consumer-credit-day-launches-spark-in-abuja/",
+      "source": "Nairametrics",
+      "category": "finance",
+      "summary": "The Nigerian Consumer Credit Corporation @credicorp.ng has marked a significant milestone in its efforts to expand access to responsible consumer credit with the declaration of November 30 as National Consumer Credit Day and the launch of its SPARK initiative in Abuja.The announcements were made at the National Consumer Credit Summit 2026, held on November 30 [ ] The post CREDICORP Summit Declares November 30 National Consumer Credit Day, Launches SPARK in Abuja appeared first on Nairametrics .",
+      "published": "2026-12-03T08:41:57+00:00",
+      "fetched": "2026-12-03T13:56:28.203135+00:00"
+    },
+    {
+      "id": "7882cb708ddceaf6",
+      "title": "President Tinubu flags off 660MW coal-fired power plant in Enugu",
+      "link": "https://nairametrics.com/2026/12/03/president-tinubu-flags-off-660mw-coal-fired-power-plant-in-enugu/",
+      "source": "Nairametrics",
+      "category": "finance",
+      "summary": "President Bola Tinubu has flagged off the construction of a 660MW coal-fired power plant in Amasiodo, Ezeagu Local Government Area of Enugu State. The post President Tinubu flags off 660MW coal-fired power plant in Enugu appeared first on Nairametrics .",
+      "published": "2026-12-03T07:55:19+00:00",
+      "fetched": "2026-12-03T13:56:28.203168+00:00"
+    },
+    {
+      "id": "767b18a7fa256886",
+      "title": "BOI opens US$200 million bond offer at up to 7.65%",
+      "link": "https://nairametrics.com/2026/12/03/boi-opens-us200-million-bond-offer-at-up-to-7-65/",
+      "source": "Nairametrics",
+      "category": "finance",
+      "summary": "BOI Financing SPV Plc has opened a US$200 million Series 2-dollar bond offer, allowing eligible investors to earn regular dollar income while financing Nigerian businesses. The post BOI opens US$200 million bond offer at up to 7.65% appeared first on Nairametrics .",
+      "published": "2026-12-03T07:50:37+00:00",
+      "fetched": "2026-12-03T13:56:28.203202+00:00"
+    },
+    {
+      "id": "5a99273a2afde843",
+      "title": "CBN opens official forex market to fintechs, sets N10 billion and N20 billion capital thresholds",
+      "link": "https://nairametrics.com/2026/12/03/cbn-opens-official-forex-market-to-fintechs-sets-n10-billion-and-n20-billion-capital-thresholds/",
+      "source": "Nairametrics",
+      "category": "finance",
+      "summary": "The Central Bank of Nigeria (CBN) has opened the Nigerian Foreign Exchange Market (NFEM) to eligible fintechs and payment companies, allowing them to apply for non-bank Authorised Dealer licences under a new three-tier regulatory framework. The post CBN opens official forex market to fintechs, sets N10 billion and N20 billion capital thresholds appeared first on Nairametrics .",
+      "published": "2026-12-03T07:27:50+00:00",
+      "fetched": "2026-12-03T13:56:28.203243+00:00"
+    },
+    {
+      "id": "f15ece3da68d4499",
+      "title": "👨🏿‍🚀TechCabal Daily – ‘Crypto detective’",
+      "link": "https://techcabal.com/2026/12/03/%f0%9f%91%a8%f0%9f%8f%bf%f0%9f%9a%80techcabal-daily-crypto-detective/",
+      "source": "TechCabal",
+      "category": "finance",
+      "summary": "In today's edition: Kenya gets a crypto surveillance tool South Africa expands data-free Internet access Airtel Money Kenya gets a new MD Kenya sets AI data rules",
+      "published": "2026-12-03T06:43:58+00:00",
+      "fetched": "2026-12-03T13:56:30.170106+00:00"
+    },
+    {
+      "id": "553e8d651a914d60",
+      "title": "NELFUND disburses N400.9 billion in student loans across 325 institutions",
+      "link": "https://nairametrics.com/2026/12/03/nelfund-disburses-n400-9-billion-in-student-loans-across-325-institutions/",
+      "source": "Nairametrics",
+      "category": "finance",
+      "summary": "The Nigerian Education Loan Fund (NELFUND) has disbursed N400.9 billion in student loans, benefiting more than 1.1 million individual students across 325 tertiary institutions nationwide, since the launch of the Federal Government's student loan scheme. The post NELFUND disburses N400.9 billion in student loans across 325 institutions appeared first on Nairametrics .",
+      "published": "2026-12-03T06:36:25+00:00",
+      "fetched": "2026-12-03T13:56:28.203281+00:00"
+    },
+    {
+      "id": "74782b25fa44bb7b",
+      "title": "CBN sets N20 million annual renewal fee for IMTOs, tightens remittance rule",
+      "link": "https://nairametrics.com/2026/12/03/cbn-sets-n20-million-annual-renewal-fee-for-imtos-tightens-remittance-rule/",
+      "source": "Nairametrics",
+      "category": "finance",
+      "summary": "The Central Bank of Nigeria (CBN) has introduced a N20 million annual renewal fee for Principal International Money Transfer Operators (IMTOs) under a new regulatory framework for remittance aggregators and sub-agents. The post CBN sets N20 million annual renewal fee for IMTOs, tightens remittance rule appeared first on Nairametrics .",
+      "published": "2026-12-03T05:34:42+00:00",
+      "fetched": "2026-12-03T13:56:28.203318+00:00"
+    },
+    {
+      "id": "a3cc1406a69e78c0",
+      "title": "Nigeria begins $1.6bn fibre rollout with Katsina groundbreaking",
+      "link": "https://techcabal.com/2026/12/02/nigeria-begins-1-6bn-fibre-rollout/",
+      "source": "TechCabal",
+      "category": "finance",
+      "summary": "Nigeria broke ground on its $1.6 billion national fibre-optic project in Katsina on Wednesday, marking the start of a rollout that aims to add 90,000 kilometres of fibre to the country’s existing network.",
+      "published": "2026-12-02T18:55:17+00:00",
+      "fetched": "2026-12-03T13:56:30.170145+00:00"
+    },
+    {
+      "id": "233f68d24a4e172a",
+      "title": "Nigeria’s broadband penetration hits 60%, missing 70% target by nearly a year",
+      "link": "https://techcabal.com/2026/12/02/nigeria-broadband-penetration-hits-60/",
+      "source": "TechCabal",
+      "category": "finance",
+      "summary": "Nigeria’s broadband penetration rose to 60.08% for the first time in October 2026, according to the latest industry statistics released by the Nigerian Communications Commission (NCC), nearly a year after the government’s deadline to reach 70%.",
+      "published": "2026-12-02T15:23:38+00:00",
+      "fetched": "2026-12-03T13:56:30.170189+00:00"
+    },
+    {
+      "id": "fce3063bca97eb2d",
+      "title": "Robots could be doing household chores in just 1-2 years, Chinese EV firm says",
+      "link": "https://www.cnbc.com/2026/11/26/china-ev-xpeng-humanoid-robots-household-chores.html",
+      "source": "CNBC Finance",
+      "category": "finance",
+      "summary": "Xpeng Co-President Brian Gu shared his humanoid robot predictions with CNBC in an interview Thursday.",
+      "published": "2026-12-02T13:22:27+00:00",
+      "fetched": "2026-12-03T13:56:27.799485+00:00"
+    },
+    {
+      "id": "3269e2405cb3ac29",
+      "title": "Jensen Huang's Nvidia return shows the U.S.-China AI race is about more than chips",
+      "link": "https://www.cnbc.com/2026/11/25/jensen-huang-nvidia-ai-talent-race.html",
+      "source": "CNBC Finance",
+      "category": "finance",
+      "summary": "Jensen Huang's return as Nvidia CEO demonstrates that the U.S.-China artificial intelligence race is not just about semiconductors, but tech talent too.",
+      "published": "2026-12-02T13:21:54+00:00",
+      "fetched": "2026-12-03T13:56:27.799587+00:00"
+    },
+    {
+      "id": "224bdff40516fbe8",
+      "title": "Africa Eats writes down $7.7 million TRUK stake after fleet discrepancy",
+      "link": "https://techcabal.com/2026/12/02/africa-eats-writes-down-7-7m-truk-stake/",
+      "source": "TechCabal",
+      "category": "finance",
+      "summary": "Africa Eats, a Mauritius-listed investor in African food companies, has written off its $7.69 million investment in Rwandan trucking and cold chain startup TRUK after discovering the company operated six trucks, instead of the reported 22.",
+      "published": "2026-12-02T12:52:48+00:00",
+      "fetched": "2026-12-03T13:56:30.170224+00:00"
+    },
+    {
+      "id": "17351706ff297634",
+      "title": "Onosajerhe: How a boy who lost his sight at nine became a teacher of blind AI coders",
+      "link": "https://techcabal.com/2026/12/02/onosajerhe-training-blind-software-engineers/",
+      "source": "TechCabal",
+      "category": "finance",
+      "summary": "In this edition of My Life in Tech, JOHN ADOYI traces how Peace Onosajerhe turned early exclusion into technical mastery—from being handed video tutorials as a visually impaired learner to building BRAG26 and mentoring blind and low-vision developers in AI software engineering. In 2018, Peace Onosajerhe heard about Code Lagos, a free coding programme the [ ]",
+      "published": "2026-12-02T12:06:36+00:00",
+      "fetched": "2026-12-03T13:56:30.170274+00:00"
+    },
+    {
+      "id": "dad72ca60ca5f4c2",
+      "title": "Uber riders in Kenya report fares up to twice their usual prices",
+      "link": "https://techcabal.com/2026/12/02/uber-riders-higher-prices-kenya/",
+      "source": "TechCabal",
+      "category": "finance",
+      "summary": "Uber riders in Nairobi have reported paying up to twice their usual fares since mid-November, with some trips costing substantially more than those from competing services.",
+      "published": "2026-12-02T10:31:10+00:00",
+      "fetched": "2026-12-03T13:56:30.170303+00:00"
+    },
     {
       "id": "0faad1569c159c3a",
       "title": "Nigeria’s conundrum ahead of the 2027 election",
@@ -1102,406 +1502,6 @@
       "summary": "Central Bank of Nigeria (CBN) Governor, Olayemi Cardoso, has said only 10% of Nigerian adults borrow through formal financial channels, despite 53% saving formally. The post Cardoso: 53% of Nigerian adults save through banks, but only 10% borrow formally appeared first on Nairametrics .",
       "published": "2026-11-29T16:44:33+00:00",
       "fetched": "2026-11-29T23:23:59.035725+00:00"
-    },
-    {
-      "id": "d2c1f4c4aeb17073",
-      "title": "NGX: Retail investors record N17.75 billion net buying in October",
-      "link": "https://nairametrics.com/2026/11/29/ngx-retail-investors-record-n17-75-billion-net-buying-in-october/",
-      "source": "Nairametrics",
-      "category": "finance",
-      "summary": "Retail investors were the only net buyers among the three investor groups reported by the Nigerian Exchange in October 2026, purchasing N17.75 billion more equities than they sold. The post NGX: Retail investors record N17.75 billion net buying in October appeared first on Nairametrics .",
-      "published": "2026-11-29T15:25:15+00:00",
-      "fetched": "2026-11-29T23:23:59.035762+00:00"
-    },
-    {
-      "id": "9bdcb5f548a2c2e6",
-      "title": "NGX equity transactions rise 13.7% to N2.07 trillion in October, highest since July",
-      "link": "https://nairametrics.com/2026/11/29/ngx-equity-transactions-rise-13-7-to-n2-07-trillion-in-october-highest-since-july/",
-      "source": "Nairametrics",
-      "category": "finance",
-      "summary": "Total equity transactions on the Nigerian Exchange (NGX) increased by 13.70% month-on-month to N2.07 trillion in October 2026, from N1.82 trillion in September, representing the highest monthly transaction value since July 2026. The post NGX equity transactions rise 13.7% to N2.07 trillion in October, highest since July appeared first on Nairametrics .",
-      "published": "2026-11-29T15:11:04+00:00",
-      "fetched": "2026-11-29T23:23:59.035803+00:00"
-    },
-    {
-      "id": "227194526c9dbe4e",
-      "title": "Detty December gets costlier as Lagos and Abuja accommodation bookings surge",
-      "link": "https://nairametrics.com/2026/11/29/detty-december-gets-costlier-as-lagos-and-abuja-accommodation-bookings-surge/",
-      "source": "Nairametrics",
-      "category": "finance",
-      "summary": "Lagos has more than 30 tourism, arts, culture and entertainment events scheduled for December 2026, including major concerts featuring Nigerian and international artistes. Abuja is also attracting festive-season activity, with corporate events and entertainment programmes contributing to accommodation demand. The post Detty December gets costlier as Lagos and Abuja accommodation bookings surge appeared first on Nairametrics .",
-      "published": "2026-11-29T15:02:04+00:00",
-      "fetched": "2026-11-29T23:23:59.035851+00:00"
-    },
-    {
-      "id": "791ba272971883f0",
-      "title": "Top 10 NMX 100 company CEOs with the largest followers on LinkedIn",
-      "link": "https://nairametrics.com/2026/11/29/top-10-nmx-100-company-ceos-with-the-largest-followers-on-linkedin/",
-      "source": "Nairametrics",
-      "category": "finance",
-      "summary": "The chief executives of Nigeria’s largest companies command varying levels of visibility on LinkedIn, the professional networking platform increasingly used by business leaders to communicate corporate strategy, industry developments and investment priorities. The post Top 10 NMX 100 company CEOs with the largest followers on LinkedIn appeared first on Nairametrics .",
-      "published": "2026-11-29T14:31:05+00:00",
-      "fetched": "2026-11-29T14:37:53.070025+00:00"
-    },
-    {
-      "id": "f3af5ab020d4a1fe",
-      "title": "The Next Wave: Vodacom wants to build Kenya’s AI infrastructure. Who will pay for it?",
-      "link": "https://techcabal.com/2026/11/29/the-next-wave-vodacom-wants-to-build-kenyas-ai-infrastructure-who-will-pay-for-it/",
-      "source": "TechCabal",
-      "category": "finance",
-      "summary": "Vodacom's plan to build data centres in Kenya has a demand problem.",
-      "published": "2026-11-29T14:19:48+00:00",
-      "fetched": "2026-11-29T14:37:53.810320+00:00"
-    },
-    {
-      "id": "f7117d77e3b527f9",
-      "title": "A stock-market bottom could be forming — but the Fed remains a wild card",
-      "link": "https://www.marketwatch.com/story/a-stock-market-bottom-could-be-forming-but-the-fed-remains-a-wild-card-d777b6b8?mod=mw_rss_topstories",
-      "source": "MarketWatch Top Stories",
-      "category": "finance",
-      "summary": "Stock-market rebounds tend to give way to lower lows if they happen while the Fed is raising interest rates.",
-      "published": "2026-11-29T14:00:00+00:00",
-      "fetched": "2026-11-29T14:37:52.257880+00:00"
-    },
-    {
-      "id": "96bdcf521b6d207d",
-      "title": "NDLEA busts UK deportee producing cannabis laced with rat poison in Lagos",
-      "link": "https://nairametrics.com/2026/11/29/ndlea-busts-uk-deportee-producing-cannabis-laced-with-rat-poison-in-lagos/",
-      "source": "Nairametrics",
-      "category": "finance",
-      "summary": "The National Drug Law Enforcement Agency (NDLEA) has arrested a 46-year-old UK deportee and former convict, Rilwan Bankole, for allegedly producing a synthetic strain of cannabis known as Colorado or Colos, which he laces with rat poison. The post NDLEA busts UK deportee producing cannabis laced with rat poison in Lagos appeared first on Nairametrics .",
-      "published": "2026-11-29T13:18:57+00:00",
-      "fetched": "2026-11-29T14:37:53.070062+00:00"
-    },
-    {
-      "id": "53f177a052e31a1a",
-      "title": "Zichis CEO seeks local supply chains to curb Nigeria’s animal feed costs",
-      "link": "https://nairametrics.com/2026/11/29/zichis-ceo-seeks-local-supply-chains-to-curb-nigerias-animal-feed-costs/",
-      "source": "Nairametrics",
-      "category": "finance",
-      "summary": "Nigeria's animal feed industry needs stronger domestic raw-material supply chains, increased investment in agricultural storage and structured partnerships with farmers to reduce manufacturers' exposure to seasonal price fluctuations and supply disruptions. The post Zichis CEO seeks local supply chains to curb Nigeria’s animal feed costs appeared first on Nairametrics .",
-      "published": "2026-11-29T12:43:32+00:00",
-      "fetched": "2026-11-29T14:37:53.070097+00:00"
-    },
-    {
-      "id": "4077be40240be679",
-      "title": "How to spot online shopping scams like ‘bogus boutiques’ and AI-generated product images",
-      "link": "https://www.marketwatch.com/story/how-to-spot-bogus-boutiques-and-other-black-friday-shopping-scams-86cc182d?mod=mw_rss_topstories",
-      "source": "MarketWatch Top Stories",
-      "category": "finance",
-      "summary": "AI tools have made it even easier for scammers to create fake storefronts and misleading product listings this holiday shopping season.",
-      "published": "2026-11-29T12:36:00+00:00",
-      "fetched": "2026-11-29T14:37:52.257923+00:00"
-    },
-    {
-      "id": "47d289cb0abce76e",
-      "title": "Salesforce earnings will give a status check on how software stocks are coping with AI turmoil",
-      "link": "https://www.marketwatch.com/story/salesforce-earnings-will-give-a-status-check-on-how-software-stocks-are-coping-with-ai-turmoil-fcd62871?mod=mw_rss_topstories",
-      "source": "MarketWatch Top Stories",
-      "category": "finance",
-      "summary": "A good quarter from Adobe and Salesforce could show investors that the tech sector is about more than just artificial intelligence, analyst says.",
-      "published": "2026-11-29T12:26:00+00:00",
-      "fetched": "2026-11-29T14:37:52.257944+00:00"
-    },
-    {
-      "id": "2b165a9fc2273c88",
-      "title": "Nigeria’s foreign reserves lose $1.18 billion in 24 days, fall to $53.99 billion",
-      "link": "https://nairametrics.com/2026/11/29/nigerias-foreign-reserves-lose-1-18-billion-in-24-days-fall-to-53-99-billion/",
-      "source": "Nairametrics",
-      "category": "finance",
-      "summary": "Nigeria's gross foreign reserves declined by approximately $1.18 billion, or 2.14%, in less than a month, falling from $55.17 billion on November 2 to $53.99 billion on November 26, 2026. The post Nigeria s foreign reserves lose $1.18 billion in 24 days, fall to $53.99 billion appeared first on Nairametrics .",
-      "published": "2026-11-29T11:59:00+00:00",
-      "fetched": "2026-11-29T23:23:59.035918+00:00"
-    },
-    {
-      "id": "321de9ae22301478",
-      "title": "NCDMB commissions Monarch Alloys’ Lagos plant after $80 million investment",
-      "link": "https://nairametrics.com/2026/11/29/ncdmb-commissions-monarch-alloys-lagos-plant-after-80-million-investment/",
-      "source": "Nairametrics",
-      "category": "finance",
-      "summary": "The Nigerian Content Development and Monitoring Board (NCDMB) has commissioned a Concrete Weight Coating (CWC) plant operated by Monarch Alloys Limited in Ikorodu, Lagos State, as the company disclosed an investment of approximately $80 million in Nigeria’s oil and gas industry. The post NCDMB commissions Monarch Alloys’ Lagos plant after $80 million investment appeared first on Nairametrics .",
-      "published": "2026-11-29T11:31:10+00:00",
-      "fetched": "2026-11-29T14:37:53.070132+00:00"
-    },
-    {
-      "id": "c4bcca2f651df0c4",
-      "title": "Nigerian FMCG stocks rally 71.4% as sector begins real growth recovery – SBG Securities",
-      "link": "https://nairametrics.com/2026/11/29/nigerian-fmcg-stocks-rally-71-4-as-sector-begins-real-growth-recovery-sbg-securities/",
-      "source": "Nairametrics",
-      "category": "finance",
-      "summary": "Nigeria’s leading fast-moving consumer goods (FMCG) stocks gained an average 71.4% in naira terms between November 2025 and November 2026, slightly outperforming the Nigerian Exchange (NGX) All Share Index, which rose 68.7% over the same period. The post Nigerian FMCG stocks rally 71.4% as sector begins real growth recovery – SBG Securities appeared first on Nairametrics .",
-      "published": "2026-11-29T10:12:22+00:00",
-      "fetched": "2026-11-29T14:37:53.070166+00:00"
-    },
-    {
-      "id": "362b079acf9e9361",
-      "title": "Moniepoint CEO warns AI could displace millions of white-collar workers",
-      "link": "https://nairametrics.com/2026/11/29/moniepoint-ceo-warns-ai-could-displace-millions-of-white-collar-workers/",
-      "source": "Nairametrics",
-      "category": "finance",
-      "summary": "The Chief Executive Officer of Moniepoint, Tosin Eniolorunda, has raised concerns over the potential impact of artificial intelligence (AI) on white-collar employment, warning that millions of professionals could face job displacement as the technology increasingly takes over cognitive tasks. The post Moniepoint CEO warns AI could displace millions of white-collar workers appeared first on Nairametrics .",
-      "published": "2026-11-29T09:55:08+00:00",
-      "fetched": "2026-11-29T14:37:53.070197+00:00"
-    },
-    {
-      "id": "51eff36b2120ed8f",
-      "title": "EXCLUSIVE: MA’AM Energy, FCCPC ‘clash in court’ over Geregu ‘transaction’ probe",
-      "link": "https://nairametrics.com/2026/11/29/exclusive-maam-energy-fccpc-clash-in-court-over-geregu-transaction-probe/",
-      "source": "Nairametrics",
-      "category": "finance",
-      "summary": "MA’AM Energy Limited and the Federal Competition and Consumer Protection Commission (FCCPC) have filed court processes, arguing over the Commission’s summons and investigation notice concerning the acquisition of Geregu Power Plc, Nairametrics exclusively reports. The post EXCLUSIVE: MA’AM Energy, FCCPC ‘clash in court’ over Geregu ‘transaction’ probe appeared first on Nairametrics .",
-      "published": "2026-11-29T09:37:44+00:00",
-      "fetched": "2026-11-29T14:37:53.070230+00:00"
-    },
-    {
-      "id": "70f206e99e2d0ebb",
-      "title": "Why converting crypto to naira remains difficult – MyPadi AI CEO",
-      "link": "https://nairametrics.com/2026/11/29/why-converting-crypto-to-naira-remains-difficult-mypadi-ai-ceo/",
-      "source": "Nairametrics",
-      "category": "finance",
-      "summary": "In this exclusive interview with Nairametrics, Founder and CEO of MyPadi AI, Yakubu Quadri, said closing the gap requires building unified, compliant payment rails that link regulated Virtual Asset Service Providers (VASPs), institutional liquidity providers, and commercial banking systems. The post Why converting crypto to naira remains difficult MyPadi AI CEO appeared first on Nairametrics .",
-      "published": "2026-11-29T07:40:48+00:00",
-      "fetched": "2026-11-29T14:37:53.070276+00:00"
-    },
-    {
-      "id": "6e83d0b633eba158",
-      "title": "TCN announces two-day electricity outage on Katsina-Daura line for railway project",
-      "link": "https://nairametrics.com/2026/11/29/tcn-announces-two-day-electricity-outage-on-katsina-daura-line-for-railway-project/",
-      "source": "Nairametrics",
-      "category": "finance",
-      "summary": "The Transmission Company of Nigeria (TCN) has announced a two-day planned electricity outage on the 132kV Katsina-Daura double-circuit transmission line to allow reconstruction work along the Kano-Maradi Railway corridor. The post TCN announces two-day electricity outage on Katsina-Daura line for railway project appeared first on Nairametrics .",
-      "published": "2026-11-29T06:46:41+00:00",
-      "fetched": "2026-11-29T14:37:53.070304+00:00"
-    },
-    {
-      "id": "c9a42f7f363ad2a1",
-      "title": "My husband spent $80,000 on a boat, yet says my plans for a $100,000 pottery studio are irresponsible. Who’s right?",
-      "link": "https://www.marketwatch.com/story/my-husband-spent-80-000-on-a-boat-yet-says-my-plans-for-a-100-000-pottery-studio-are-irresponsible-whos-right-1a69436a?mod=mw_rss_topstories",
-      "source": "MarketWatch Top Stories",
-      "category": "finance",
-      "summary": "“We have $2.9 million in retirement accounts. That includes some money that we inherited about 10 years ago.”",
-      "published": "2026-11-28T18:15:00+00:00",
-      "fetched": "2026-11-28T23:00:18.460687+00:00"
-    },
-    {
-      "id": "c541b597e058d0fc",
-      "title": "The Anatomy of business resilience: Why your capital architecture dictates your survival",
-      "link": "https://nairametrics.com/2026/11/28/the-anatomy-of-business-resilience-why-your-capital-architecture-dictates-your-survival/",
-      "source": "Nairametrics",
-      "category": "finance",
-      "summary": "In the life of an enterprise, there is a dangerous illusion that growth solves all problems. Founders often believe that if top-line revenue is climbing, everything else is falling into place. But ask any seasoned corporate turnaround expert, and they will tell you a sobering truth: growth consumes cash faster than it creates it.",
-      "published": "2026-11-28T18:09:28+00:00",
-      "fetched": "2026-11-28T23:00:19.014008+00:00"
-    },
-    {
-      "id": "16b642f520301172",
-      "title": "Senator Idiat Adebule dies at 56 after brief illness",
-      "link": "https://nairametrics.com/2026/11/28/senator-idiat-adebule-dies-at-56-after-brief-illness/",
-      "source": "Nairametrics",
-      "category": "finance",
-      "summary": "Senator Idiat Oluranti Adebule, former Deputy Governor of Lagos State and incumbent lawmaker representing Lagos West Senatorial District, has died at the age of 56. The post Senator Idiat Adebule dies at 56 after brief illness appeared first on Nairametrics .",
-      "published": "2026-11-28T17:57:08+00:00",
-      "fetched": "2026-11-28T23:00:19.014041+00:00"
-    },
-    {
-      "id": "c24f6da9d22b2bb0",
-      "title": "Zichis targets N700 million monthly revenue as Nigeria’s poultry supply gap widens",
-      "link": "https://nairametrics.com/2026/11/28/zichis-targets-n700-million-monthly-revenue-as-nigerias-poultry-supply-gap-widens/",
-      "source": "Nairametrics",
-      "category": "finance",
-      "summary": "In this exclusive interview with Nairametrics, Zichis' Chief Executive Officer, Anthonia Chinyere Akabusi, discusses the company's expansion strategy, the constraints facing Nigeria's poultry and palm oil industries, and the financing challenges confronting businesses undertaking capital-intensive agricultural projects. The post Zichis targets N700 million monthly revenue as Nigeria’s poultry supply gap widens appeared first on Nairametrics .",
-      "published": "2026-11-28T17:50:51+00:00",
-      "fetched": "2026-11-28T23:00:19.014081+00:00"
-    },
-    {
-      "id": "aacfdeee09887334",
-      "title": "ROX brings its 15,000 km African Grand Tour to Nigeria, with Etihad Airways as strategic partner",
-      "link": "https://nairametrics.com/2026/11/28/rox-brings-its-15000-km-african-grand-tour-to-nigeria-with-etihad-airways-as-strategic-partner/",
-      "source": "Nairametrics",
-      "category": "finance",
-      "summary": "The Abu Dhabi-born luxury SUV brand puts Nigeria at the heart of its African journey, celebrating local culture, exploring new roads and connecting the country with a wider world. Nigeria takes centre stage as ROX brings its 15,000 km African Grand Tour to Lagos, marking an important milestone in the brand s growing presence across Africa.In [ ] The post ROX brings its 15,000 km African Grand Tour to Nigeria, with Etihad Airways as strategic partner appeared first on Nairametrics .",
-      "published": "2026-11-28T17:40:44+00:00",
-      "fetched": "2026-11-28T23:00:19.014118+00:00"
-    },
-    {
-      "id": "7cb454b871689adb",
-      "title": "Lagos among African cities sinking faster than previously estimated – Report",
-      "link": "https://nairametrics.com/2026/11/28/lagos-among-african-cities-sinking-faster-than-previously-estimated-report/",
-      "source": "Nairametrics",
-      "category": "finance",
-      "summary": "Lagos is among African coastal cities sinking faster than previously estimated, raising concerns about the city's exposure to flooding and rising sea levels. The post Lagos among African cities sinking faster than previously estimated – Report appeared first on Nairametrics .",
-      "published": "2026-11-28T17:16:24+00:00",
-      "fetched": "2026-11-28T23:00:19.014147+00:00"
-    },
-    {
-      "id": "47308ee15c7992a6",
-      "title": "Wale Tinubu, Otedola lead billionaire NGX gainers as Dangote loses N30.1 billion",
-      "link": "https://nairametrics.com/2026/11/28/wale-tinubu-otedola-lead-billionaire-ngx-gainers-as-dangote-loses-n30-1-billion/",
-      "source": "Nairametrics",
-      "category": "finance",
-      "summary": "Wale Tinubu and Femi Otedola led gains among Nigerian billionaires with listed investments on the Nigerian Exchange (NGX) between Monday, November 23, and Friday, November 27, 2026, as the combined value of their tracked holdings increased by N15.12 billion. The post Wale Tinubu, Otedola lead billionaire NGX gainers as Dangote loses N30.1 billion appeared first on Nairametrics .",
-      "published": "2026-11-28T16:08:36+00:00",
-      "fetched": "2026-11-28T23:00:19.014175+00:00"
-    },
-    {
-      "id": "6b98af0974317714",
-      "title": "What’s the most tax-efficient way to donate to charity?",
-      "link": "https://www.marketwatch.com/story/whats-the-most-tax-efficient-way-to-donate-to-charity-3f5864bb?mod=mw_rss_topstories",
-      "source": "MarketWatch Top Stories",
-      "category": "finance",
-      "summary": "How to make your donations beneficial for both you and the recipient",
-      "published": "2026-11-28T14:27:00+00:00",
-      "fetched": "2026-11-28T14:36:58.883825+00:00"
-    },
-    {
-      "id": "0d95497e0bc5f31a",
-      "title": "My husband secretly sends his ex-wife $1,500 a month after she lost her job. We have $2.4 million saved. Has he lied by omission?",
-      "link": "https://www.marketwatch.com/story/my-husband-secretly-sends-his-ex-wife-1-500-a-month-after-she-lost-her-job-we-have-2-4-million-saved-has-he-lied-by-omission-ede1972a?mod=mw_rss_topstories",
-      "source": "MarketWatch Top Stories",
-      "category": "finance",
-      "summary": "“He explained that he wasn’t trying to hide the payment, but his former wife lost her job in a medical billing company.”",
-      "published": "2026-11-28T14:01:00+00:00",
-      "fetched": "2026-11-28T14:36:58.883865+00:00"
-    },
-    {
-      "id": "6b4cfc64f47460a6",
-      "title": "Best-performing Nigerian stocks for the week ended November 27, 2026",
-      "link": "https://nairametrics.com/2026/11/28/best-performing-nigerian-stocks-for-the-week-ended-november-27-2026/",
-      "source": "Nairametrics",
-      "category": "finance",
-      "summary": "Nigerian equities extended weekly losses with the benchmark NGX All-Share Index (ASI) declining 2,748.57 basis points, or 1.11%, to 244,912.17 points from 247,660.74 points the previous week, when the market tumbled by 1.83%. The post Best-performing Nigerian stocks for the week ended November 27, 2026 appeared first on Nairametrics .",
-      "published": "2026-11-28T13:57:45+00:00",
-      "fetched": "2026-11-28T14:36:59.382317+00:00"
-    },
-    {
-      "id": "4203ebf65b41ffff",
-      "title": "Lagos unveils December 2026 calendar with over 30 tourism, entertainment events",
-      "link": "https://nairametrics.com/2026/11/28/lagos-unveils-december-2026-calendar-with-over-30-tourism-entertainment-events/",
-      "source": "Nairametrics",
-      "category": "finance",
-      "summary": "Lagos State has unveiled a December 2026 calendar featuring more than 30 tourism, arts, culture and entertainment events, including concerts by Nigerian and international artistes, fashion exhibitions, cultural festivals and year-end celebrations. The post Lagos unveils December 2026 calendar with over 30 tourism, entertainment events appeared first on Nairametrics .",
-      "published": "2026-11-28T13:40:20+00:00",
-      "fetched": "2026-11-28T14:36:59.382349+00:00"
-    },
-    {
-      "id": "4e2a168e89097cfe",
-      "title": "Nigeria’s economic crisis goes beyond APC, PDP – Zinnc CEO",
-      "link": "https://nairametrics.com/2026/11/28/nigerias-economic-crisis-goes-beyond-apc-pdp-zinnc-ceo/",
-      "source": "Nairametrics",
-      "category": "finance",
-      "summary": "The Chief Executive Officer of Zinnc, Chidozie Okonkwo, has stated that Nigeria’s deep-seated economic and structural challenges go beyond political party affiliations, urging leaders to adopt proven turnaround strategies from peer nations like Egypt. The post Nigeria’s economic crisis goes beyond APC, PDP Zinnc CEO appeared first on Nairametrics .",
-      "published": "2026-11-28T13:34:00+00:00",
-      "fetched": "2026-11-28T14:36:59.382383+00:00"
-    },
-    {
-      "id": "44b38d4ef282d18f",
-      "title": "These tech stocks may let you play defense without giving up on AI",
-      "link": "https://www.marketwatch.com/story/these-tech-stocks-may-let-you-play-defense-without-giving-up-on-ai-523ce26d?mod=mw_rss_topstories",
-      "source": "MarketWatch Top Stories",
-      "category": "finance",
-      "summary": "Amphenol, CDW, Sensata Technologies and TE Connectivity stood out when an Evercore analyst did a stress test of the hardware-related stocks he covers.",
-      "published": "2026-11-28T12:30:00+00:00",
-      "fetched": "2026-11-28T14:36:58.883897+00:00"
-    },
-    {
-      "id": "ff27e64c6e7d9723",
-      "title": "Kenya Airways targets $1.5 billion strategic investment by mid-2027",
-      "link": "https://nairametrics.com/2026/11/28/kenya-airways-targets-1-5-billion-strategic-investment-by-mid-2027/",
-      "source": "Nairametrics",
-      "category": "finance",
-      "summary": "Kenya Airways is targeting $1.5 billion in equity and debt financing from a strategic investor by mid-2027 as it seeks to strengthen its balance sheet and address mounting financial pressures. The airline s Chairman, Kiprono Kittony, disclosed this in an interview with Reuters on Friday, November 27, 2026, stating that the fundraising would involve a combination [ ] The post Kenya Airways targets $1.5 billion strategic investment by mid-2027 appeared first on Nairametrics .",
-      "published": "2026-11-28T11:34:23+00:00",
-      "fetched": "2026-11-28T14:36:59.382413+00:00"
-    },
-    {
-      "id": "df88577a94b800fa",
-      "title": "AI will not replace workers who learn to govern it – Olayinka James",
-      "link": "https://nairametrics.com/2026/11/28/ai-will-not-replace-workers-who-learn-to-govern-it-olayinka-james/",
-      "source": "Nairametrics",
-      "category": "finance",
-      "summary": "Artificial intelligence (AI) will reshape workforce requirements rather than eliminate workers who learn how to govern the technology, Olayinka James, Founder and Chief Executive Officer of AURÄI, an artificial intelligence assurance company, has said. The post AI will not replace workers who learn to govern it – Olayinka James appeared first on Nairametrics .",
-      "published": "2026-11-28T11:16:37+00:00",
-      "fetched": "2026-11-28T14:36:59.382442+00:00"
-    },
-    {
-      "id": "2459871d0a897426",
-      "title": "FCC lifts suspension of Customs recruitment training, exercise to resume",
-      "link": "https://nairametrics.com/2026/11/28/fcc-lifts-suspension-of-customs-recruitment-training-exercise-to-resume/",
-      "source": "Nairametrics",
-      "category": "finance",
-      "summary": "The Federal Character Commission (FCC) has lifted the suspension of the Nigeria Customs Service (NCS) recruitment training exercise, allowing the programme involving 3,852 newly recruited personnel to continue. The post FCC lifts suspension of Customs recruitment training, exercise to resume appeared first on Nairametrics .",
-      "published": "2026-11-28T11:15:50+00:00",
-      "fetched": "2026-11-28T14:36:59.382464+00:00"
-    },
-    {
-      "id": "ef13faee3ea1891b",
-      "title": "How two brothers turned a brokerage business into a cross-border payments fintech",
-      "link": "https://techcabal.com/2026/11/28/80eight-day-1-1000/",
-      "source": "TechCabal",
-      "category": "finance",
-      "summary": "80eight began as a brokerage firm and is now a cross border fintech that processes approximately $18 million in monthly transactions.",
-      "published": "2026-11-28T10:42:24+00:00",
-      "fetched": "2026-11-28T14:37:00.929645+00:00"
-    },
-    {
-      "id": "5d4216bd712498c6",
-      "title": "Nigeria must buy medicines as one market",
-      "link": "https://nairametrics.com/2026/11/28/nigeria-must-buy-medicines-as-one-market/",
-      "source": "Nairametrics",
-      "category": "finance",
-      "summary": "By Dr Oluwaseun Abiola Last week, President Bola Ahmed Tinubu set out why Nigeria is building a healthcare economy. He counted the progress on the supply side: more than ₦24 billion in tax and tariff waivers approved for 75 manufacturers between January 2025 and June 2026, 10 factories for priority health products under way, and [ ] The post Nigeria must buy medicines as one market appeared first on Nairametrics .",
-      "published": "2026-11-28T09:00:42+00:00",
-      "fetched": "2026-11-28T14:36:59.382495+00:00"
-    },
-    {
-      "id": "0e31a1c9acae323f",
-      "title": "TCN announces 10-hour planned power outage in parts of Abuja",
-      "link": "https://nairametrics.com/2026/11/28/tcn-announces-10-hour-planned-power-outage-in-parts-of-abuja/",
-      "source": "Nairametrics",
-      "category": "finance",
-      "summary": "The Transmission Company of Nigeria (TCN) has announced a 10-hour planned power outage in parts of Abuja on Saturday, November 28, 2026, to carry out maintenance work at the Katampe Transmission Substation. The post TCN announces 10-hour planned power outage in parts of Abuja appeared first on Nairametrics .",
-      "published": "2026-11-28T08:43:44+00:00",
-      "fetched": "2026-11-28T14:36:59.382517+00:00"
-    },
-    {
-      "id": "fb394e2c4472e45e",
-      "title": "Detty December: See movies coming to Nigerian cinemas this festive season",
-      "link": "https://nairametrics.com/2026/11/28/detty-december-see-movies-coming-to-nigerian-cinemas-this-festive-season/",
-      "source": "Nairametrics",
-      "category": "finance",
-      "summary": "Nigerian cinemas are heading into the festive season following a record year for the West African box office, which generated N15.6 billion in revenue in 2025, as local and international productions competed for a growing audience. The post Detty December: See movies coming to Nigerian cinemas this festive season appeared first on Nairametrics .",
-      "published": "2026-11-28T07:38:30+00:00",
-      "fetched": "2026-11-28T14:36:59.382539+00:00"
-    },
-    {
-      "id": "a4ae719d0d3f4e05",
-      "title": "Ovia, Elumelu, Oshin among top shareholders earning N709.7 billion in interim dividends",
-      "link": "https://nairametrics.com/2026/11/28/ovia-elumelu-oshin-among-top-shareholders-earning-n709-7-billion-in-interim-dividends/",
-      "source": "Nairametrics",
-      "category": "finance",
-      "summary": "The analysis covers nine selected NMX100 companies, defined as companies with annual turnover of N100 billion or more, whose interim dividends have been identified as relating to H1 2026. The post Ovia, Elumelu, Oshin among top shareholders earning N709.7 billion in interim dividends appeared first on Nairametrics .",
-      "published": "2026-11-28T07:31:56+00:00",
-      "fetched": "2026-11-28T14:36:59.382559+00:00"
-    },
-    {
-      "id": "a73c696be6c13f72",
-      "title": "NGX suspends trading in Coronation Insurance shares ahead of voluntary delisting",
-      "link": "https://nairametrics.com/2026/11/28/ngx-suspends-trading-in-coronation-insurance-shares-ahead-of-voluntary-delisting/",
-      "source": "Nairametrics",
-      "category": "finance",
-      "summary": "The Nigerian Exchange Limited (NGX) has suspended trading in the shares of Coronation Insurance Plc, marking a major step towards the company's voluntary delisting from the Daily Official List of the Exchange. The post NGX suspends trading in Coronation Insurance shares ahead of voluntary delisting appeared first on Nairametrics .",
-      "published": "2026-11-28T07:24:39+00:00",
-      "fetched": "2026-11-28T14:36:59.382580+00:00"
-    },
-    {
-      "id": "b07330a2b411c965",
-      "title": "Naira extends recovery to N1,376/$ as Interbank FX turnover crashes 55%",
-      "link": "https://nairametrics.com/2026/11/28/naira-extends-recovery-to-n1376-as-interbank-fx-turnover-crashes-55/",
-      "source": "Nairametrics",
-      "category": "finance",
-      "summary": "The naira extended its recovery against the United States dollar on Friday, November 27, 2026, closing at N1,376/$ for a second consecutive daily gain, as interbank foreign exchange turnover plunged by 54.53% to $106.88 million, its lowest level during the week ended November 27, 2026. The post Naira extends recovery to N1,376/$ as Interbank FX turnover crashes 55% appeared first on Nairametrics .",
-      "published": "2026-11-28T07:07:43+00:00",
-      "fetched": "2026-11-28T14:36:59.382605+00:00"
     }
   ]
 }

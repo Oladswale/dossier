@@ -1,8 +1,218 @@
 {
   "category": "real-estate",
-  "updated": "2026-12-02T09:33:47.951064+00:00",
+  "updated": "2026-12-03T13:56:45.421609+00:00",
   "count": 150,
   "items": [
+    {
+      "id": "a6782674dd545c34",
+      "title": "Jeff Bezos Thinks He Can Fix the Housing Market",
+      "link": "https://www.biggerpockets.com/blog/on-the-market-483",
+      "source": "BiggerPockets Blog",
+      "category": "real-estate",
+      "summary": "Jeff Bezos wants to build houses. The government wants to make rich homeowners even richer. And mortgage rates could come down next year.",
+      "published": "2026-12-03T12:00:13+00:00",
+      "fetched": "2026-12-03T13:56:45.073604+00:00"
+    },
+    {
+      "id": "b23e9dba6ba53884",
+      "title": "Mapped: Cities Where Home Values Are Expected To Fall in 2027",
+      "link": "https://www.realtor.com/news/trends/home-prices-forecast-2027-cities/",
+      "source": "Realtor.com News",
+      "category": "real-estate",
+      "summary": "After seeing robust COVID-19 pandemic-era price growth, cities across Texas and Florida are expected to see falling prices in 2027.",
+      "published": "2026-12-03T10:00:00+00:00",
+      "fetched": "2026-12-03T13:56:45.420583+00:00"
+    },
+    {
+      "id": "7f628c092d081a01",
+      "title": "‘Southern Charm’ Star Austen Kroll Opens the Doors to His Dream Bachelor Pad in Charleston",
+      "link": "https://www.realtor.com/news/celebrity-real-estate/southern-charm-star-austen-kroll-charleston-home/",
+      "source": "Realtor.com News",
+      "category": "real-estate",
+      "summary": "The Bravo star purchased his downtown Charleston abode in 2021 and has spent the past five years putting his personal stamp on the property.",
+      "published": "2026-12-03T09:48:00+00:00",
+      "fetched": "2026-12-03T13:56:45.420626+00:00"
+    },
+    {
+      "id": "7a488cb8fd54e5d1",
+      "title": "As America’s Churches Empty Out, a Fight Is Brewing Over Their Real Estate",
+      "link": "https://www.realtor.com/news/trends/america-church-closures-real-estate-housing-development/",
+      "source": "Realtor.com News",
+      "category": "real-estate",
+      "summary": "As West-Park Presbyterian Church fights to redevelop its property, new research shows the housing potential of America’s church-owned land.",
+      "published": "2026-12-03T05:01:00+00:00",
+      "fetched": "2026-12-03T13:56:45.420661+00:00"
+    },
+    {
+      "id": "470386c951a2afd7",
+      "title": "Disabled Veteran Says She Must Now Sell Her Home After $10K HOA Battle Over Wild Boars",
+      "link": "https://www.realtor.com/news/trends/florida-hoa-wild-boars-dispute-ridge-manor/",
+      "source": "Realtor.com News",
+      "category": "real-estate",
+      "summary": "A disabled Air Force veteran says she’s selling her Florida home after a $10,000 HOA battle over her trellises meant to deter wild boars.",
+      "published": "2026-12-02T23:03:52+00:00",
+      "fetched": "2026-12-03T13:56:45.420693+00:00"
+    },
+    {
+      "id": "023cd1c8edf5eaea",
+      "title": "Britney Spears Drops Jewelry Line and Reveals She Still Keeps Her Most Iconic Costumes Inside the Louisiana Mansion She Built Years Ago",
+      "link": "https://www.realtor.com/news/celebrity-real-estate/britney-spears-kentwood-louisiana-estate-serenity/",
+      "source": "Realtor.com News",
+      "category": "real-estate",
+      "summary": "The pop sensation purchased 7.4 acres in her hometown in 1999 and built a French Country-style abode she still has ties to today.",
+      "published": "2026-12-02T22:16:34+00:00",
+      "fetched": "2026-12-03T13:56:45.420723+00:00"
+    },
+    {
+      "id": "8814ef76d965aa3d",
+      "title": "Gilded Age Upper East Side Mansion That Formerly Served as the Cartier Family’s Pied-á-Terre Hits the Market for $65 Million",
+      "link": "https://www.realtor.com/news/unique-homes/cartier-family-upper-east-side-new-york-mansion-for-sale/",
+      "source": "Realtor.com News",
+      "category": "real-estate",
+      "summary": "Now a landmark, the historic home boasts most of its original opulence after a handful of restorations made over the past century.",
+      "published": "2026-12-02T20:18:39+00:00",
+      "fetched": "2026-12-03T13:56:45.420776+00:00"
+    },
+    {
+      "id": "cb292cf0aeb4a8ce",
+      "title": "Pedro Pascal Reveals Why He ‘Refuses To Leave’ the Los Angeles Airbnb He Rented 6 Years Ago—Despite Its Lack of Privacy",
+      "link": "https://www.realtor.com/news/celebrity-real-estate/pedro-pascal-refuses-to-leave-los-angeles-airbnb-years/",
+      "source": "Realtor.com News",
+      "category": "real-estate",
+      "summary": "The 51-year-old has spent the past six years living in a rental that he initially booked for a fortnight at the height of the pandemic.",
+      "published": "2026-12-02T19:26:05+00:00",
+      "fetched": "2026-12-03T13:56:45.420822+00:00"
+    },
+    {
+      "id": "2263cbd9e6c31bc7",
+      "title": "Why One Room in Your House Stays Freezing Cold No Matter How High You Crank the Thermostat",
+      "link": "https://www.realtor.com/advice/home-improvement/cranking-up-the-thermostat-wont-fix-one-freezing-room/",
+      "source": "Realtor.com News",
+      "category": "real-estate",
+      "summary": "Electric bills are at an all-time high, which is why more than ever you need to think about heating your home more strategically.",
+      "published": "2026-12-02T19:03:20+00:00",
+      "fetched": "2026-12-03T13:56:45.420851+00:00"
+    },
+    {
+      "id": "697e426d748abc35",
+      "title": "Miami Ex-Con Is Accused of Posing as Real Estate Broker and Promising Housing for Gift Cards",
+      "link": "https://www.realtor.com/news/trends/miami-real-estate-fraud-norberto-iglesias-arrest/",
+      "source": "Realtor.com News",
+      "category": "real-estate",
+      "summary": "Miami Springs, FL, resident Norberto Iglesias was charged with acting as an unlicensed real estate broker and fraud.",
+      "published": "2026-12-02T17:49:34+00:00",
+      "fetched": "2026-12-03T13:56:45.420876+00:00"
+    },
+    {
+      "id": "cf26beaabd49273e",
+      "title": "Taylor Swift Welcomes Julia Roberts Into Her New York City Townhouse as She Reveals Intimate Details About Her Wedding to Travis Kelce",
+      "link": "https://www.realtor.com/news/celebrity-real-estate/taylor-swift-julia-roberts-interview-new-york-city-townhouse-wedding-travis-kelce/",
+      "source": "Realtor.com News",
+      "category": "real-estate",
+      "summary": "The singer, 36, invited the Oscar-winning actress, 59, to her Tribeca residence in early November for a candid conversation.",
+      "published": "2026-12-02T17:40:04+00:00",
+      "fetched": "2026-12-03T13:56:45.420903+00:00"
+    },
+    {
+      "id": "254abc1d657bef49",
+      "title": "‘Glee’ Star Amber Riley Tearfully Asks for Support After Fire Destroys Sister’s New Apartment",
+      "link": "https://www.realtor.com/news/celebrity-real-estate/amber-riley-glee-dancing-with-the-stars-help-sister-home-fire/",
+      "source": "Realtor.com News",
+      "category": "real-estate",
+      "summary": "The \"Dancing with the Stars\" winner shared a tearful message about the importance of community during a challenging time for her family.",
+      "published": "2026-12-02T17:20:23+00:00",
+      "fetched": "2026-12-03T13:56:45.420932+00:00"
+    },
+    {
+      "id": "130b89deb118f751",
+      "title": "Chris Pratt and Katherine Schwarzenegger Finally Sell California Megamansion for $17 Million on Their Fifth Try",
+      "link": "https://www.realtor.com/news/celebrity-real-estate/chris-pratt-katherine-schwarzenegger-sell-california-mansion-under-asking-price/",
+      "source": "Realtor.com News",
+      "category": "real-estate",
+      "summary": "Pratt, 47, and Schwarzenegger, 36, initially listed the sprawling Pacific Palisades mansion for $32 million in July 2023,",
+      "published": "2026-12-02T16:30:37+00:00",
+      "fetched": "2026-12-03T13:56:45.420958+00:00"
+    },
+    {
+      "id": "115c4b6e284cad9a",
+      "title": "Baldwin Park Rents Are Falling, but Can Renters Afford To Buy in the L.A. Hot Spot?",
+      "link": "https://www.realtor.com/advice/hyperlocal/baldwin-park-rents-drop-afford-to-buy-los-angeles/",
+      "source": "Realtor.com News",
+      "category": "real-estate",
+      "summary": "According to the latest rent report from Realtor.com®, the nation s rental market is showing signs of a turnaround. October 2026 marked the first month of year-over-year rent growth since June",
+      "published": "2026-12-02T16:22:53+00:00",
+      "fetched": "2026-12-03T13:56:45.420994+00:00"
+    },
+    {
+      "id": "1d385f81bcc887e5",
+      "title": "Mortgage Applications Decline Despite Pullback in Rates and Stock Market Rally",
+      "link": "https://www.realtor.com/news/trends/mortgage-applications-rates-this-week-mba-december-2-2026/",
+      "source": "Realtor.com News",
+      "category": "real-estate",
+      "summary": "Mortgage applications declined even as interest rates decreased slightly this past week.",
+      "published": "2026-12-02T15:20:35+00:00",
+      "fetched": "2026-12-03T13:56:45.421019+00:00"
+    },
+    {
+      "id": "5691720eaa942825",
+      "title": "Inside Warren Buffett’s Surprisingly Modest Property Portfolio as He Steps Down as Berkshire Hathaway Chairman",
+      "link": "https://www.realtor.com/news/trends/warren-buffett-property-portfolio-berkshire-chairman/",
+      "source": "Realtor.com News",
+      "category": "real-estate",
+      "summary": "Berkshire Hathaway announced that Buffett has stepped down as chairman, with his son, Howard G. Buffett, taking over.",
+      "published": "2026-12-02T15:11:00+00:00",
+      "fetched": "2026-12-03T13:56:45.421047+00:00"
+    },
+    {
+      "id": "b010750ce00e6c67",
+      "title": "California Mudslides Decimate Scores of Homes, With 72-Year-Old Missing and Presumed Dead",
+      "link": "https://www.realtor.com/news/trends/california-mudslides-floods-ventura-county-homes-damaged/",
+      "source": "Realtor.com News",
+      "category": "real-estate",
+      "summary": "A 72-year-old man is presumed dead after record-breaking rainfall sent mud and floodwaters into homes across California's Ventura County.",
+      "published": "2026-12-02T15:09:16+00:00",
+      "fetched": "2026-12-03T13:56:45.421105+00:00"
+    },
+    {
+      "id": "cc6fd0b373e240d1",
+      "title": "Halle Berry Sells Hollywood Hills Mansion For $10 Million After Just 7 Weeks on the Market—Ending 21 Years of Ownership",
+      "link": "https://www.realtor.com/news/celebrity-real-estate/halle-berry-sells-hollywood-hills-mansion-after-weeks-on-the-market/",
+      "source": "Realtor.com News",
+      "category": "real-estate",
+      "summary": "The actress listed her compound for $11.9 million on Oct. 6, with records indicating that the property went under contract on Nov. 25.",
+      "published": "2026-12-02T13:58:36+00:00",
+      "fetched": "2026-12-03T13:56:45.421138+00:00"
+    },
+    {
+      "id": "a36cf74185858ac8",
+      "title": "Rental Renovations with the Highest Returns (100%+ ROIs)",
+      "link": "https://www.biggerpockets.com/blog/real-estate-1364",
+      "source": "BiggerPockets Blog",
+      "category": "real-estate",
+      "summary": "These rental renovations can get you a 100% return on your money. Invest $5,000, and get $10,000 out in home value. But it’s not just about when you sell or [ ]",
+      "published": "2026-12-02T12:00:26+00:00",
+      "fetched": "2026-12-03T13:56:45.073648+00:00"
+    },
+    {
+      "id": "5b0a3d298659c56d",
+      "title": "New Airbnb House Rules (What Changes for Hosts NOW)",
+      "link": "https://www.biggerpockets.com/blog/rookie-804",
+      "source": "BiggerPockets Blog",
+      "category": "real-estate",
+      "summary": "No more checkout chores. No more rental agreements. And a brand-new set of house rules that has hosts up in arms.",
+      "published": "2026-12-02T12:00:15+00:00",
+      "fetched": "2026-12-03T13:56:45.073683+00:00"
+    },
+    {
+      "id": "001d79dd9836ebb0",
+      "title": "Housing Forecast 2027: Mortgage Rates Near 7% Will Strain Affordability, but Buyers Gain Negotiating Power",
+      "link": "https://www.realtor.com/news/trends/housing-forecast-2027-mortgage-rates-buyers-negotiating-power/",
+      "source": "Realtor.com News",
+      "category": "real-estate",
+      "summary": "The Realtor.com 2027 forecast predicts that mortgage rates will average 6.9% and push existing-home sales to a 32-year low.",
+      "published": "2026-12-02T10:00:00+00:00",
+      "fetched": "2026-12-03T13:56:45.421164+00:00"
+    },
     {
       "id": "44b312d5a40cb840",
       "title": "Legendary Investor Warren Buffett, the ‘Oracle of Omaha,’ Dies at Age 96",
@@ -1292,216 +1502,6 @@
       "summary": "Jackman and Furness, 70, purchased the palatial West Village pad for $21 million in 2008. They then listed it in June 2022.",
       "published": "2026-11-23T13:45:46+00:00",
       "fetched": "2026-11-23T16:36:46.568571+00:00"
-    },
-    {
-      "id": "b7c172f87882101c",
-      "title": "Miley Cyrus Marries Maxx Morando in Tearful Palm Springs Ceremony—Inside Their Malibu Marital Mansion",
-      "link": "https://www.realtor.com/news/celebrity-real-estate/miley-cyrus-maxx-morando-wedding-malibu-marital-mansion/",
-      "source": "Realtor.com News",
-      "category": "real-estate",
-      "summary": "Miley Cyrus and Maxx Morando exchanged vows in an intimate Palm Springs ceremony surrounded by their closest family and friends.",
-      "published": "2026-11-23T13:19:00+00:00",
-      "fetched": "2026-11-23T16:36:46.568600+00:00"
-    },
-    {
-      "id": "af0df71c3d4226f7",
-      "title": "8 Rental Units Were All She Needed to Quit Corporate America (in 2 Years)",
-      "link": "https://www.biggerpockets.com/blog/real-estate-1360",
-      "source": "BiggerPockets Blog",
-      "category": "real-estate",
-      "summary": "Nadiyah Malbon didn’t grow up with money, so she did what most “successful” people do: go to college, get a degree, and climb the corporate ladder. But after 23 years [ ]",
-      "published": "2026-11-23T12:00:49+00:00",
-      "fetched": "2026-11-23T16:36:46.277637+00:00"
-    },
-    {
-      "id": "2ce60d6ab60386f6",
-      "title": "1 Paid-Off Rental vs. 3 Rentals with Mortgages: Which One Wins?(Rookie Reply)",
-      "link": "https://www.biggerpockets.com/blog/rookie-800",
-      "source": "BiggerPockets Blog",
-      "category": "real-estate",
-      "summary": "Should you pay off your mortgage early or buy more rental properties? The first option gives you peace of mind, while the other allows you to build wealth much faster. [ ]",
-      "published": "2026-11-23T12:00:31+00:00",
-      "fetched": "2026-11-23T16:36:46.277678+00:00"
-    },
-    {
-      "id": "7ba127d4786056f1",
-      "title": "Young Adults Living With Parents Surge Fastest in America’s Once-Affordable Regions",
-      "link": "https://www.realtor.com/news/trends/young-adults-living-with-parents-geography/",
-      "source": "Realtor.com News",
-      "category": "real-estate",
-      "summary": "Young adults living with parents rose fastest in the South and Midwest, while the Northeast improved. Housing costs aren't the whole story.",
-      "published": "2026-11-23T10:00:00+00:00",
-      "fetched": "2026-11-23T16:36:46.568627+00:00"
-    },
-    {
-      "id": "697db05d27eace16",
-      "title": "Asking Mom and Dad for Down Payment Help This Thanksgiving? Here’s How Much To Ask For",
-      "link": "https://www.realtor.com/advice/finance/down-payment-gift-money-thanksgiving-money-monday/",
-      "source": "Realtor.com News",
-      "category": "real-estate",
-      "summary": "Pass the turkey—and a check? If you're thinking about asking for some financial help over Thanksgiving, here's a number to have in mind.",
-      "published": "2026-11-23T09:39:00+00:00",
-      "fetched": "2026-11-23T16:36:46.568660+00:00"
-    },
-    {
-      "id": "785aa595523d0367",
-      "title": "Housing Week Ahead: International Demand, Home Prices, and New-Home Sales",
-      "link": "https://www.realtor.com/news/trends/housing-week-ahead-reports-indicators-november-23-2026/",
-      "source": "Realtor.com News",
-      "category": "real-estate",
-      "summary": "The coming week brings a number of key indicators and new research from the Realtor.com Economics team, despite the holiday schedule.",
-      "published": "2026-11-23T09:06:00+00:00",
-      "fetched": "2026-11-23T16:36:46.568685+00:00"
-    },
-    {
-      "id": "a08998ac27900b7a",
-      "title": "President Woodrow Wilson’s Historic Princeton Home Lists for $5.85 Million After a 7-Year Restoration",
-      "link": "https://www.realtor.com/news/unique-homes/woodrow-wilson-princeton-home-sale/",
-      "source": "Realtor.com News",
-      "category": "real-estate",
-      "summary": "President Woodrow Wilson’s 1896 Princeton, NJ Tudor Revival is for sale at $5.85M after its restoration. Look inside the historic estate.",
-      "published": "2026-11-22T18:11:00+00:00",
-      "fetched": "2026-11-22T22:53:00.918788+00:00"
-    },
-    {
-      "id": "3dfc3ef4c3e38fa0",
-      "title": "This Renovated 1949 Santa Monica Home Looks Like a Movie Set—And It Just Hit the Market for $6.9 Million",
-      "link": "https://www.realtor.com/news/unique-homes/renovated-santa-monica-canyon-retreat-for-sale/",
-      "source": "Realtor.com News",
-      "category": "real-estate",
-      "summary": "Explore a $6.9M renovated 5-bedroom retreat in Santa Monica Canyon featuring a new pool, rooftop deck, commercial gym, and canyon views.",
-      "published": "2026-11-22T17:13:00+00:00",
-      "fetched": "2026-11-22T22:53:00.918826+00:00"
-    },
-    {
-      "id": "9503df8cd80823cf",
-      "title": "Rare 25-Foot-Wide Carnegie Hill Townhouse With a Private Carriage House Lists for $11.95 Million",
-      "link": "https://www.realtor.com/news/unique-homes/rare-25-foot-wide-carnegie-hill-townhouse-with-a-private-carriage-house-lists-for-11-95-million/",
-      "source": "Realtor.com News",
-      "category": "real-estate",
-      "summary": "A rare 25-foot-wide 1899 Carnegie Hill townhouse with a private carriage house and six renovated stories hits the market in NYC for $11.95M.",
-      "published": "2026-11-22T16:02:00+00:00",
-      "fetched": "2026-11-22T22:53:00.918852+00:00"
-    },
-    {
-      "id": "0e361d45a5b341cb",
-      "title": "Inside a Secluded Cabin Hidden Right Beneath Big Sur’s Iconic Landmark",
-      "link": "https://www.realtor.com/news/unique-homes/secluded-big-sur-cabin-bixby-bridge-for-sale/",
-      "source": "Realtor.com News",
-      "category": "real-estate",
-      "summary": "A secluded Big Sur cabin tucked beneath California’s iconic Bixby Bridge was just listed for $3.65 million. Tour the hidden canyon retreat.",
-      "published": "2026-11-22T15:30:00+00:00",
-      "fetched": "2026-11-22T22:53:00.918880+00:00"
-    },
-    {
-      "id": "58e9ace32ff3e0d7",
-      "title": "Inside the $7 Million Historic Georgia Estate Straight Out of ‘Practical Magic’",
-      "link": "https://www.realtor.com/news/unique-homes/yarborough-mill-historic-estate-fairmount-georgia/",
-      "source": "Realtor.com News",
-      "category": "real-estate",
-      "summary": "Explore Yarborough Mill, a $7M historic Georgia estate on 71 acres featuring a restored Queen Anne Victorian, and 19th-century grist mill.",
-      "published": "2026-11-22T15:01:00+00:00",
-      "fetched": "2026-11-22T22:53:00.918906+00:00"
-    },
-    {
-      "id": "45c371bb232f7f4d",
-      "title": "New Development in the Heart of Florida Equestrian Country Targets Horse Lovers With Farm Lots and Bridle Paths",
-      "link": "https://www.realtor.com/news/trends/wellington-palm-beach-county-equestrian-horses-development/",
-      "source": "Realtor.com News",
-      "category": "real-estate",
-      "summary": "A new masterplanned community in the heart of Palm Beach County's equestrian country has opened sales to wealthy horse lovers.",
-      "published": "2026-11-22T14:43:00+00:00",
-      "fetched": "2026-11-22T22:53:00.918931+00:00"
-    },
-    {
-      "id": "7a7d79f84452c707",
-      "title": "The Latest Trend in Luxury Residential Amenities? Resident-Only Salons Offering Glam on Demand",
-      "link": "https://www.realtor.com/news/trends/luxury-residential-buildings-offer-resident-only-salons/",
-      "source": "Realtor.com News",
-      "category": "real-estate",
-      "summary": "Real estate developers have long courted luxury residents with wellness and recreational amenities. Glam on demand is their latest bet.",
-      "published": "2026-11-21T16:38:00+00:00",
-      "fetched": "2026-11-21T22:29:35.421100+00:00"
-    },
-    {
-      "id": "b6fb42d9680c4080",
-      "title": "A Massive 8,300-Square-Foot Log Mansion on 22 Acres in Washington Drops Below $3 Million After a Price Cut",
-      "link": "https://www.realtor.com/news/unique-homes/greenacres-wa-luxury-log-home-22-acres-for-sale/",
-      "source": "Realtor.com News",
-      "category": "real-estate",
-      "summary": "Tour a massive 8,300-square-foot hand-hewn log home on 22 wooded acres in Greenacres, WA, now listed at $2.875M after a $320,000 price cut.",
-      "published": "2026-11-21T16:04:00+00:00",
-      "fetched": "2026-11-21T22:29:35.421139+00:00"
-    },
-    {
-      "id": "7fcad52fde3d22ea",
-      "title": "Inside OldWalls: A Famous Sculptor’s $4.15 Million Stone Compound 55 Miles From New York City",
-      "link": "https://www.realtor.com/news/unique-homes/oldwalls-chester-beach-brewster-ny-historic-estate/",
-      "source": "Realtor.com News",
-      "category": "real-estate",
-      "summary": "Tour OldWalls, sculptor Chester Beach’s 1917 Brewster, NY estate on 10.5 acres with a guest studio, cottage, and horse barn.",
-      "published": "2026-11-21T14:17:00+00:00",
-      "fetched": "2026-11-21T22:29:35.421174+00:00"
-    },
-    {
-      "id": "1d32852f5825ffca",
-      "title": "How an Artsy Pennsylvania River Town Became an Architectural Powerhouse Where Old Meets New",
-      "link": "https://www.realtor.com/news/trends/new-hope-pennsylvania-architectural-powerhouse-old-meets-new/",
-      "source": "Realtor.com News",
-      "category": "real-estate",
-      "summary": "New Hope is a small, historic town in Bucks County that is punching way above its weight when it comes to architectural clout.",
-      "published": "2026-11-21T12:02:00+00:00",
-      "fetched": "2026-11-21T13:46:41.271646+00:00"
-    },
-    {
-      "id": "54a952cdae93ebcc",
-      "title": "New York’s Luxury Rental Market Sees Influx of Cash from AI Boom",
-      "link": "https://www.realtor.com/news/trends/new-york-luxury-rental-marke-ai-boom/",
-      "source": "Realtor.com News",
-      "category": "real-estate",
-      "summary": "The AI boom has expanded east from Silicon Valley to New York City, where an already tight luxury market is feeling the impact.",
-      "published": "2026-11-20T22:16:23+00:00",
-      "fetched": "2026-11-20T23:26:02.203276+00:00"
-    },
-    {
-      "id": "3e89aa6ae341ad43",
-      "title": "The Rise of the House Manager: Why Busy Families Are Outsourcing Everyday Tasks",
-      "link": "https://www.realtor.com/news/trends/house-manager-hire-help-for-home-kelly-hubbell/",
-      "source": "Realtor.com News",
-      "category": "real-estate",
-      "summary": "For busy, overscheduled families, hiring a house manager may be the key to reclaiming valuable time and reducing daily stress.",
-      "published": "2026-11-20T21:49:33+00:00",
-      "fetched": "2026-11-20T23:26:02.203300+00:00"
-    },
-    {
-      "id": "d45e9b02794767b3",
-      "title": "Miley Cyrus to Wed Maxx Morando This Weekend—Inside Their Private Malibu Marital Mansion",
-      "link": "https://www.realtor.com/news/celebrity-real-estate/miley-cyrus-maxx-morando-wedding-malibu-marital-mansion/",
-      "source": "Realtor.com News",
-      "category": "real-estate",
-      "summary": "The musicians are expected to tie the knot in a Southern California ceremony, and have been living together in Malibu for some time.",
-      "published": "2026-11-20T21:47:29+00:00",
-      "fetched": "2026-11-20T23:26:02.203319+00:00"
-    },
-    {
-      "id": "8fe6a6ed0a792420",
-      "title": "Melania Trump Shares Rare Details on Her White House Renovations and Design Plans in ‘Melania: The Series’",
-      "link": "https://www.realtor.com/news/celebrity-real-estate/melania-trump-the-series-details-first-lady-white-house-duties/",
-      "source": "Realtor.com News",
-      "category": "real-estate",
-      "summary": "The first lady opened up about her White House duties, noting that many people may not understand the scope of her role.",
-      "published": "2026-11-20T20:03:37+00:00",
-      "fetched": "2026-11-20T23:26:02.203337+00:00"
-    },
-    {
-      "id": "81dd901abf857f68",
-      "title": "Traveling Home for Thanksgiving? How Smart Buyers Turn Holiday Visits Into Neighborhood Recon",
-      "link": "https://www.realtor.com/advice/buy/thanksgiving-travel-neighborhood-recon-buying/",
-      "source": "Realtor.com News",
-      "category": "real-estate",
-      "summary": "While you're visiting family, why not also look into the neighborhood to see if you're ready to buy a new place.",
-      "published": "2026-11-20T19:01:41+00:00",
-      "fetched": "2026-11-20T23:26:02.203352+00:00"
     }
   ]
 }

@@ -1,8 +1,68 @@
 {
   "category": "education",
-  "updated": "2026-12-02T09:33:47.383937+00:00",
+  "updated": "2026-12-03T13:56:44.809244+00:00",
   "count": 150,
   "items": [
+    {
+      "id": "e80f532bbc581158",
+      "title": "Was Atlantis Real? Plato’s Lost Civilization and the Search for Its Ruins",
+      "link": "https://www.openculture.com/2026/12/was-atlantis-real-platos-lost-civilization-and-the-search-for-its-ruins.html",
+      "source": "Open Culture",
+      "category": "education",
+      "summary": "Plato’s Allegory of the Cave doesn’t usually require much explanation. Most people, even the more perceptive sort of children, grasp right away its broader implications about knowledge, entertainment, and the control of perception. Even those listeners whom the point at first eludes are seldom literal-minded enough to ask where the cave and its shadowplay-enraptured inhabitants [ ]",
+      "published": "2026-12-03T10:01:45+00:00",
+      "fetched": "2026-12-03T13:56:44.808908+00:00"
+    },
+    {
+      "id": "feabb6e82b4311cf",
+      "title": "The Revolution Has Been Digitized: View 2,400 Radical Political Posters Online",
+      "link": "https://www.openculture.com/2026/12/view-2400-radical-political-posters-online.html",
+      "source": "Open Culture",
+      "category": "education",
+      "summary": "I recently heard someone say his college-bound nephew asked him, “What’s a union?” Whether you love unions, loathe them, or remain indifferent, the fact that an ostensibly educated young person might have such a significant gap in their knowledge should cause concern. A historic labor conflict, after all, provided the occasion for Ronald Reagan to prove his [ ]",
+      "published": "2026-12-03T09:00:22+00:00",
+      "fetched": "2026-12-03T13:56:44.808968+00:00"
+    },
+    {
+      "id": "39e74a7e29566950",
+      "title": "Exploring the “quality of life” factor in drug development",
+      "link": "https://news.mit.edu/2026/thea-appelbaum-licht-quality-life-drug-development-1203",
+      "source": "MIT News",
+      "category": "education",
+      "summary": "HASTS doctoral student Thea Applebaum Licht researches the institutional, financial, and societal forces shaping the pharmaceutical industry.",
+      "published": "2026-12-03T05:00:00+00:00",
+      "fetched": "2026-12-03T13:56:43.999543+00:00"
+    },
+    {
+      "id": "3e45760a46cbbde3",
+      "title": "Protective casing for microbes may enable therapies for bacterial vaginosis, improving women’s health globally",
+      "link": "https://news.mit.edu/2026/protective-casing-microbes-may-enable-bacterial-vaginosis-therapies-1202",
+      "source": "MIT News",
+      "category": "education",
+      "summary": "A new formulation improves the viability of therapeutic bacteria that could restore balance to the vaginal microbiome, reducing the risk of STIs and preterm birth.",
+      "published": "2026-12-02T19:00:00+00:00",
+      "fetched": "2026-12-03T13:56:43.999585+00:00"
+    },
+    {
+      "id": "393f4306fe82dd60",
+      "title": "Bond-breaking reactions have a surprising preference for loops",
+      "link": "https://news.mit.edu/2026/bond-breaking-reactions-have-surprising-preference-for-loops-1202",
+      "source": "MIT News",
+      "category": "education",
+      "summary": "For the first time, chemists have shown that some enzymes preferentially target bonds based on the three-dimensional connectivity of the molecule where they’re located.",
+      "published": "2026-12-02T16:00:00+00:00",
+      "fetched": "2026-12-03T13:56:43.999619+00:00"
+    },
+    {
+      "id": "81389f82eb05d546",
+      "title": "You Can’t See Everything: A Video Essay on Nathan Fielder’s Elizabeth Holmes Documentary and the Limits of Knowing Other People",
+      "link": "https://www.openculture.com/2026/12/you-cant-see-everything.html",
+      "source": "Open Culture",
+      "category": "education",
+      "summary": "In addition to making more than $100 million at the box office, You Can See Everything is the most talked-about documentary film in years, and maybe even decades. That surely owes something to its choice of subject: Elizabeth Holmes, the founder and public face of the medical technology company Theranos, whose dramatic unraveling was chronicled in [ ]",
+      "published": "2026-12-02T10:00:37+00:00",
+      "fetched": "2026-12-03T13:56:44.809018+00:00"
+    },
     {
       "id": "368b54ecbe9f9c10",
       "title": "Father Writes a Brilliant Letter About Censorship After Son Brings Home Permission Slip to Read Fahrenheit 451",
@@ -1442,66 +1502,6 @@
       "summary": "Professor Paris Smaragdis develops computers with superhuman hearing for applications like speech recognition, music understanding, and environmental monitoring.",
       "published": "2026-10-28T04:00:00+00:00",
       "fetched": "2026-10-28T11:48:38.981378+00:00"
-    },
-    {
-      "id": "8d800dd6545c14b3",
-      "title": "Learner collaborates with MIT peers to develop book of AI insights",
-      "link": "https://news.mit.edu/2026/learner-prabha-jha-collaborates-with-mit-peers-to-develop-book-of-ai-insights-1027",
-      "source": "MIT News",
-      "category": "education",
-      "summary": "Prabha Jha used her experience with MIT Open Learning’s program for senior executives to develop AI solutions for her employer, Verizon, and to write a book.",
-      "published": "2026-10-27T20:55:00+00:00",
-      "fetched": "2026-10-27T21:31:15.760132+00:00"
-    },
-    {
-      "id": "4d4ea6b112c0672e",
-      "title": "MIT student leaders: Q&A with Angeline Peng, a leader in the Addir Fellows Interfaith Dialogue Program",
-      "link": "https://news.mit.edu/2026/mit-student-leaders-q-and-a-angeline-peng-1027",
-      "source": "MIT News",
-      "category": "education",
-      "summary": "The MIT senior in mathematics convenes and leads regular, small-group interfaith discussions to help other students — and herself — grapple with big questions.",
-      "published": "2026-10-27T20:15:00+00:00",
-      "fetched": "2026-10-27T21:31:15.760175+00:00"
-    },
-    {
-      "id": "41562b1cce987dad",
-      "title": "Secure keys strengthen protected military satellite communications",
-      "link": "https://news.mit.edu/2026/secure-keys-strengthen-protected-military-satellite-communications-1027",
-      "source": "MIT News",
-      "category": "education",
-      "summary": "Lincoln Laboratory’s new key-management architecture solves the dilemma of how to refresh cryptographic keys securely, quickly, and widely for U.S. forces.",
-      "published": "2026-10-27T19:00:00+00:00",
-      "fetched": "2026-10-27T21:31:15.760232+00:00"
-    },
-    {
-      "id": "36ec63c5b74bc303",
-      "title": "How Balzac’s Extreme Coffee Habit Fueled His Productive Writing Routine",
-      "link": "https://www.openculture.com/2026/10/how-balzacs-extreme-coffee-habit-fueled-his-productive-writing-routine.html",
-      "source": "Open Culture",
-      "category": "education",
-      "summary": "Even now, in this age when the very reading of literature is endangered — or so the articles tell us — Honoré de Balzac (1799–1850) retains a notable ability to pick up new admirers. But even though he may have a decent readership by the standards of French novelists who died in the middle of [ ]",
-      "published": "2026-10-27T09:00:13+00:00",
-      "fetched": "2026-10-27T11:08:12.964902+00:00"
-    },
-    {
-      "id": "502e851e53fb7dba",
-      "title": "A Soviet Animation of Stephen King’s Short Story “Battleground” (1986)",
-      "link": "https://www.openculture.com/2026/10/a-soviet-animation-of-stephen-kings-short-story-battleground.html",
-      "source": "Open Culture",
-      "category": "education",
-      "summary": "Stephen King has that rare, and spectacularly profitable, skill to suck you into his world and compel you to flip to the next page. And when you’re hooked, his words have the uncanny ability to simply unfold like a movie in your head. So it isn’t surprising that his books have been widely adapted to [ ]",
-      "published": "2026-10-27T07:50:30+00:00",
-      "fetched": "2026-10-27T11:08:12.964934+00:00"
-    },
-    {
-      "id": "4ef0d19f9ae051dd",
-      "title": "Origami-based construction method yields lightweight, load-bearing structures on architectural scales",
-      "link": "https://news.mit.edu/2026/origami-based-construction-method-yields-lightweight-load-bearing-structures-architecture-1027",
-      "source": "MIT News",
-      "category": "education",
-      "summary": "The modular approach could be used to erect emergency shelters or fabricate aerospace components more quickly and with less material than some techniques.",
-      "published": "2026-10-27T04:00:00+00:00",
-      "fetched": "2026-10-27T11:08:12.246296+00:00"
     }
   ]
 }
