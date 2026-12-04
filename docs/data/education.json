@@ -1,8 +1,48 @@
 {
   "category": "education",
-  "updated": "2026-12-03T13:56:44.809244+00:00",
+  "updated": "2026-12-04T09:19:38.210706+00:00",
   "count": 150,
   "items": [
+    {
+      "id": "8aef8c99e7fb0c86",
+      "title": "The Strange World of Soviet Animated Propaganda Films: When Cartoons Became Tools of Communist Propaganda",
+      "link": "https://www.openculture.com/2026/12/the-strange-world-of-soviet-animated-propaganda-films.html",
+      "source": "Open Culture",
+      "category": "education",
+      "summary": "If you’re an American of a certain age, you remember when the Soviet Union was the enemy. Those memories will be all the more vivid if you’re young enough not to have been an adult during the Cold War. By the nineteen-eighties, the notion that only America prevented the Reds from loosing a tide of [ ]",
+      "published": "2026-12-04T09:00:34+00:00",
+      "fetched": "2026-12-04T09:19:38.210481+00:00"
+    },
+    {
+      "id": "692c10fcea424444",
+      "title": "How working toward climate goals might affect housing affordability",
+      "link": "https://news.mit.edu/2026/how-working-toward-climate-goals-might-affect-housing-affordability-1203",
+      "source": "MIT News",
+      "category": "education",
+      "summary": "A new study suggests that while building energy codes help reduce carbon emissions, the financial burden falls disproportionately on low-income communities.",
+      "published": "2026-12-03T22:10:00+00:00",
+      "fetched": "2026-12-04T09:19:37.230052+00:00"
+    },
+    {
+      "id": "27c825865fd7ccff",
+      "title": "Could AI be used to predict pregnancy complications?",
+      "link": "https://news.mit.edu/2026/could-ai-be-used-predict-pregnancy-complications-1203",
+      "source": "MIT News",
+      "category": "education",
+      "summary": "Using data routinely gathered during doctor’s visits, MIT researchers looked at whether AI can help predict pregnancy complications and adverse birth outcomes.",
+      "published": "2026-12-03T22:00:00+00:00",
+      "fetched": "2026-12-04T09:19:37.230093+00:00"
+    },
+    {
+      "id": "6bbb910148edafa4",
+      "title": "Seeing the future with enterprise AI",
+      "link": "https://news.mit.edu/2026/seeing-future-with-enterprise-ai-kalyan-veeramachaneni-1203",
+      "source": "MIT News",
+      "category": "education",
+      "summary": "For more than a decade, MIT computer scientist Kalyan Veeramachaneni has explored how AI can help enterprises predict what will happen — all while solving broader problems.",
+      "published": "2026-12-03T21:35:00+00:00",
+      "fetched": "2026-12-04T09:19:37.230124+00:00"
+    },
     {
       "id": "e80f532bbc581158",
       "title": "Was Atlantis Real? Plato’s Lost Civilization and the Search for Its Ruins",
@@ -1462,46 +1502,6 @@
       "summary": "MIT engineers designed a robotic enteroscope that can inch through the hard-to-reach small intestine, making biopsies and drug delivery easier.",
       "published": "2026-10-28T18:00:00+00:00",
       "fetched": "2026-10-28T21:56:19.996396+00:00"
-    },
-    {
-      "id": "0a7d5bc2976e4709",
-      "title": "3 Questions: Why infrastructure is entering a defining era",
-      "link": "https://news.mit.edu/2026/3-questions-why-infrastructure-is-entering-defining-era-1028",
-      "source": "MIT News",
-      "category": "education",
-      "summary": "Professor Ali Jadbabaie describes how AI, digital transformation, climate change, and complex geopolitics are forcing engineers and policymakers to rethink how infrastructure is designed, built, and managed.",
-      "published": "2026-10-28T16:00:00+00:00",
-      "fetched": "2026-10-28T17:29:01.288956+00:00"
-    },
-    {
-      "id": "2120b5720fe3b8a5",
-      "title": "Inside the Making of the Sagrada Família, Barcelona’s 144-Year Megaproject",
-      "link": "https://www.openculture.com/2026/10/inside-the-making-of-the-sagrada-familia-barcelonas-144-year-megaproject.html",
-      "source": "Open Culture",
-      "category": "education",
-      "summary": "To get a sense of Sagrada Família’s popularity with YouTubers, you have only to take a look at the related Open Culture posts linked below. As will hardly escape your attention, most subjects that consistently draw the attention of the GoPro class are not nineteenth-century Catholic churches. But Antoni Gaudí’s masterpiece, whose construction alone has [ ]",
-      "published": "2026-10-28T09:00:07+00:00",
-      "fetched": "2026-10-28T11:48:39.574470+00:00"
-    },
-    {
-      "id": "3bb3dc1860566188",
-      "title": "The Vibrant Color Wheels Designed by Goethe, Newton & Other Theorists of Color (1665–1810)",
-      "link": "https://www.openculture.com/2026/10/the-vibrant-color-wheels-designed-by-goethe-newton-other-theorists.html",
-      "source": "Open Culture",
-      "category": "education",
-      "summary": "Maybe it’s the cloistered headiness of Rene Descartes, or the rigorous austerity of Isaac Newton; maybe it’s all the leathern breeches, gray waistcoats, sallow faces, and powdered wigs… but we tend not to associate Enlightenment Europe with an explosion of color theory. Yet philosophers of the late 17th and 18th centuries were obsessed with light [ ]",
-      "published": "2026-10-28T08:00:51+00:00",
-      "fetched": "2026-10-28T11:48:39.574532+00:00"
-    },
-    {
-      "id": "d60a6d6fb8dd0c55",
-      "title": "Making machines that can listen",
-      "link": "https://news.mit.edu/2026/making-machines-that-can-listen-paris-smaragdis-1028",
-      "source": "MIT News",
-      "category": "education",
-      "summary": "Professor Paris Smaragdis develops computers with superhuman hearing for applications like speech recognition, music understanding, and environmental monitoring.",
-      "published": "2026-10-28T04:00:00+00:00",
-      "fetched": "2026-10-28T11:48:38.981378+00:00"
     }
   ]
 }
