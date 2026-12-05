@@ -1,6 +1,6 @@
 {
   "category": "education",
-  "updated": "2026-12-05T14:46:43.208371+00:00",
+  "updated": "2026-12-05T23:31:25.475710+00:00",
   "count": 150,
   "items": [
     {
@@ -92,6 +92,16 @@
       "summary": "For the first time, chemists have shown that some enzymes preferentially target bonds based on the three-dimensional connectivity of the molecule where they’re located.",
       "published": "2026-12-02T16:00:00+00:00",
       "fetched": "2026-12-03T13:56:43.999619+00:00"
+    },
+    {
+      "id": "8141e5ccd7584e50",
+      "title": "Can You See Everything?: A Video Essay on Nathan Fielder’s Elizabeth Holmes Documentary and the Limits of Knowing Other People",
+      "link": "https://www.openculture.com/2026/12/you-cant-see-everything.html",
+      "source": "Open Culture",
+      "category": "education",
+      "summary": "In addition to making more than $100 million at the box office, You Can See Everything is the most talked-about documentary film in years, and maybe even decades. That surely owes something to its choice of subject: Elizabeth Holmes, the founder and public face of the medical technology company Theranos, whose dramatic unraveling was chronicled in [ ]",
+      "published": "2026-12-02T10:00:37+00:00",
+      "fetched": "2026-12-05T23:31:25.475525+00:00"
     },
     {
       "id": "81389f82eb05d546",
@@ -1492,16 +1502,6 @@
       "summary": "MIT researchers showed that the APOE4 gene variant suppresses molecular signaling needed for oligodendrocytes to myelinate neurons and also demonstrated a proof-of-concept fix.",
       "published": "2026-10-28T18:25:00+00:00",
       "fetched": "2026-10-28T21:56:19.996366+00:00"
-    },
-    {
-      "id": "3d6069b91abc8c08",
-      "title": "A soft robot could help doctors diagnose and treat disorders of the small intestine",
-      "link": "https://news.mit.edu/2026/soft-robot-could-help-doctors-diagnose-treat-small-intestine-disorders-1028",
-      "source": "MIT News",
-      "category": "education",
-      "summary": "MIT engineers designed a robotic enteroscope that can inch through the hard-to-reach small intestine, making biopsies and drug delivery easier.",
-      "published": "2026-10-28T18:00:00+00:00",
-      "fetched": "2026-10-28T21:56:19.996396+00:00"
     }
   ]
 }

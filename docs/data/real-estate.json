@@ -1,8 +1,18 @@
 {
   "category": "real-estate",
-  "updated": "2026-12-05T14:46:43.784035+00:00",
+  "updated": "2026-12-05T23:31:26.015230+00:00",
   "count": 150,
   "items": [
+    {
+      "id": "69d6e1660de1eb95",
+      "title": "Cedar Home With Teton Views 20 Minutes From Jackson Hole Slopes Lists for $3.7 Million",
+      "link": "https://www.realtor.com/news/unique-homes/this-jackson-hole-cabin-is-just-20-minutes-from-skiing/",
+      "source": "Realtor.com News",
+      "category": "real-estate",
+      "summary": "A 5-bedroom cedar home in Wilson, WY, with Teton views and 2.66 acres near Jackson Hole Mountain Resort is listed for $3.69 million.",
+      "published": "2026-12-05T17:01:00+00:00",
+      "fetched": "2026-12-05T23:31:26.014664+00:00"
+    },
     {
       "id": "3cd203f839da8ecb",
       "title": "‘Scaling Down’ Is Key to Designing Charming Neighborhoods, Says This Urban Planner",
@@ -1492,16 +1502,6 @@
       "summary": "Mortgage applications increased last week, despite high interest rates, inflation concerns, and a wobbly stock market.",
       "published": "2026-11-25T14:53:12+00:00",
       "fetched": "2026-11-25T16:15:24.825397+00:00"
-    },
-    {
-      "id": "d2f0d596871f1018",
-      "title": "Oven Fires Surge This Time of Year—Here Is How Homeowners Can Protect Their Kitchen Over the Holidays",
-      "link": "https://www.realtor.com/advice/home-improvement/holiday-cooking-fires-oven-stove-precautions/",
-      "source": "Realtor.com News",
-      "category": "real-estate",
-      "summary": "A standard homeowners policy covers accidental fire damage, but you can save yourself from a cooking fire accident before it starts.",
-      "published": "2026-11-25T14:19:16+00:00",
-      "fetched": "2026-11-25T16:15:24.825417+00:00"
     }
   ]
 }
