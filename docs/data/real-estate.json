@@ -1,8 +1,98 @@
 {
   "category": "real-estate",
-  "updated": "2026-12-04T19:57:38.270200+00:00",
+  "updated": "2026-12-05T04:51:23.068955+00:00",
   "count": 150,
   "items": [
+    {
+      "id": "5baa105bccd7762e",
+      "title": "Tale of Two Floridas: How the Sunshine State’s Housing Markets Will Diverge in 2027",
+      "link": "https://www.realtor.com/news/trends/florida-home-prices-2027-housing-forecast/",
+      "source": "Realtor.com News",
+      "category": "real-estate",
+      "summary": "Jacksonville is among the top metros for home values in the Realtor.com 2027 Housing Forecast, with a projected 7.4% increase over 2026.",
+      "published": "2026-12-04T23:23:56+00:00",
+      "fetched": "2026-12-05T04:51:23.068373+00:00"
+    },
+    {
+      "id": "df9ff2e667d86e99",
+      "title": "‘RHONY’ Star Daisy Toye Defends Sleeping in Separate Beds from Her Husband and Keeping a Wine Fridge in Her Son’s Room",
+      "link": "https://www.realtor.com/news/reality-tv/daisy-toye-real-housewives-new-york-city-apartment-sleeping/",
+      "source": "Realtor.com News",
+      "category": "real-estate",
+      "summary": "The reality star is once again causing a stir for her living arrangements after sharing she sleeps apart from her husband.",
+      "published": "2026-12-04T22:03:10+00:00",
+      "fetched": "2026-12-05T04:51:23.068402+00:00"
+    },
+    {
+      "id": "9045824b48c22a46",
+      "title": "Kentucky Castle Is Listed for $22 Million After Hidden Camera Allegations Against Disgraced Ex-CEO",
+      "link": "https://www.realtor.com/news/trends/kentucky-castle-sale-listing-wes-henderson-hidden-camera/",
+      "source": "Realtor.com News",
+      "category": "real-estate",
+      "summary": "Bourbon distiller Wes Henderson is being sued over allegations that he secretly recorded family members at his Florida and Kentucky homes.",
+      "published": "2026-12-04T21:56:00+00:00",
+      "fetched": "2026-12-05T04:51:23.068421+00:00"
+    },
+    {
+      "id": "a5d9e77713257c97",
+      "title": "Do Home Seekers Need To Sign a Contract To Tour Homes?",
+      "link": "https://www.realtor.com/advice/buy/home-tour-without-agent-contract/",
+      "source": "Realtor.com News",
+      "category": "real-estate",
+      "summary": "Are you required to sign with an agent for a home tour? If you're a serious buyer, the answer may be yes. We break it down.",
+      "published": "2026-12-04T21:30:00+00:00",
+      "fetched": "2026-12-05T04:51:23.068439+00:00"
+    },
+    {
+      "id": "2d97ac63abce0f28",
+      "title": "Zendaya and Tom Holland’s Home Is Filled with Ancestral Artifacts and an Unplanned New Addition to Their Family",
+      "link": "https://www.realtor.com/news/celebrity-real-estate/zendaya-tom-holland-home-new-addition-family-artifacts/",
+      "source": "Realtor.com News",
+      "category": "real-estate",
+      "summary": "The movie star newlyweds are making a cozy home in Los Angeles, where they have their hands full with a new addition.",
+      "published": "2026-12-04T21:25:05+00:00",
+      "fetched": "2026-12-05T04:51:23.068461+00:00"
+    },
+    {
+      "id": "ac0e1ee7cd468e32",
+      "title": "16 Neighbors Bought Their Trailer Park Before Investors Could Swoop In—Now They Control Their Own Future",
+      "link": "https://www.realtor.com/news/trends/residents-bought-trailer-park-manufactured-homes/",
+      "source": "Realtor.com News",
+      "category": "real-estate",
+      "summary": "Owning their community can save residents thousands of dollars every year in reduced rents and maintenance fees.",
+      "published": "2026-12-04T20:46:42+00:00",
+      "fetched": "2026-12-05T04:51:23.068479+00:00"
+    },
+    {
+      "id": "91701d1ff8276f1f",
+      "title": "Jaime Pressly Arrested on Suspicion of DUI in Studio City—Months After Revealing the Struggles of Balancing Work and Home Life",
+      "link": "https://www.realtor.com/news/celebrity-real-estate/jaime-pressly-arrested-dui-suspicion-los-angeles-california/",
+      "source": "Realtor.com News",
+      "category": "real-estate",
+      "summary": "The \"All's Fair\" actress spent nearly six hours in jail, months after opening up about the struggle of balancing work and home life.",
+      "published": "2026-12-04T20:44:17+00:00",
+      "fetched": "2026-12-05T04:51:23.068499+00:00"
+    },
+    {
+      "id": "9e45856d57023aa8",
+      "title": "Dax Shepard Reveals Why He and Kristen Bell Sleep in Separate Bedrooms at Their $4.3 Million Los Angeles Home",
+      "link": "https://www.realtor.com/news/celebrity-real-estate/dax-shepard-kristen-bell-sleep-in-separate-beds/",
+      "source": "Realtor.com News",
+      "category": "real-estate",
+      "summary": "The actor made the candid admission during his podcast, explaining that he and his wife have adopted different sleeping arrangements.",
+      "published": "2026-12-04T20:25:01+00:00",
+      "fetched": "2026-12-05T04:51:23.068534+00:00"
+    },
+    {
+      "id": "6b291c87ed5e781d",
+      "title": "Country Star Julie Roberts Left Searching for a New Home Just Weeks Before Christmas After Fire Ravages Her Tennessee Residence",
+      "link": "https://www.realtor.com/news/celebrity-real-estate/country-star-julie-roberts-searching-for-new-home-fire-ravages-tennessee-residence/",
+      "source": "Realtor.com News",
+      "category": "real-estate",
+      "summary": "The 47-year-old musician took to Instagram to share the heartbreaking news, revealing that a fire broke out at her family's residence.",
+      "published": "2026-12-04T20:07:25+00:00",
+      "fetched": "2026-12-05T04:51:23.068552+00:00"
+    },
     {
       "id": "f513cd26e1e78045",
       "title": "Michigan Home Where Remains of 4 Murdered Women Were Discovered Sells for $245K",
@@ -1412,96 +1502,6 @@
       "summary": "Umansky revealed buyers are drawn to properties where they can retreat from view, feel secure, and build a wellness routine.",
       "published": "2026-11-25T13:34:06+00:00",
       "fetched": "2026-11-25T16:15:24.825469+00:00"
-    },
-    {
-      "id": "5e4bba7458f6f854",
-      "title": "Why I’m Moving (More) Money Into Passive Real Estate in 2027",
-      "link": "https://www.biggerpockets.com/blog/real-estate-1361",
-      "source": "BiggerPockets Blog",
-      "category": "real-estate",
-      "summary": "Everyone’s familiar with the core benefits of real estate investing: consistent income, appreciation, tax advantages, and more. But what if you could capture those benefits without dealing with tenants, termites, [ ]",
-      "published": "2026-11-25T12:00:53+00:00",
-      "fetched": "2026-11-25T16:15:24.670052+00:00"
-    },
-    {
-      "id": "849873ad453e8340",
-      "title": "The Bulletproof BRRRR Method in 2026",
-      "link": "https://www.biggerpockets.com/blog/rookie-801",
-      "source": "BiggerPockets Blog",
-      "category": "real-estate",
-      "summary": "Today’s guest is buying a perfect BRRRR tomorrow. Even with today’s interest rates, even in this housing market, Zach Kepes is still making serious money with the strategy everyone has [ ]",
-      "published": "2026-11-25T12:00:35+00:00",
-      "fetched": "2026-11-25T16:15:24.670079+00:00"
-    },
-    {
-      "id": "06d15e76c3662336",
-      "title": "EXCLUSIVE: Inside the $2.5 Million Laurel Canyon Home Once Rented by the Hitmaker Behind Harry Styles’ ‘Harry’s House’ and Miley Cyrus’ ‘Flowers’",
-      "link": "https://www.realtor.com/news/celebrity-real-estate/los-angeles-home-rented-by-kid-harpoon-harry-styles-music-for-sale/",
-      "source": "Realtor.com News",
-      "category": "real-estate",
-      "summary": "The Grammy-winning producer previously rented the 1957 Laurel Canyon home that’s now on the market for $2.5 million.",
-      "published": "2026-11-25T12:00:00+00:00",
-      "fetched": "2026-11-25T16:15:24.825493+00:00"
-    },
-    {
-      "id": "4e15dd1cc4ffb166",
-      "title": "Foreign Buyers Pull Back From U.S., but Canadian Snowbirds Widen Their Lead",
-      "link": "https://www.realtor.com/news/trends/canadian-snowbirds-widen-lead-international-demand-report-november-2026/",
-      "source": "Realtor.com News",
-      "category": "real-estate",
-      "summary": "Canadian homebuyers expanded their U.S. housing market lead in October as European buyer traffic hit a seven-year low.",
-      "published": "2026-11-25T10:00:00+00:00",
-      "fetched": "2026-11-25T16:15:24.825509+00:00"
-    },
-    {
-      "id": "ab9dc48d786c0ef7",
-      "title": "‘The Murder of JonBenét Ramsey’ Puts Family’s Former Boulder, CO, Residence in the Spotlight Once Again",
-      "link": "https://www.realtor.com/news/trends/murder-of-jonbenet-ramsey-netflix-series-boulder-colorado-home/",
-      "source": "Realtor.com News",
-      "category": "real-estate",
-      "summary": "The infamous cold case is regaining attention with an upcoming Netflix limited series starring Melissa McCarthy and Clive Owen.",
-      "published": "2026-11-25T00:03:37+00:00",
-      "fetched": "2026-11-25T01:40:21.413145+00:00"
-    },
-    {
-      "id": "0f72e5088325138a",
-      "title": "Amazon Tiny Homes Are Listed for Almost $25,000—but Can You Actually Live in Them?",
-      "link": "https://www.realtor.com/news/trends/amazon-tiny-homes-ban-zoning-insurance-risks/",
-      "source": "Realtor.com News",
-      "category": "real-estate",
-      "summary": "Amazon bans tiny homes, yet $20,000 prefabs still appear. See how sellers skirt the rules—and the zoning and insurance risks buyers face.",
-      "published": "2026-11-24T22:44:01+00:00",
-      "fetched": "2026-11-25T16:15:24.825538+00:00"
-    },
-    {
-      "id": "a761c7ef673fdd8f",
-      "title": "Amazon Explicitly Bans Tiny Homes—Here’s How Sellers Are Sneaking $20K Prefabs Onto the Site Anyway",
-      "link": "https://www.realtor.com/news/trends/amazon-tiny-homes-ban-zoning-insurance-risks/",
-      "source": "Realtor.com News",
-      "category": "real-estate",
-      "summary": "Amazon bans tiny homes, yet $20,000 prefabs still appear. See how sellers skirt the rules—and the zoning and insurance risks buyers face.",
-      "published": "2026-11-24T22:44:01+00:00",
-      "fetched": "2026-11-25T01:40:21.413179+00:00"
-    },
-    {
-      "id": "acc0d6495f1bf494",
-      "title": "If the AI Bubble Pops, Here’s What It Means for Your Home’s Value",
-      "link": "https://www.realtor.com/advice/finance/ai-bubble-housing-market-home-prices/",
-      "source": "Realtor.com News",
-      "category": "real-estate",
-      "summary": "The AI boom has helped drive housing demand. Its collapse could threaten the wealth of homeowners who have never invested in tech stocks.",
-      "published": "2026-11-24T22:32:00+00:00",
-      "fetched": "2026-11-25T01:40:21.413202+00:00"
-    },
-    {
-      "id": "cdbce1afd98e97ce",
-      "title": "U.S. Army Triggers Massive Lead-Explosive Blast in Iowa as Locals Brace for Potentially Toxic Plume",
-      "link": "https://www.realtor.com/news/trends/iowa-residents-evacuate-army-lead-explosive-detonation/",
-      "source": "Realtor.com News",
-      "category": "real-estate",
-      "summary": "Iowa residents are advised to evacuate or shelter in place as the U.S. Army prepares to detonate 9,700 pounds of unstable lead azide.",
-      "published": "2026-11-24T21:16:45+00:00",
-      "fetched": "2026-11-26T01:13:21.339692+00:00"
     }
   ]
 }

@@ -1,8 +1,178 @@
 {
   "category": "entertainment",
-  "updated": "2026-12-04T19:57:36.667609+00:00",
+  "updated": "2026-12-05T04:51:21.815483+00:00",
   "count": 150,
   "items": [
+    {
+      "id": "8f689cafd1288f52",
+      "title": "Trump Issues Order Renaming San Bernadino National Forest After John Wayne",
+      "link": "https://variety.com/2026/politics/news/trump-order-san-bernadino-national-forest-renamed-john-wayne-1236966451/",
+      "source": "Variety",
+      "category": "entertainment",
+      "summary": "President Donald Trump issued an order renaming the San Bernardino National Forest in Southern California as “John Wayne National Forest.” The move comes after the Orange County board of supervisors voted Tuesday to strip Wayne s name off the county s airport 47 years after it was renamed in honor of the Oscar-winning actor. Trump announced the [ ]",
+      "published": "2026-12-05T04:22:47+00:00",
+      "fetched": "2026-12-05T04:51:21.646236+00:00"
+    },
+    {
+      "id": "0a0bd6f843f2cc2f",
+      "title": "Trump Pardons Anuel AA for Gun Possession Charge That Landed Rapper in Jail for 30 Months",
+      "link": "https://www.rollingstone.com/music/music-news/trump-pardons-anuel-aa-gun-possession-charge-1235670431/",
+      "source": "Rolling Stone",
+      "category": "entertainment",
+      "summary": "The Puerto Rican artist previously appeared at a rally for Trump and supported his run for a second term",
+      "published": "2026-12-05T02:01:19+00:00",
+      "fetched": "2026-12-05T04:51:21.715729+00:00"
+    },
+    {
+      "id": "ed5352ff5fc073c1",
+      "title": "U2 Are Heading on Their First Major Tour Since 2019 — Here’s Where You Can Find Tickets",
+      "link": "https://www.rollingstone.com/product-recommendations/tickets/where-to-buy-u2-greatest-show-on-earth-tour-tickets-1235670294/",
+      "source": "Rolling Stone",
+      "category": "entertainment",
+      "summary": "The band will bring their latest album to stadiums next year, with stubs selling quickly online",
+      "published": "2026-12-05T01:30:00+00:00",
+      "fetched": "2026-12-05T04:51:21.715754+00:00"
+    },
+    {
+      "id": "4deac67479592ef9",
+      "title": "Billie Holiday Gets Trump Pardon for 1940s Drug Case",
+      "link": "https://variety.com/2026/music/news/billie-holiday-trump-pardon-drug-case-1236966361/",
+      "source": "Variety",
+      "category": "entertainment",
+      "summary": "President Trump has granted a posthumous pardon to jazz icon Billie Holiday for her 1947 conviction on a drug possession charge, for which she was sentenced to a year in jail. Holiday, whose legal name was Eleanora Fagan, was added to the Justice Department s pardon website on Friday. Trump also granted a pardon to boxer [ ]",
+      "published": "2026-12-05T01:19:47+00:00",
+      "fetched": "2026-12-05T04:51:21.646272+00:00"
+    },
+    {
+      "id": "b1a0200e014108e3",
+      "title": "Phoebe Bridgers on Her ‘Primetime’ Acting Debut, and Rocking Her Original Theme Song ‘On Video’ on Tour: ‘Seeing Boyfriends or Fathers Who Got Dragged Along Headbang Is a Blast’",
+      "link": "https://variety.com/2026/music/news/phoebe-bridgers-primetime-song-on-video-film-acting-debut-1236966342/",
+      "source": "Variety",
+      "category": "entertainment",
+      "summary": "Before Primetime, the very accomplished Phoebe Bridgers had a couple of achievements missing from her resume that many musicians can t wait to take care of: acting in a film, and doing a song for a film. She had a natural reluctance about both, but first playing a supporting role and then being asked to also [ ]",
+      "published": "2026-12-05T00:54:59+00:00",
+      "fetched": "2026-12-05T04:51:21.646308+00:00"
+    },
+    {
+      "id": "4b8004f72d11368b",
+      "title": "Sanfic Standout ‘Hot Springs’ Boarded by Amore Cine, Behind Berlin Winner ‘The Message’ (EXCLUSIVE)",
+      "link": "https://variety.com/2026/film/global/sanfic-standout-hot-springs-gema-films-amore-cine-1236966371/",
+      "source": "Variety",
+      "category": "entertainment",
+      "summary": "Spain-based Amore Cine has boarded Armín Marchesini Weihmuller’s “Hot Springs,” a big hit at Chile’s Sanfic Industria last month, one of South America’s key industry meets. Sweeping nearly half the awards on offer at Sanfic Industria’s Work in Progress Iberoamericana, its industry centerpiece, “Hot Springs” (“Las Termas”), produced by Gema Juárez Allen’s Buenos Aires-based Gema [ ]",
+      "published": "2026-12-05T00:30:16+00:00",
+      "fetched": "2026-12-05T04:51:21.646345+00:00"
+    },
+    {
+      "id": "17ae538efc86fbff",
+      "title": "Trump Posthumously Pardons Billie Holiday for Drug Conviction Nearly 70 Years After Singer’s Death",
+      "link": "https://www.rollingstone.com/music/music-news/trump-pardons-billie-holiday-posthumously-1235670412/",
+      "source": "Rolling Stone",
+      "category": "entertainment",
+      "summary": "Holiday was performing in Philadelphia in 1947 when federal authorities burst through her hotel room in a raid",
+      "published": "2026-12-04T23:33:51+00:00",
+      "fetched": "2026-12-05T04:51:21.715773+00:00"
+    },
+    {
+      "id": "cc9f446ca071c25f",
+      "title": "‘Toy Story 5’ Director Andrew Stanton on Returning to the Franchise, Exploring Jessie’s Arc, and Landing Taylor Swift",
+      "link": "https://variety.com/2026/artisans/news/toy-story-5-andrew-stanton-jessie-arc-taylor-swift-1236966281/",
+      "source": "Variety",
+      "category": "entertainment",
+      "summary": "If anyone is an expert on the “Toy Story” franchise, it’s director Andrew Stanton. Stanton has worked at Pixar for over 30 years; he co-wrote the screenplay for the first “Toy Story” and the subsequent films.It was only natural that when he was asked to be involved in the latest film, “Toy Story 5,” he [ ]",
+      "published": "2026-12-04T23:25:00+00:00",
+      "fetched": "2026-12-05T04:51:21.646377+00:00"
+    },
+    {
+      "id": "43bafcd52713f4c9",
+      "title": "‘Spider-Man: Beyond the Spider-Verse’ Duo Phil Lord and Chris Miller Tease Old and New Variants as Eye-Popping First Footage Drops Online",
+      "link": "https://variety.com/2026/film/news/spider-man-beyond-the-spider-verse-phil-lord-chris-miller-1236962558/",
+      "source": "Variety",
+      "category": "entertainment",
+      "summary": "Phil Lord and Chris Miller talked all things Miles Morales during a Q A at the Imax headquarters in Los Angeles following a screening of the Spider-Man: Beyond the Spider-Verse trailer. The longtime duo touched on everything from their favorite things about franchise star Shameik Moore to the pressures of closing out the Spider-Verse franchise. Lord [ ]",
+      "published": "2026-12-04T23:12:11+00:00",
+      "fetched": "2026-12-05T04:51:21.646410+00:00"
+    },
+    {
+      "id": "c7f1a019e3a0fbc6",
+      "title": "Black Bear Chief Teddy Schwarzman Calls for Peace and Speaking Out in the Face of Antisemitism at Jewish Federation of Los Angeles Gala",
+      "link": "https://variety.com/2026/biz/news/teddy-schwarzman-jewish-federation-la-black-bear-1236965795/",
+      "source": "Variety",
+      "category": "entertainment",
+      "summary": "“Everyone in this room is very pro-Palestinian,” Black Bear CEO Teddy Schwarzman said Thursday night as he was honored by the Jewish Federation of Los Angeles at its annual fundraising gala. Schwarzman was recognized by the Jewish Federation’s Los Angeles arm for the work that he has championed over the past 15 years with his [ ]",
+      "published": "2026-12-04T22:28:33+00:00",
+      "fetched": "2026-12-05T04:51:21.646442+00:00"
+    },
+    {
+      "id": "4da050deb4e6b5b7",
+      "title": "29 Best Movies New to Streaming in December: ‘Cliff Booth,’ ‘La Bola Negra,’ ‘Practical Magic 2’ and Does ‘Spider-Man: Brand New Day’ Finally Hit Netflix?",
+      "link": "https://variety.com/lists/best-movies-streaming-december-2026/",
+      "source": "Variety",
+      "category": "entertainment",
+      "summary": "The end of 2026 is upon us, and Netflix is closing out of the year with a massive bang. The streamer is sure to be the go-to destination for home viewing in December thanks to the arrival of one of the biggest movies of all time, the launch of a few major Oscar contenders and [ ]",
+      "published": "2026-12-04T22:20:00+00:00",
+      "fetched": "2026-12-05T04:51:21.646471+00:00"
+    },
+    {
+      "id": "f3d1f3db5df14e83",
+      "title": "Bad Bunny Wins Again, Judge Upholds Ruling to Gut Lawsuit Targeting Reggaeton Songs",
+      "link": "https://www.rollingstone.com/music/music-news/bad-bunny-drake-daddy-yankee-fish-market-reggaeton-ruling-1235670265/",
+      "source": "Rolling Stone",
+      "category": "entertainment",
+      "summary": "\"We're just very relieved the judge saw it our way,\" Bad Bunny's lawyer Kenneth D. Freundlich told Rolling Stone as he left the hearing Friday",
+      "published": "2026-12-04T22:11:35+00:00",
+      "fetched": "2026-12-05T04:51:21.715791+00:00"
+    },
+    {
+      "id": "cb4380dc1ada5ca2",
+      "title": "YouTube to Demonetize AI-Generated Music Across Platform, Introduce Tool to Detect Vocal Deepfakes",
+      "link": "https://variety.com/2026/music/news/youtube-demonetize-ai-music-1236966009/",
+      "source": "Variety",
+      "category": "entertainment",
+      "summary": "YouTube plans to demonetize AI-generated music across much of its platform, Variety has learned, dealing a blow to a wave of AI-powered tracks as record labels and platforms seek to curb the risk of revenue loss from the rise of “slop” tunes. Fully AI-generated tracks will be removed from its subscription royalty pool, according to two [ ]",
+      "published": "2026-12-04T21:43:11+00:00",
+      "fetched": "2026-12-05T04:51:21.646515+00:00"
+    },
+    {
+      "id": "3fccbf1ff98c5632",
+      "title": "Courteney Cox to Play Serial Killer Dorothea Puente in Developing Netflix Series",
+      "link": "https://variety.com/2026/tv/news/courteney-cox-dorothea-puente-netflix-show-1236966177/",
+      "source": "Variety",
+      "category": "entertainment",
+      "summary": "Courteney Cox has found her next role in Dorothea Puente. The Friends and Scream star will play the notorious California serial killer in a Netflix series in the works titled Dorothea, Variety has confirmed. The limited drama series hails from Sex and the City executive producer Jenny Bicks and former NBCUniversal TV chief Susan Rovner, [ ]",
+      "published": "2026-12-04T21:34:00+00:00",
+      "fetched": "2026-12-05T04:51:21.646546+00:00"
+    },
+    {
+      "id": "31826b7b66e76131",
+      "title": "DIRECTV Packages: How to Choose Between MyEntertainment and MySports Genre Packs",
+      "link": "https://www.rollingstone.com/product-recommendations/lifestyle/directv-myentertainment-vs-mysports-genre-pack-differences-1235670228/",
+      "source": "Rolling Stone",
+      "category": "entertainment",
+      "summary": "Here's what to know about two of DIRECTV's most popular streaming plans",
+      "published": "2026-12-04T21:30:00+00:00",
+      "fetched": "2026-12-05T04:51:21.715805+00:00"
+    },
+    {
+      "id": "f1685dac942c7d3f",
+      "title": "Johnny Cash Estate Settles Lawsuit With Coca-Cola Over Soundalike Ad",
+      "link": "https://www.rollingstone.com/music/music-news/johnny-cash-estate-settles-coca-cola-lawsuit-soundalike-ad-1235670299/",
+      "source": "Rolling Stone",
+      "category": "entertainment",
+      "summary": "Country legend's estate and soda makers reach agreement over a year after lawsuit brought forth by the ELVIS Act",
+      "published": "2026-12-04T21:08:57+00:00",
+      "fetched": "2026-12-05T04:51:21.715820+00:00"
+    },
+    {
+      "id": "d4f5d446e716fa3c",
+      "title": "‘Total Sleazebag’: Trump Gloats as Former Adviser Sentenced to Prison",
+      "link": "https://www.rollingstone.com/politics/politics-news/john-bolton-sentenced-six-months-prison-trump-gloats-1235670293/",
+      "source": "Rolling Stone",
+      "category": "entertainment",
+      "summary": "John Bolton was sentenced to six months for mishandling classfied material",
+      "published": "2026-12-04T20:53:39+00:00",
+      "fetched": "2026-12-05T04:51:21.715835+00:00"
+    },
     {
       "id": "5c1ce0edc7f4fe3e",
       "title": "Tomi Adeyemi Apologizes After Speaking Out Against ‘Children of Blood and Bone’ Movie and Now Plans to Support It: ‘Sorry for Distracting From the Power of This Moment’",
@@ -1332,176 +1502,6 @@
       "summary": "Leonardo DiCaprio, who originated the character of Rick Dalton in Quentin Tarantino’s “Once Upon a Time in Hollywood,” declined to reprise the role in David Fincher’s sequel, “The Further Mis-Adventures of Cliff Booth,” because of the prosthetics that would be required to make him appear “chubby,” Fincher recently revealed. Speaking with GQ, the director said [ ]",
       "published": "2026-11-29T20:25:09+00:00",
       "fetched": "2026-11-29T23:24:12.794285+00:00"
-    },
-    {
-      "id": "33ac037a3d91498d",
-      "title": "‘Rocky Horror Show’ Star Kevin McHale Slams ‘Outrage Spiral’ From MAGA ‘Losers’ After Thanksgiving Parade Performance",
-      "link": "https://variety.com/2026/legit/news/rocky-horror-kevin-mchale-slams-maga-thanksgiving-parade-1236960425/",
-      "source": "Variety",
-      "category": "entertainment",
-      "summary": "“The Rocky Horror Show” star Kevin McHale is responding to critics of the Broadway show’s performance during Macy’s Thanksgiving Day Parade on Saturday. McHale, who currently stars as Brad, and Margaret Cho, who stars as the Narrator, were among the cast performing during the parade’s 10-minute Broadway medley, which brought together performers from productions including [ ]",
-      "published": "2026-11-29T19:06:07+00:00",
-      "fetched": "2026-11-29T23:24:12.794334+00:00"
-    },
-    {
-      "id": "0411e534a2cbdf6d",
-      "title": "Andy Garcia ‘Manifested’ His Role in ‘The Godfather Part III’ and Wanted Leonardo DiCaprio to Play a Young Sonny Corleone in ‘Part IV’",
-      "link": "https://variety.com/2026/film/global/andy-garcia-the-godfather-leonardo-dicaprio-diamond-1236960384/",
-      "source": "Variety",
-      "category": "entertainment",
-      "summary": "Andy Garcia manifested his breakout role in “The Godfather Part III.” “I was just beginning to study acting when I saw ‘The Godfather’ and it changed my life. For some reason, I always thought I was going to be a part of this movie. I don’t know why.",
-      "published": "2026-11-29T19:01:09+00:00",
-      "fetched": "2026-11-29T23:24:12.794383+00:00"
-    },
-    {
-      "id": "8de616230e3a1cab",
-      "title": "‘Hunger Games’ Box Office: ‘Sunrise on the Reaping’ Hits $419 Million Globally, Eclipsing ‘Ballad of Songbirds and Snakes’ Entire Run After Just 10 Days",
-      "link": "https://variety.com/2026/film/box-office/hunger-games-box-office-sunrise-on-the-reaping-beats-ballad-of-songbirds-and-snakes-1236960397/",
-      "source": "Variety",
-      "category": "entertainment",
-      "summary": "Haymitch lands on top. After less than two weeks of release, The Hunger Games: Sunrise on the Reaping has surpassed the entire box office run of its franchise predecessor, 2023 s The Hunger Games: The Ballad of Songbirds and Snakes. Over the weekend, Sunrise on the Reaping has climbed to $419.18 million globally, including $231.6 million [ ]",
-      "published": "2026-11-29T18:56:18+00:00",
-      "fetched": "2026-11-29T23:24:12.794449+00:00"
-    },
-    {
-      "id": "b9f7ea771c340970",
-      "title": "Mike Love Was Crucial to the Beach Boys’ Story, Even When He Brought the Bad Vibrations",
-      "link": "https://www.rollingstone.com/music/music-features/mike-love-beach-boys-tribute-1235665723/",
-      "source": "Rolling Stone",
-      "category": "entertainment",
-      "summary": "Love sang some of the most beloved songs of the past century; he was also a polarizing figure. No one seemed more aware of his contradictions than the man himself",
-      "published": "2026-11-29T18:50:02+00:00",
-      "fetched": "2026-11-29T23:24:12.853581+00:00"
-    },
-    {
-      "id": "bc83aa552436f326",
-      "title": "How SICA Helped Turn Ivorian Literary Classic ‘Ebinto’ Into a Homegrown Film Success Story",
-      "link": "https://variety.com/2026/film/global/ebinto-ivory-coast-sica-african-film-distribution-success-1236960398/",
-      "source": "Variety",
-      "category": "entertainment",
-      "summary": "Ivory Coast’s International Salon for Audiovisual Content of Abidjan (SICA), helped bring to life “Ebinto,” one of the country’s latest homegrown film success stories. The fiction feature has drawn audiences across West Africa and sold out six screenings at Paris’ Grand Rex cinema. Directed by Luc Gnepa, the film is an adaptation of Amadou Koné’s [ ]",
-      "published": "2026-11-29T18:18:33+00:00",
-      "fetched": "2026-11-29T23:24:12.794502+00:00"
-    },
-    {
-      "id": "05b0a965704b34e5",
-      "title": "Mastodon Drummer Brann Dailor Recovering After Open Heart Surgery",
-      "link": "https://www.rollingstone.com/music/music-news/mastodon-drummer-brann-dailor-recovery-open-heart-surgery-1235665762/",
-      "source": "Rolling Stone",
-      "category": "entertainment",
-      "summary": "\"I got really lucky that they found it as I had no symptoms and was just going in for a standard heart workup at my cardiologist,\" Dailor says of procedure to repair aneurysm",
-      "published": "2026-11-29T17:50:15+00:00",
-      "fetched": "2026-11-29T23:24:12.853610+00:00"
-    },
-    {
-      "id": "a6b4341432269c98",
-      "title": "College Radio Is Finding New Life Off the Algorithm",
-      "link": "https://www.rollingstone.com/music/music-features/college-radio-algorithm-streaming-1235661542/",
-      "source": "Rolling Stone",
-      "category": "entertainment",
-      "summary": "Student DJs are taking to campus airwaves with deep cuts, local bands and adventurous shows — building communities around the human experience of choosing what to play",
-      "published": "2026-11-29T16:34:50+00:00",
-      "fetched": "2026-11-29T23:24:12.853640+00:00"
-    },
-    {
-      "id": "1dc7835b540464da",
-      "title": "Mike Love’s Rock & Roll Hall of Fame Speech Is Every Bit as Wild as You Remember",
-      "link": "https://www.rollingstone.com/music/music-news/flashback-mike-love-rages-at-the-1988-rock-hall-ceremony-197737/",
-      "source": "Rolling Stone",
-      "category": "entertainment",
-      "summary": "The Beach Boys singer, who died Saturday at 85, raged against the Beatles, the Stones, and Bruce Springsteen in a notorious 1988 screed",
-      "published": "2026-11-29T16:17:15+00:00",
-      "fetched": "2026-11-29T23:24:12.853670+00:00"
-    },
-    {
-      "id": "bf96f09b54ce478c",
-      "title": "Katseye Postpone Mexico City Show Due to Illness",
-      "link": "https://www.rollingstone.com/music/music-news/katseye-postpone-mexico-city-show-illness-1235665715/",
-      "source": "Rolling Stone",
-      "category": "entertainment",
-      "summary": "Girl group's Wildworld Tour ends its ill-fated 2026 run with another postponement",
-      "published": "2026-11-29T15:41:53+00:00",
-      "fetched": "2026-11-29T23:24:12.853691+00:00"
-    },
-    {
-      "id": "397c7d41eac048fb",
-      "title": "Chuck Schumer Should Lead the Senate — And Then Leave It",
-      "link": "https://www.rollingstone.com/politics/political-commentary/chuck-schumer-senate-leader-leave-1235665567/",
-      "source": "Rolling Stone",
-      "category": "entertainment",
-      "summary": "The fight to lead the Democratic Senate is about a passed-over generation. There’s a way for everyone to win",
-      "published": "2026-11-29T15:00:00+00:00",
-      "fetched": "2026-11-29T23:24:12.853719+00:00"
-    },
-    {
-      "id": "ecd657252296a94a",
-      "title": "She Witnessed Something Horrible as a Kid. Her Movie About It Is Already a Milestone",
-      "link": "https://www.rollingstone.com/tv-movies/tv-movie-features/josephine-beth-de-araujo-interview-1235653079/",
-      "source": "Rolling Stone",
-      "category": "entertainment",
-      "summary": "The writer-director of 'Josephine' on how she channeled a personal experience into one of the most stunning, moving films of 2026",
-      "published": "2026-11-29T13:00:00+00:00",
-      "fetched": "2026-11-29T14:37:57.052474+00:00"
-    },
-    {
-      "id": "cdfcd6633ae4486e",
-      "title": "India’s IFFI and WAVES Film Bazaar Takeaways: Ashutosh Gowariker’s First Edition, Myth-Powered Winners and a 20-Year-Old Market in a New Home",
-      "link": "https://variety.com/2026/film/markets-festivals/iffi-waves-film-bazaar-takeaways-gowariker-ramayana-kantara-1236960340/",
-      "source": "Variety",
-      "category": "entertainment",
-      "summary": "The 57th International Film Festival of India (IFFI) closed in Goa on Nov. 28, four days after its market, WAVES Film Bazaar, wrapped its 20th edition. Ashutosh Gowariker, the Lagaan director, ran the festival for the first time, and the market moved to a new home.",
-      "published": "2026-11-29T11:21:21+00:00",
-      "fetched": "2026-11-29T14:37:57.004996+00:00"
-    },
-    {
-      "id": "32c0c53bf0e889a8",
-      "title": "‘Jumbo’ Studio Founder Angga Dwimas Sasongko Warns of ‘Very Bad Signal’ as Indonesian Film Stocks Trail 38% Market Slide: ‘There Is No Silver Bullet’",
-      "link": "https://variety.com/2026/film/markets-festivals/jumbo-studio-angga-dwimas-sasongko-warns-indonesian-film-slump-1236960337/",
-      "source": "Variety",
-      "category": "entertainment",
-      "summary": "Indonesia s film industry is flashing warning signs, according to Angga Dwimas Sasongko, founder of Visinema, the studio behind 10 million-admission animated hit Jumbo. With the Jakarta Composite Index, the country s main stock index, down 38% year-to-date, most listed film companies have fallen even further, and the theatrical market is in decline. Speaking at the JAFF [ ]",
-      "published": "2026-11-29T10:18:38+00:00",
-      "fetched": "2026-11-29T14:37:57.005035+00:00"
-    },
-    {
-      "id": "54d82cb433bb4182",
-      "title": "Fund Indonesian Films as Portfolios, Not One by One, Former Trade Minister Tom Lembong Tells JAFF Market",
-      "link": "https://variety.com/2026/film/markets-festivals/fund-indonesian-films-portfolios-tom-lembong-jaff-market-1236960329/",
-      "source": "Variety",
-      "category": "entertainment",
-      "summary": "Indonesian films should be financed as portfolios rather than one project at a time, former trade minister Tom Lembong told a JAFF Market panel on what it takes to draw investment into the country s film industry. The session, titled Beyond the Budget: What Makes a Film Investable, was moderated by Dipa Andika, chief commercial officer [ ]",
-      "published": "2026-11-29T10:01:19+00:00",
-      "fetched": "2026-11-29T14:37:57.005065+00:00"
-    },
-    {
-      "id": "08cbf396397508fc",
-      "title": "Yosep Anggi Noen’s ‘Tiket Satu Arah,’ Anggita Puri’s ‘Satu per Satu’ Are First Films for Indonesia’s Sinerona",
-      "link": "https://variety.com/2026/film/markets-festivals/yosep-anggi-noen-tiket-satu-arah-sinerona-slate-1236960325/",
-      "source": "Variety",
-      "category": "entertainment",
-      "summary": "Yosep Anggi Noen s Tiket Satu Arah, about people who move to Jakarta to make a living, and Anggita Puri s Satu per Satu, about a teenage girl s recovery from trauma, are the first two projects for Sinerona, a new Indonesian consortium that backs new production houses. Both were presented at JAFF Market in Yogyakarta, where Sinerona [ ]",
-      "published": "2026-11-29T09:01:03+00:00",
-      "fetched": "2026-11-29T14:37:57.005096+00:00"
-    },
-    {
-      "id": "d11fc8ce9a7d4917",
-      "title": "Indonesian Film ‘Pernikahan Berdarah,’ Faded to Red, Gets Second Life as ‘Qodrat’ Director Charles Gozali Calls Out Archive Neglect at JAFF Market",
-      "link": "https://variety.com/2026/film/markets-festivals/indonesian-film-faded-red-second-life-bali-restoration-lab-1236960327/",
-      "source": "Variety",
-      "category": "entertainment",
-      "summary": "A German restoration specialist based in Bali is trying to coax the original colors back into the only remaining copy of Pernikahan Berdarah, a 1987 Indonesian film whose image has decayed to a single shade of red. For Qodrat director Charles Gozali, the job is personal: the film comes from Garuda Film, the company led [ ]",
-      "published": "2026-11-29T08:55:17+00:00",
-      "fetched": "2026-11-29T14:37:57.005126+00:00"
-    },
-    {
-      "id": "897e6c178c7bbe62",
-      "title": "Reza Rahadian’s Gambar Gerak Unveils His Sophomore Directorial Feature ‘Casparina,’ ‘Jangan Lupa Maghrib’ and Prison Island Doc (EXCLUSIVE)",
-      "link": "https://variety.com/2026/film/markets-festivals/reza-rahadian-casparina-prison-island-doc-jaff-market-1236960311/",
-      "source": "Variety",
-      "category": "entertainment",
-      "summary": "Indonesian actor-turned-director Reza Rahadian s production company Gambar Gerak unveiled four projects, including his sophomore feature Casparina, at JAFF Market 2026 in Yogyakarta. Rahadian and producer Arya Ibrahim founded the company in 2020. Its first feature, Rahadian s directorial debut Pangku (On Your Lap), won four awards at the 2025 Busan International Film Festival: the KB Vision [ ]",
-      "published": "2026-11-29T08:40:00+00:00",
-      "fetched": "2026-11-29T14:37:57.005158+00:00"
     }
   ]
 }
