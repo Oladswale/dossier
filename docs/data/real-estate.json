@@ -1,8 +1,28 @@
 {
   "category": "real-estate",
-  "updated": "2026-12-05T04:51:23.068955+00:00",
+  "updated": "2026-12-05T14:46:43.784035+00:00",
   "count": 150,
   "items": [
+    {
+      "id": "3cd203f839da8ecb",
+      "title": "‘Scaling Down’ Is Key to Designing Charming Neighborhoods, Says This Urban Planner",
+      "link": "https://www.realtor.com/news/trends/urban-planning-naama-blonder-charm-neighborhood/",
+      "source": "Realtor.com News",
+      "category": "real-estate",
+      "summary": "All too often, modern architecture and neighborhood design aren't creating the kinds of comfortable neighborhoods of years past.",
+      "published": "2026-12-05T13:55:00+00:00",
+      "fetched": "2026-12-05T14:46:43.783401+00:00"
+    },
+    {
+      "id": "10634e6bddf4cece",
+      "title": "From Historic Barracks to ‘Mary Poppins’ Luxury: Inside the Leafy London Enclave Luring Wealthy Americans",
+      "link": "https://www.realtor.com/news/trends/london-luxury-development-st-johns-wood-american-expats/",
+      "source": "Realtor.com News",
+      "category": "real-estate",
+      "summary": "A historic army barracks in London’s exclusive St. John’s Wood neighborhood is being transformed into an ultraluxury residential enclave.",
+      "published": "2026-12-05T13:03:00+00:00",
+      "fetched": "2026-12-05T14:46:43.783445+00:00"
+    },
     {
       "id": "5baa105bccd7762e",
       "title": "Tale of Two Floridas: How the Sunshine State’s Housing Markets Will Diverge in 2027",
@@ -1482,26 +1502,6 @@
       "summary": "A standard homeowners policy covers accidental fire damage, but you can save yourself from a cooking fire accident before it starts.",
       "published": "2026-11-25T14:19:16+00:00",
       "fetched": "2026-11-25T16:15:24.825417+00:00"
-    },
-    {
-      "id": "7e204c412320ca92",
-      "title": "‘The Hunting Wives’ Star Malin Akerman Reveals the Private Disco Inside Her New Connecticut Home",
-      "link": "https://www.realtor.com/news/celebrity-real-estate/the-hunting-wives-malin-akerman-connecticut-home-disco/",
-      "source": "Realtor.com News",
-      "category": "real-estate",
-      "summary": "Akerman has a private disco in her new Connecticut home, complete with a mixing deck and a smoke machine.",
-      "published": "2026-11-25T14:09:42+00:00",
-      "fetched": "2026-11-25T16:15:24.825435+00:00"
-    },
-    {
-      "id": "156f9461f946762f",
-      "title": "Real Estate Tycoon Mauricio Umansky Reveals What Luxury Buyers Want Most—From Secluded Estates to Private Spas",
-      "link": "https://www.realtor.com/news/celebrity-real-estate/mauricio-umansky-reveals-what-luxury-buyers-want-private-spa/",
-      "source": "Realtor.com News",
-      "category": "real-estate",
-      "summary": "Umansky revealed buyers are drawn to properties where they can retreat from view, feel secure, and build a wellness routine.",
-      "published": "2026-11-25T13:34:06+00:00",
-      "fetched": "2026-11-25T16:15:24.825469+00:00"
     }
   ]
 }
