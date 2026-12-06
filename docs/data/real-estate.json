@@ -1,8 +1,28 @@
 {
   "category": "real-estate",
-  "updated": "2026-12-06T14:45:42.170260+00:00",
+  "updated": "2026-12-06T23:40:38.819129+00:00",
   "count": 150,
   "items": [
+    {
+      "id": "e6b4a333bfc46c3b",
+      "title": "Family-Owned Developer Is Building Multigen Homes for the ‘Sandwich Generation’",
+      "link": "https://www.realtor.com/news/trends/tranton-homes-multigenerational-floorplan-design/",
+      "source": "Realtor.com News",
+      "category": "real-estate",
+      "summary": "The \"sandwich generation\"—which finds itself caring for aging parents as well as children—is becoming more vocal about what it wants.",
+      "published": "2026-12-06T17:02:02+00:00",
+      "fetched": "2026-12-06T23:40:38.818596+00:00"
+    },
+    {
+      "id": "4ebaea994963dce1",
+      "title": "Tech Investor Mason Slaine Lists Boca Raton Estate for $13M—After Dropping $41M on Millionaires’ Mile",
+      "link": "https://www.realtor.com/news/unique-homes/mason-slaine-boca-raton-estate-for-sale/",
+      "source": "Realtor.com News",
+      "category": "real-estate",
+      "summary": "Tech investor Mason Slaine lists his 7-bedroom Boca Raton estate in Royal Palm Yacht & Country Club for $13M after his $41M beachfront buy.",
+      "published": "2026-12-06T16:15:00+00:00",
+      "fetched": "2026-12-06T23:40:38.818658+00:00"
+    },
     {
       "id": "70614e3115322743",
       "title": "A 1957 Midcentury Gem by the Palm Springs Airport Architect Lists for $2.8 Million—and Already Has an Offer",
@@ -1482,26 +1502,6 @@
       "summary": "The weather looks bad for homeowners on both the East and West coasts, with some areas primed for power outages on Thanksgiving.",
       "published": "2026-11-25T15:24:00+00:00",
       "fetched": "2026-11-26T01:13:21.339613+00:00"
-    },
-    {
-      "id": "7b1ae2465c192b32",
-      "title": "Thanksgiving Nor’easter Targets Over 250 Million: The Latest on Power Outages, Homes at Risk, and the Macy’s Parade",
-      "link": "https://www.realtor.com/news/trends/thanksgiving-weather-forecast-noreaster-power-outages-macys-parade/",
-      "source": "Realtor.com News",
-      "category": "real-estate",
-      "summary": "The weather looks bad for homeowners on both the East and West coasts, with some areas primed for power outages on Thanksgiving.",
-      "published": "2026-11-25T15:24:00+00:00",
-      "fetched": "2026-11-25T16:15:24.825342+00:00"
-    },
-    {
-      "id": "e2de960835faac7e",
-      "title": "New-Home Sales Surge as Builders Slash Prices to Move Inventory",
-      "link": "https://www.realtor.com/news/trends/new-home-sales-surge-october-2026-census-data/",
-      "source": "Realtor.com News",
-      "category": "real-estate",
-      "summary": "New-home sales continued their difficult trek in October, according to the latest data from the U.S. Census Bureau.",
-      "published": "2026-11-25T15:11:06+00:00",
-      "fetched": "2026-11-25T16:15:24.825360+00:00"
     }
   ]
 }

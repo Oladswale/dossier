@@ -1,8 +1,28 @@
 {
   "category": "finance",
-  "updated": "2026-12-06T14:45:27.447663+00:00",
+  "updated": "2026-12-06T23:40:23.848591+00:00",
   "count": 150,
   "items": [
+    {
+      "id": "11d2d075adf4d8a2",
+      "title": "My wealthy brother and I split a $6,000 bill for our parents’ Christmas flights and hotel 50/50. Is that fair?",
+      "link": "https://www.marketwatch.com/story/my-wealthy-brother-and-i-split-a-6-000-bill-to-host-our-parents-for-christmas-50-50-is-that-fair-6064feca?mod=mw_rss_topstories",
+      "source": "MarketWatch Top Stories",
+      "category": "finance",
+      "summary": "“My costs last year came to $3,000, and they went straight onto my credit card.”",
+      "published": "2026-12-06T18:30:00+00:00",
+      "fetched": "2026-12-06T23:40:22.306217+00:00"
+    },
+    {
+      "id": "d213449281c6760c",
+      "title": "Don’t sleep on the stock market today. Trading will go on for 23 hours.",
+      "link": "https://www.marketwatch.com/story/dont-sleep-on-the-stock-market-today-trading-will-go-on-for-23-hours-635fd7a9?mod=mw_rss_topstories",
+      "source": "MarketWatch Top Stories",
+      "category": "finance",
+      "summary": "MarketWatch looks behind the curtain for a peek at what overnight trading already looks like for individual investors.",
+      "published": "2026-12-06T17:32:00+00:00",
+      "fetched": "2026-12-06T23:40:22.306270+00:00"
+    },
     {
       "id": "f0c2403899cc28a8",
       "title": "The Next Wave: Who still wants food delivery? Chowdeck’s investors",
@@ -1482,26 +1502,6 @@
       "summary": "The Nigerian Education Loan Fund (NELFUND) has disbursed N400.9 billion in student loans, benefiting more than 1.1 million individual students across 325 tertiary institutions nationwide, since the launch of the Federal Government's student loan scheme. The post NELFUND disburses N400.9 billion in student loans across 325 institutions appeared first on Nairametrics .",
       "published": "2026-12-03T06:36:25+00:00",
       "fetched": "2026-12-03T13:56:28.203281+00:00"
-    },
-    {
-      "id": "74782b25fa44bb7b",
-      "title": "CBN sets N20 million annual renewal fee for IMTOs, tightens remittance rule",
-      "link": "https://nairametrics.com/2026/12/03/cbn-sets-n20-million-annual-renewal-fee-for-imtos-tightens-remittance-rule/",
-      "source": "Nairametrics",
-      "category": "finance",
-      "summary": "The Central Bank of Nigeria (CBN) has introduced a N20 million annual renewal fee for Principal International Money Transfer Operators (IMTOs) under a new regulatory framework for remittance aggregators and sub-agents. The post CBN sets N20 million annual renewal fee for IMTOs, tightens remittance rule appeared first on Nairametrics .",
-      "published": "2026-12-03T05:34:42+00:00",
-      "fetched": "2026-12-03T13:56:28.203318+00:00"
-    },
-    {
-      "id": "a3cc1406a69e78c0",
-      "title": "Nigeria begins $1.6bn fibre rollout with Katsina groundbreaking",
-      "link": "https://techcabal.com/2026/12/02/nigeria-begins-1-6bn-fibre-rollout/",
-      "source": "TechCabal",
-      "category": "finance",
-      "summary": "Nigeria broke ground on its $1.6 billion national fibre-optic project in Katsina on Wednesday, marking the start of a rollout that aims to add 90,000 kilometres of fibre to the country’s existing network.",
-      "published": "2026-12-02T18:55:17+00:00",
-      "fetched": "2026-12-03T13:56:30.170145+00:00"
     }
   ]
 }
