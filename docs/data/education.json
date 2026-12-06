@@ -1,8 +1,18 @@
 {
   "category": "education",
-  "updated": "2026-12-06T04:27:12.380774+00:00",
+  "updated": "2026-12-06T14:45:41.480015+00:00",
   "count": 150,
   "items": [
+    {
+      "id": "f818061cef41f7f5",
+      "title": "Carmen Guerra-Garcia: Exploring the physics of electrified gases",
+      "link": "https://news.mit.edu/2026/carmen-guerra-garcia-exploring-physics-electrified-gases-1206",
+      "source": "MIT News",
+      "category": "education",
+      "summary": "The associate professor’s research could advance lightning protection for planes, fuel combustion on land, and atmospheric conversion on Mars.",
+      "published": "2026-12-06T05:00:00+00:00",
+      "fetched": "2026-12-06T14:45:40.648556+00:00"
+    },
     {
       "id": "8aef8c99e7fb0c86",
       "title": "The Strange World of Soviet Animated Propaganda Films: When Cartoons Became Tools of Communist Propaganda",
@@ -1492,16 +1502,6 @@
       "summary": "Professor Michael Yaffe and six MIT alumni are honored for their outstanding professional achievement and commitment to service.",
       "published": "2026-10-28T18:55:00+00:00",
       "fetched": "2026-10-28T21:56:19.996329+00:00"
-    },
-    {
-      "id": "0c3415257a0782b9",
-      "title": "How the biggest Alzheimer’s risk gene disrupts the process of insulating neurons",
-      "link": "https://news.mit.edu/2026/how-biggest-alzheimers-risk-gene-disrupts-process-insulating-neurons-1028",
-      "source": "MIT News",
-      "category": "education",
-      "summary": "MIT researchers showed that the APOE4 gene variant suppresses molecular signaling needed for oligodendrocytes to myelinate neurons and also demonstrated a proof-of-concept fix.",
-      "published": "2026-10-28T18:25:00+00:00",
-      "fetched": "2026-10-28T21:56:19.996366+00:00"
     }
   ]
 }

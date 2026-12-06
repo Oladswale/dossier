@@ -1,8 +1,158 @@
 {
   "category": "finance",
-  "updated": "2026-12-06T04:27:01.522983+00:00",
+  "updated": "2026-12-06T14:45:27.447663+00:00",
   "count": 150,
   "items": [
+    {
+      "id": "f0c2403899cc28a8",
+      "title": "The Next Wave: Who still wants food delivery? Chowdeck’s investors",
+      "link": "https://techcabal.com/2026/12/06/chowdeck-the-next-wave/",
+      "source": "TechCabal",
+      "category": "finance",
+      "summary": "The more orders Chowdeck gets in a Lagos neighbourhood, the less it costs to deliver each one. Its $21 million round will test whether groceries can make those routes busier and whether Chowdeck can build the same advantage in cities where rivals already have a head start.",
+      "published": "2026-12-06T14:17:36+00:00",
+      "fetched": "2026-12-06T14:45:27.447426+00:00"
+    },
+    {
+      "id": "5b9de8910b1b85b2",
+      "title": "Stocks face two big headaches: fresh AI doubts and the Fed’s next decision on interest rates",
+      "link": "https://www.marketwatch.com/story/stocks-face-two-big-headaches-fresh-ai-doubts-and-the-feds-next-decision-on-interest-rates-2a3b6a5c?mod=mw_rss_topstories",
+      "source": "MarketWatch Top Stories",
+      "category": "finance",
+      "summary": "AI’s giant role in markets and the economy mean it has big implications on the job market, inflation and interest rates.",
+      "published": "2026-12-06T14:00:00+00:00",
+      "fetched": "2026-12-06T14:45:23.881037+00:00"
+    },
+    {
+      "id": "7a350633732a9adf",
+      "title": "U.S. dollar rally faces a major test as the Fed and a key inflation report loom",
+      "link": "https://www.marketwatch.com/story/u-s-dollar-rally-faces-a-major-test-as-the-fed-and-a-key-inflation-report-loom-ee34db5d?mod=mw_rss_topstories",
+      "source": "MarketWatch Top Stories",
+      "category": "finance",
+      "summary": "The dollar is at its highest level since March 2025. Here’s why the rally might not be over yet.",
+      "published": "2026-12-06T13:00:00+00:00",
+      "fetched": "2026-12-06T14:45:23.881121+00:00"
+    },
+    {
+      "id": "cb09e9548e7efcc5",
+      "title": "Court orders forfeiture of ex-accountant’s Lagos property, Lexus SUV over alleged payroll fraud",
+      "link": "https://nairametrics.com/2026/12/06/court-orders-forfeiture-of-ex-accountants-lagos-property-lexus-suv-over-alleged-payroll-fraud/",
+      "source": "Nairametrics",
+      "category": "finance",
+      "summary": "The Federal High Court has ordered the final forfeiture of a Lagos property and a Lexus RX 330 SUV traced to a former accountant over alleged payroll fraud involving his former employer. The post Court orders forfeiture of ex-accountant s Lagos property, Lexus SUV over alleged payroll fraud appeared first on Nairametrics .",
+      "published": "2026-12-06T12:46:06+00:00",
+      "fetched": "2026-12-06T14:45:24.293496+00:00"
+    },
+    {
+      "id": "a2952f8e00c1c89c",
+      "title": "Analysts see record S&P 500 earnings next year. But history shows they tend to overestimate growth.",
+      "link": "https://www.marketwatch.com/story/analysts-see-record-s-p-500-earnings-next-year-but-history-shows-they-tend-to-overestimate-growth-c9c6e263?mod=mw_rss_topstories",
+      "source": "MarketWatch Top Stories",
+      "category": "finance",
+      "summary": "Earnings are due from Adobe and Broadcom this week.",
+      "published": "2026-12-06T12:00:00+00:00",
+      "fetched": "2026-12-06T14:45:23.881208+00:00"
+    },
+    {
+      "id": "d655ed0a60969261",
+      "title": "Dangote Refinery leads Nigeria’s most profitable listed oil and gas companies in 9M 2026",
+      "link": "https://nairametrics.com/2026/12/06/dangote-refinery-leads-nigerias-most-profitable-listed-oil-and-gas-companies-in-9m-2026/",
+      "source": "Nairametrics",
+      "category": "finance",
+      "summary": "An analysis by Nairametrics Research shows that the eight oil and gas companies assessed recorded a combined profit after tax (PAT) of N6.99 trillion, largely driven by the earnings of Dangote Petroleum Refinery and Petrochemicals. The post Dangote Refinery leads Nigeria’s most profitable listed oil and gas companies in 9M 2026 appeared first on Nairametrics .",
+      "published": "2026-12-06T10:50:10+00:00",
+      "fetched": "2026-12-06T14:45:24.293560+00:00"
+    },
+    {
+      "id": "a105a9e8e6346b23",
+      "title": "Ghana appoints former Tema Oil Refinery MD to head Cocoa Processing Company",
+      "link": "https://nairametrics.com/2026/12/06/ghana-appoints-former-tema-oil-refinery-md-to-head-cocoa-processing-company/",
+      "source": "Nairametrics",
+      "category": "finance",
+      "summary": "Ghana has appointed former Tema Oil Refinery (TOR) Managing Director Kwame Awuah-Darko to lead the state-owned Cocoa Processing Company (CPC), as the government intensifies efforts to revive the struggling processor and expand domestic cocoa processing. The post Ghana appoints former Tema Oil Refinery MD to head Cocoa Processing Company appeared first on Nairametrics .",
+      "published": "2026-12-06T10:22:21+00:00",
+      "fetched": "2026-12-06T14:45:24.293613+00:00"
+    },
+    {
+      "id": "6ef665dabf5b12b2",
+      "title": "Sabotage accounts for 49.6% of Nigeria’s 357 oil spills in 2025 – NUPRC",
+      "link": "https://nairametrics.com/2026/12/06/sabotage-accounts-for-49-6-of-nigerias-357-oil-spills-in-2025-nuprc/",
+      "source": "Nairametrics",
+      "category": "finance",
+      "summary": "Sabotage accounted for 177 of the 357 oil spill incidents recorded in Nigeria’s oil and gas industry in 2025, representing 49.6% of the total, according to the Nigerian Upstream Petroleum Regulatory Commission (NUPRC). The post Sabotage accounts for 49.6% of Nigeria’s 357 oil spills in 2025 – NUPRC appeared first on Nairametrics .",
+      "published": "2026-12-06T09:37:16+00:00",
+      "fetched": "2026-12-06T14:45:24.293665+00:00"
+    },
+    {
+      "id": "7baf151ee67997b1",
+      "title": "How much it costs to travel out of Lagos this Christmas",
+      "link": "https://nairametrics.com/2026/12/06/how-much-it-costs-to-travel-out-of-lagos-this-christmas/",
+      "source": "Nairametrics",
+      "category": "finance",
+      "summary": "As the Christmas and New Year celebrations draw closer, the familiar December rush out of Lagos is gathering momentum, with residents preparing to return to their hometowns and reunite with family and friends. The post How much it costs to travel out of Lagos this Christmas appeared first on Nairametrics .",
+      "published": "2026-12-06T08:14:30+00:00",
+      "fetched": "2026-12-06T14:45:24.293705+00:00"
+    },
+    {
+      "id": "55accfacf5c126e6",
+      "title": "NGX equities investors pay more as share prices outrun earnings in 2026",
+      "link": "https://nairametrics.com/2026/12/06/ngx-equities-investors-pay-more-as-share-prices-outrun-earnings-in-2026/",
+      "source": "Nairametrics",
+      "category": "finance",
+      "summary": "For many of Nigeria's largest listed companies, share prices have risen faster than earnings, leaving new investors paying more for every naira of profit the companies generate. The post NGX equities investors pay more as share prices outrun earnings in 2026 appeared first on Nairametrics .",
+      "published": "2026-12-06T07:29:31+00:00",
+      "fetched": "2026-12-06T14:45:24.293742+00:00"
+    },
+    {
+      "id": "f9f7494d59de161d",
+      "title": "6 major crypto policies that redefined Nigeria’s digital asset market in 2026",
+      "link": "https://nairametrics.com/2026/12/06/6-major-crypto-policies-that-redefined-nigerias-digital-asset-market-in-2026/",
+      "source": "Nairametrics",
+      "category": "finance",
+      "summary": "Nigeria's cryptocurrency industry is facing a more structured and demanding regulatory environment as the Federal Government intensifies efforts to bring digital asset businesses within the country's financial, tax and capital market regulatory framework. The post 6 major crypto policies that redefined Nigeria’s digital asset market in 2026 appeared first on Nairametrics .",
+      "published": "2026-12-06T07:04:37+00:00",
+      "fetched": "2026-12-06T14:45:24.293791+00:00"
+    },
+    {
+      "id": "031295684510fcae",
+      "title": "Canada sets 2027 study permit target at 403,000, cuts new student intake",
+      "link": "https://nairametrics.com/2026/12/06/canada-sets-2027-study-permit-target-at-403000-cuts-new-student-intake/",
+      "source": "Nairametrics",
+      "category": "finance",
+      "summary": "Canada has set a target of 403,000 study permits for 2027, reducing the number of permits earmarked for newly arriving international students by 3.2% as the country continues efforts to control its temporary resident population. The post Canada sets 2027 study permit target at 403,000, cuts new student intake appeared first on Nairametrics .",
+      "published": "2026-12-06T06:56:33+00:00",
+      "fetched": "2026-12-06T14:45:24.293831+00:00"
+    },
+    {
+      "id": "740f773d801cfdcb",
+      "title": "Delayed VAT refunds weigh more heavily on small businesses, IMF study finds",
+      "link": "https://nairametrics.com/2026/12/06/delayed-vat-refunds-weigh-more-heavily-on-small-businesses-imf-study-finds/",
+      "source": "Nairametrics",
+      "category": "finance",
+      "summary": "Small businesses are more likely than larger firms to consider value-added tax (VAT) refund procedures too lengthy or complicated, with improvements in tax administration helping to reduce the burden. The post Delayed VAT refunds weigh more heavily on small businesses, IMF study finds appeared first on Nairametrics .",
+      "published": "2026-12-06T06:37:25+00:00",
+      "fetched": "2026-12-06T14:45:24.293868+00:00"
+    },
+    {
+      "id": "8fe512c48049a73b",
+      "title": "NESG: Nigerian businesses remain cautious ahead of 2027 elections despite festive demand",
+      "link": "https://nairametrics.com/2026/12/06/nesg-nigerian-businesses-remain-cautious-ahead-of-2027-elections-despite-festive-demand/",
+      "source": "Nairametrics",
+      "category": "finance",
+      "summary": "Nigerian businesses are maintaining a cautious outlook despite expectations of stronger consumer demand during the festive season, as uncertainty surrounding the 2027 general elections and persistent operating challenges weigh on investment and expansion plans. The post NESG: Nigerian businesses remain cautious ahead of 2027 elections despite festive demand appeared first on Nairametrics .",
+      "published": "2026-12-06T06:12:32+00:00",
+      "fetched": "2026-12-06T14:45:24.293913+00:00"
+    },
+    {
+      "id": "f7513771e4009bae",
+      "title": "Africa accounts for 70% of World Bank’s private sector investment support",
+      "link": "https://nairametrics.com/2026/12/06/africa-accounts-for-70-of-world-banks-private-sector-investment-support/",
+      "source": "Nairametrics",
+      "category": "finance",
+      "summary": "Africa accounted for 70% of the investment volume supported by the World Bank Group’s International Development Association (IDA) Private Sector Window, which has backed 437 projects across 58 countries and mobilised approximately $40 billion in commercial financing since its launch in 2017. The post Africa accounts for 70% of World Bank’s private sector investment support appeared first on Nairametrics .",
+      "published": "2026-12-06T05:56:48+00:00",
+      "fetched": "2026-12-06T14:45:24.293965+00:00"
+    },
     {
       "id": "d1e43abcd117c638",
       "title": "Jensen Huang’s Senate performance was revealing — but not because of his answers",
@@ -1352,156 +1502,6 @@
       "summary": "Nigeria broke ground on its $1.6 billion national fibre-optic project in Katsina on Wednesday, marking the start of a rollout that aims to add 90,000 kilometres of fibre to the country’s existing network.",
       "published": "2026-12-02T18:55:17+00:00",
       "fetched": "2026-12-03T13:56:30.170145+00:00"
-    },
-    {
-      "id": "233f68d24a4e172a",
-      "title": "Nigeria’s broadband penetration hits 60%, missing 70% target by nearly a year",
-      "link": "https://techcabal.com/2026/12/02/nigeria-broadband-penetration-hits-60/",
-      "source": "TechCabal",
-      "category": "finance",
-      "summary": "Nigeria’s broadband penetration rose to 60.08% for the first time in October 2026, according to the latest industry statistics released by the Nigerian Communications Commission (NCC), nearly a year after the government’s deadline to reach 70%.",
-      "published": "2026-12-02T15:23:38+00:00",
-      "fetched": "2026-12-03T13:56:30.170189+00:00"
-    },
-    {
-      "id": "fce3063bca97eb2d",
-      "title": "Robots could be doing household chores in just 1-2 years, Chinese EV firm says",
-      "link": "https://www.cnbc.com/2026/11/26/china-ev-xpeng-humanoid-robots-household-chores.html",
-      "source": "CNBC Finance",
-      "category": "finance",
-      "summary": "Xpeng Co-President Brian Gu shared his humanoid robot predictions with CNBC in an interview Thursday.",
-      "published": "2026-12-02T13:22:27+00:00",
-      "fetched": "2026-12-03T13:56:27.799485+00:00"
-    },
-    {
-      "id": "3269e2405cb3ac29",
-      "title": "Jensen Huang's Nvidia return shows the U.S.-China AI race is about more than chips",
-      "link": "https://www.cnbc.com/2026/11/25/jensen-huang-nvidia-ai-talent-race.html",
-      "source": "CNBC Finance",
-      "category": "finance",
-      "summary": "Jensen Huang's return as Nvidia CEO demonstrates that the U.S.-China artificial intelligence race is not just about semiconductors, but tech talent too.",
-      "published": "2026-12-02T13:21:54+00:00",
-      "fetched": "2026-12-03T13:56:27.799587+00:00"
-    },
-    {
-      "id": "e943d5cb2003dfc3",
-      "title": "China restricts exports of humanoid robots — and underlying tech",
-      "link": "https://www.cnbc.com/2026/12/01/china-humanoid-robot-export-controls.html",
-      "source": "CNBC Finance",
-      "category": "finance",
-      "summary": "The export controls focus on the most powerful robots, and are China's latest measures aimed at restricting the country's tech from going overseas.",
-      "published": "2026-12-02T13:11:42+00:00",
-      "fetched": "2026-12-05T04:51:17.192125+00:00"
-    },
-    {
-      "id": "224bdff40516fbe8",
-      "title": "Africa Eats writes down $7.7 million TRUK stake after fleet discrepancy",
-      "link": "https://techcabal.com/2026/12/02/africa-eats-writes-down-7-7m-truk-stake/",
-      "source": "TechCabal",
-      "category": "finance",
-      "summary": "Africa Eats, a Mauritius-listed investor in African food companies, has written off its $7.69 million investment in Rwandan trucking and cold chain startup TRUK after discovering the company operated six trucks, instead of the reported 22.",
-      "published": "2026-12-02T12:52:48+00:00",
-      "fetched": "2026-12-03T13:56:30.170224+00:00"
-    },
-    {
-      "id": "17351706ff297634",
-      "title": "Onosajerhe: How a boy who lost his sight at nine became a teacher of blind AI coders",
-      "link": "https://techcabal.com/2026/12/02/onosajerhe-training-blind-software-engineers/",
-      "source": "TechCabal",
-      "category": "finance",
-      "summary": "In this edition of My Life in Tech, JOHN ADOYI traces how Peace Onosajerhe turned early exclusion into technical mastery—from being handed video tutorials as a visually impaired learner to building BRAG26 and mentoring blind and low-vision developers in AI software engineering. In 2018, Peace Onosajerhe heard about Code Lagos, a free coding programme the [ ]",
-      "published": "2026-12-02T12:06:36+00:00",
-      "fetched": "2026-12-03T13:56:30.170274+00:00"
-    },
-    {
-      "id": "dad72ca60ca5f4c2",
-      "title": "Uber riders in Kenya report fares up to twice their usual prices",
-      "link": "https://techcabal.com/2026/12/02/uber-riders-higher-prices-kenya/",
-      "source": "TechCabal",
-      "category": "finance",
-      "summary": "Uber riders in Nairobi have reported paying up to twice their usual fares since mid-November, with some trips costing substantially more than those from competing services.",
-      "published": "2026-12-02T10:31:10+00:00",
-      "fetched": "2026-12-03T13:56:30.170303+00:00"
-    },
-    {
-      "id": "0faad1569c159c3a",
-      "title": "Nigeria’s conundrum ahead of the 2027 election",
-      "link": "https://nairametrics.com/2026/12/02/nigerias-conundrum-ahead-of-the-2027-election/",
-      "source": "Nairametrics",
-      "category": "finance",
-      "summary": "When AI can manufacture a politician’s voice, invent a crowd, fabricate a scandal and make fiction look like breaking news, Nigeria’s next election may be fought in an informationn battlefield where truth struggles to keep up. The post Nigeria’s conundrum ahead of the 2027 election appeared first on Nairametrics .",
-      "published": "2026-12-02T09:18:24+00:00",
-      "fetched": "2026-12-02T09:33:35.604974+00:00"
-    },
-    {
-      "id": "5a3f9a1ac54b9b9b",
-      "title": "Nigeria’s power grid risks losing businesses to alternative energy, NERC warns",
-      "link": "https://nairametrics.com/2026/12/02/nigerias-power-grid-risks-losing-businesses-to-alternative-energy-nerc-warns/",
-      "source": "Nairametrics",
-      "category": "finance",
-      "summary": "The Nigerian Electricity Regulatory Commission (NERC) has warned that persistent electricity grid challenges could push businesses towards alternative energy sources, potentially weakening the commercial sustainability of Nigeria’s power market. The post Nigeria s power grid risks losing businesses to alternative energy, NERC warns appeared first on Nairametrics .",
-      "published": "2026-12-02T09:17:47+00:00",
-      "fetched": "2026-12-02T09:33:35.605014+00:00"
-    },
-    {
-      "id": "9b6623f1f49df1d9",
-      "title": "Warren Buffett’s $1.1 trillion lesson, why patient investors win",
-      "link": "https://nairametrics.com/2026/12/02/warren-buffetts-1-1-trillion-lesson-why-patient-investors-win/",
-      "source": "Nairametrics",
-      "category": "finance",
-      "summary": "Warren Buffett died on Tuesday, 1 December 2026, aged 96. Berkshire Hathaway said he passed away peacefully. He took control of Berkshire in 1965, when it was a struggling New England textile mill, and built it into a conglomerate now worth about $1.1 trillion, the Guardian reports.",
-      "published": "2026-12-02T09:08:35+00:00",
-      "fetched": "2026-12-02T09:33:35.605048+00:00"
-    },
-    {
-      "id": "03257b58d7d7d50b",
-      "title": "Where High-End Travelers Stay: South Africa’s Most Exclusive Luxury Lodges",
-      "link": "https://nairametrics.com/2026/12/02/where-high-end-travelers-stay-south-africas-most-exclusive-luxury-lodges/",
-      "source": "Nairametrics",
-      "category": "finance",
-      "summary": "From private safari homes in the Kalahari to secluded villas overlooking Walker Bay and wellness retreats in the Zuurberg Mountains, South Africa offers some of the world s most intimate luxury escapes. What connects them is not a particular style of hospitality, but an appreciation for privacy, personal attention and the freedom to experience a place [ ] The post Where High-End Travelers Stay: South Africa s Most Exclusive Luxury Lodges appeared first on Nairametrics .",
-      "published": "2026-12-02T08:51:41+00:00",
-      "fetched": "2026-12-02T09:33:35.605080+00:00"
-    },
-    {
-      "id": "7d0527cb83a6271a",
-      "title": "Circle brings its stablecoin infrastructure ambitions to three African markets",
-      "link": "https://techcabal.com/2026/12/02/circle-africa-financial-future-usdc/",
-      "source": "TechCabal",
-      "category": "finance",
-      "summary": "Circle CEO Jeremy Allaire sees Africa as a key market for USDC and blockchain-based financial infrastructure. A new Luno partnership signals the company's ambitions, but also raises questions about monetary sovereignty and the growing influence of the US dollar.",
-      "published": "2026-12-02T08:40:03+00:00",
-      "fetched": "2026-12-02T09:33:36.920316+00:00"
-    },
-    {
-      "id": "e19cae18d21b453a",
-      "title": "SEDC should be the one-stop cover for South-East investors",
-      "link": "https://nairametrics.com/2026/12/02/sedc-should-be-the-one-stop-cover-for-south-east-investors/",
-      "source": "Nairametrics",
-      "category": "finance",
-      "summary": "President Bola Tinubu signed the South-East Development Commission Act on 24 July 2024. The board was inaugurated in February 2025. Too many good projects in the region still never leave the idea stage.",
-      "published": "2026-12-02T08:28:17+00:00",
-      "fetched": "2026-12-02T09:33:35.605104+00:00"
-    },
-    {
-      "id": "c4c5f60b27dce378",
-      "title": "Who Gets to Shape Africa’s Digital Future? Meet the Latest AOT Lagos 8.0 Speakers",
-      "link": "https://nairametrics.com/2026/12/02/who-gets-to-shape-africas-digital-future-meet-the-latest-aot-lagos-8-0-speakers/",
-      "source": "Nairametrics",
-      "category": "finance",
-      "summary": "Who gets to decide how technology shapes our cities, economies and everyday lives? As artificial intelligence, digital infrastructure and emerging technologies continue to transform society, the questions of who builds, who benefits and who is accountable have never been more important. These are some of the critical conversations taking centre stage at Art of Technology [ ] The post Who Gets to Shape Africa’s Digital Future?",
-      "published": "2026-12-02T08:27:02+00:00",
-      "fetched": "2026-12-02T09:33:35.605139+00:00"
-    },
-    {
-      "id": "fa5c084b13645b04",
-      "title": "CBN offers N850 billion in Treasury Bills today as maturities reach N795.72 billion",
-      "link": "https://nairametrics.com/2026/12/02/cbn-offers-n850-billion-in-treasury-bills-today-as-maturities-reach-n795-72-billion/",
-      "source": "Nairametrics",
-      "category": "finance",
-      "summary": "The Central Bank of Nigeria (CBN), on behalf of the Debt Management Office (DMO), is offering N850 billion in Nigerian Treasury Bills (NTBs) at a Dutch auction today, Wednesday, December 2, 2026, against N795.72 billion in maturing bills. The post CBN offers N850 billion in Treasury Bills today as maturities reach N795.72 billion appeared first on Nairametrics .",
-      "published": "2026-12-02T07:45:40+00:00",
-      "fetched": "2026-12-02T09:33:35.605172+00:00"
     }
   ]
 }

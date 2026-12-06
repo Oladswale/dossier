@@ -1,8 +1,28 @@
 {
   "category": "real-estate",
-  "updated": "2026-12-06T04:27:13.262229+00:00",
+  "updated": "2026-12-06T14:45:42.170260+00:00",
   "count": 150,
   "items": [
+    {
+      "id": "70614e3115322743",
+      "title": "A 1957 Midcentury Gem by the Palm Springs Airport Architect Lists for $2.8 Million—and Already Has an Offer",
+      "link": "https://www.realtor.com/news/unique-homes/donald-wexler-midcentury-modern-home-rancho-mirage/",
+      "source": "Realtor.com News",
+      "category": "real-estate",
+      "summary": "Inside a restored 1957 Donald Wexler midcentury modern home in Rancho Mirage, CA, listed for $2.8M—and already under a contingent offer.",
+      "published": "2026-12-06T14:13:00+00:00",
+      "fetched": "2026-12-06T14:45:42.169713+00:00"
+    },
+    {
+      "id": "3eda74f698d07f0c",
+      "title": "The New Face of Naples: The Gulf Shore’s Shift From Retirement to High Finance",
+      "link": "https://www.realtor.com/news/trends/naples-florida-retirement-finance-luxury-buyers/",
+      "source": "Realtor.com News",
+      "category": "real-estate",
+      "summary": "Naples real estate agents have noticed a shift: Successful executives aren’t waiting until their golden years to enjoy coastal living.",
+      "published": "2026-12-06T12:24:00+00:00",
+      "fetched": "2026-12-06T14:45:42.169752+00:00"
+    },
     {
       "id": "69d6e1660de1eb95",
       "title": "Cedar Home With Teton Views 20 Minutes From Jackson Hole Slopes Lists for $3.7 Million",
@@ -1482,26 +1502,6 @@
       "summary": "New-home sales continued their difficult trek in October, according to the latest data from the U.S. Census Bureau.",
       "published": "2026-11-25T15:11:06+00:00",
       "fetched": "2026-11-25T16:15:24.825360+00:00"
-    },
-    {
-      "id": "13ee73cf30e54332",
-      "title": "Kyle Richards Gives Fans a Sweet New Glimpse of Her Grandson in Photo of Farrah Aldjufrie’s Baby Boy",
-      "link": "https://www.realtor.com/news/reality-tv/kyle-richards-farrah-aldjufrie-gives-birth-baby-boy-photos/",
-      "source": "Realtor.com News",
-      "category": "real-estate",
-      "summary": "The 37-year-old property mogul, who is the daughter of Richards, shared the news in July that she was expecting.",
-      "published": "2026-11-25T14:56:01+00:00",
-      "fetched": "2026-11-25T16:15:24.825380+00:00"
-    },
-    {
-      "id": "2aeba120476db728",
-      "title": "Mortgage Applications Rise to Their Highest Level in 5 Weeks Despite Rise in Rates",
-      "link": "https://www.realtor.com/news/trends/mortgage-applications-rates-mba-survey-november-25-2026/",
-      "source": "Realtor.com News",
-      "category": "real-estate",
-      "summary": "Mortgage applications increased last week, despite high interest rates, inflation concerns, and a wobbly stock market.",
-      "published": "2026-11-25T14:53:12+00:00",
-      "fetched": "2026-11-25T16:15:24.825397+00:00"
     }
   ]
 }
