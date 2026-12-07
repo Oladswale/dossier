@@ -1,8 +1,28 @@
 {
   "category": "finance",
-  "updated": "2026-12-06T23:40:23.848591+00:00",
+  "updated": "2026-12-07T04:48:09.068105+00:00",
   "count": 150,
   "items": [
+    {
+      "id": "31896d8589dc7ece",
+      "title": "Micron’s stock set to fall as Bernstein warns its memory-chip advantage could flip",
+      "link": "https://www.marketwatch.com/story/microns-stock-set-to-fall-as-bernstein-warns-its-memory-chip-advantage-could-flip-a26164b5?mod=mw_rss_topstories",
+      "source": "MarketWatch Top Stories",
+      "category": "finance",
+      "summary": "Micron’s relatively high exposure to conventional dynamic random-access memory has worked in its favor. But soon it could become a disadvantage, according to an analyst.",
+      "published": "2026-12-07T02:37:00+00:00",
+      "fetched": "2026-12-07T04:48:06.509650+00:00"
+    },
+    {
+      "id": "af4045c89740b4f7",
+      "title": "China’s $3 trillion succession-planning test for Beijing’s ‘common prosperity’",
+      "link": "https://www.cnbc.com/2026/12/07/china-wealth-succession-common-prosperity.html",
+      "source": "CNBC Finance",
+      "category": "finance",
+      "summary": "Modern China's first generation of entrepreneurs face a business transition test.",
+      "published": "2026-12-07T00:52:54+00:00",
+      "fetched": "2026-12-07T04:48:06.771960+00:00"
+    },
     {
       "id": "11d2d075adf4d8a2",
       "title": "My wealthy brother and I split a $6,000 bill for our parents’ Christmas flights and hotel 50/50. Is that fair?",
@@ -1482,26 +1502,6 @@
       "summary": "The Central Bank of Nigeria (CBN) has opened the Nigerian Foreign Exchange Market (NFEM) to eligible fintechs and payment companies, allowing them to apply for non-bank Authorised Dealer licences under a new three-tier regulatory framework. The post CBN opens official forex market to fintechs, sets N10 billion and N20 billion capital thresholds appeared first on Nairametrics .",
       "published": "2026-12-03T07:27:50+00:00",
       "fetched": "2026-12-03T13:56:28.203243+00:00"
-    },
-    {
-      "id": "f15ece3da68d4499",
-      "title": "👨🏿‍🚀TechCabal Daily – ‘Crypto detective’",
-      "link": "https://techcabal.com/2026/12/03/%f0%9f%91%a8%f0%9f%8f%bf%f0%9f%9a%80techcabal-daily-crypto-detective/",
-      "source": "TechCabal",
-      "category": "finance",
-      "summary": "In today's edition: Kenya gets a crypto surveillance tool South Africa expands data-free Internet access Airtel Money Kenya gets a new MD Kenya sets AI data rules",
-      "published": "2026-12-03T06:43:58+00:00",
-      "fetched": "2026-12-03T13:56:30.170106+00:00"
-    },
-    {
-      "id": "553e8d651a914d60",
-      "title": "NELFUND disburses N400.9 billion in student loans across 325 institutions",
-      "link": "https://nairametrics.com/2026/12/03/nelfund-disburses-n400-9-billion-in-student-loans-across-325-institutions/",
-      "source": "Nairametrics",
-      "category": "finance",
-      "summary": "The Nigerian Education Loan Fund (NELFUND) has disbursed N400.9 billion in student loans, benefiting more than 1.1 million individual students across 325 tertiary institutions nationwide, since the launch of the Federal Government's student loan scheme. The post NELFUND disburses N400.9 billion in student loans across 325 institutions appeared first on Nairametrics .",
-      "published": "2026-12-03T06:36:25+00:00",
-      "fetched": "2026-12-03T13:56:28.203281+00:00"
     }
   ]
 }

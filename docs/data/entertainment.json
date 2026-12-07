@@ -1,8 +1,78 @@
 {
   "category": "entertainment",
-  "updated": "2026-12-06T23:40:37.038509+00:00",
+  "updated": "2026-12-07T04:48:23.162974+00:00",
   "count": 150,
   "items": [
+    {
+      "id": "78c25af6433ce57b",
+      "title": "‘Galileo’ Broadway Review: Raúl Esparza-Led Rock Musical Falls Short of the Heavens",
+      "link": "https://variety.com/2026/legit/reviews/galileo-broadway-review-raul-esparza-1236964843/",
+      "source": "Variety",
+      "category": "entertainment",
+      "summary": "The new musical “Galileo,” like the late astronomer’s hot-take on the cosmos, revolves around a central star. Raúl Esparza, returning to Broadway after a 12-year absence, duly makes up for lost time, turning more often than not directly toward the audience and belting with gruff abandon. Bask in his prickly scientist’s crabby charisma!",
+      "published": "2026-12-07T04:30:00+00:00",
+      "fetched": "2026-12-07T04:48:22.884857+00:00"
+    },
+    {
+      "id": "13f2229fd8ada8d4",
+      "title": "California On Location Awards: ‘Fallout,’ ‘Further Mis-Adventures of Cliff Booth’ Take Top Honors",
+      "link": "https://variety.com/2026/film/locations/california-on-location-awards-fallout-cliff-booth-1236967317/",
+      "source": "Variety",
+      "category": "entertainment",
+      "summary": "The Prime Video series Fallout, which relocated to California from New York, and Netflix s The Further Mis-Adventures of Cliff Booth, which recreates the world of 1977 Hollywood, won four awards at the California On Location Awards Sunday. Location manager Mandi Dillon won Location Manager of the Year for Fallout, which swept the one-hour episodic television [ ]",
+      "published": "2026-12-07T04:30:00+00:00",
+      "fetched": "2026-12-07T04:48:22.884905+00:00"
+    },
+    {
+      "id": "cabf32169770682c",
+      "title": "Los Javis on Inspiring a ‘New Generation’ of Spanish Filmmakers and ‘La Bola Negra’ Star Guitarricadelafuente on His Viral ‘La Nieve’ Performance: ‘Naked With the Arrows — Simple and Chic’",
+      "link": "https://variety.com/2026/film/columns/los-javis-spain-la-bola-negra-guitarricadelafuente-viral-la-nieve-naked-arrows-1236967374/",
+      "source": "Variety",
+      "category": "entertainment",
+      "summary": "It’s just three days before the Golden Globes nominations are to be announced on Dec. 7. “La Bola Negra” co-director Javier Calvo doesn’t know if he’ll be watching the announcement in real time.",
+      "published": "2026-12-07T03:44:35+00:00",
+      "fetched": "2026-12-07T04:48:22.884952+00:00"
+    },
+    {
+      "id": "029ae5ebf46106d9",
+      "title": "‘Ramayana,’ ‘Varanasi’ Scanning Specialist VolumX Brings Digital Double Tech to Annapurna Studios in Hyderabad (EXCLUSIVE)",
+      "link": "https://variety.com/2026/film/news/ramayana-varanasi-scanning-firm-volumx-annapurna-1236967019/",
+      "source": "Variety",
+      "category": "entertainment",
+      "summary": "VolumX, an Indian company that scans actors to create digital replicas for film, is setting up an advanced 3D scanning operation at Annapurna Studios Hyderabad campus, with the installation scheduled for December. The company s credits include Ramayana and Varanasi. VolumX s rig will sit alongside the motion capture and virtual production work Annapurna already offers, giving [ ]",
+      "published": "2026-12-07T03:30:00+00:00",
+      "fetched": "2026-12-07T04:48:22.884992+00:00"
+    },
+    {
+      "id": "74eb0f04c90efd33",
+      "title": "Oscar Predictions: First Wave of Critics and Precursors Point to an Unpredictable Season Ahead",
+      "link": "https://variety.com/lists/2027-oscars-predictions/",
+      "source": "Variety",
+      "category": "entertainment",
+      "summary": "Variety Awards Circuit section is the home for all awards news and related content throughout the year, featuring the following: the official predictions for the upcoming Oscars, Emmys, Grammys and Tony Awards ceremonies, curated by Variety chief awards editor Clayton Davis. The prediction pages reflect the current standings in the race and do not reflect personal preferences for any individual [ ]",
+      "published": "2026-12-07T01:30:00+00:00",
+      "fetched": "2026-12-07T04:48:22.885026+00:00"
+    },
+    {
+      "id": "0bb2e00a84c2b6d4",
+      "title": "Taylor Swift Shares Her Takeaway From ‘Toy Story 5′ in Filmmakers’ Panel: ‘You Can Matter to Someone for Just a Time in Their Life, and That Can Be What It Needed to Be’",
+      "link": "https://variety.com/2026/music/news/taylor-swift-panel-fyc-toy-story-song-1236967294/",
+      "source": "Variety",
+      "category": "entertainment",
+      "summary": "Taylor Swift was one of seven panelists at a Toy Story 5 event Sunday morning at the Directors Guild, but more eyes were upon the pop superstar than any of the other participants there to represent the film for FYC purposes. When the discussion s host (and fellow animation voice talent), Conan O Brien, finally got down [ ]",
+      "published": "2026-12-07T01:02:57+00:00",
+      "fetched": "2026-12-07T04:48:22.885065+00:00"
+    },
+    {
+      "id": "16428c568fbffd16",
+      "title": "Marlyne Barrett Remembered as a ‘Truly Gifted Actor’ By ‘Chicago Med’ Co-Stars and More: ‘What a Gift It Is to Have Met You’",
+      "link": "https://variety.com/2026/tv/news/marlyne-barrett-one-chicago-tributes-1236967285/",
+      "source": "Variety",
+      "category": "entertainment",
+      "summary": "The One Chicago family is paying tribute to Marlyne Barrett, who died on Saturday following a brief illness. She was 48. Barrett starred as charge nurse Maggie Lockwood on NBC’s “Chicago Med” for 10 seasons, during which she guest-starred on “Chicago Fire” and “Chicago P.D.” for franchise crossovers.",
+      "published": "2026-12-07T00:04:44+00:00",
+      "fetched": "2026-12-07T04:48:22.885107+00:00"
+    },
     {
       "id": "555a282442d71caf",
       "title": "Kevin Godley, 10cc Founding Drummer Behind Hits Like ‘I’m Not In Love,’ Dies at 81",
@@ -1432,76 +1502,6 @@
       "summary": "Nike’s new Specter line brings abstract, Y2K looks to the court and the stadium seats",
       "published": "2026-12-02T22:00:00+00:00",
       "fetched": "2026-12-03T13:56:43.591636+00:00"
-    },
-    {
-      "id": "916afa469e5275ab",
-      "title": "How to Watch the 2026 Rockefeller Christmas Tree Lighting Online for Free",
-      "link": "https://www.rollingstone.com/tv-movies/tv-movie-news/how-to-watch-2026-rockefeller-christmas-tree-lighting-broadcast-online-free-stream-1235668039/",
-      "source": "Rolling Stone",
-      "category": "entertainment",
-      "summary": "Here’s how to stream the annual holiday event, hosted by Cynthia Erivo, even if you don’t pay for cable",
-      "published": "2026-12-02T21:48:18+00:00",
-      "fetched": "2026-12-03T13:56:43.591663+00:00"
-    },
-    {
-      "id": "aa53297002417386",
-      "title": "Gong Li to Make Television Drama Debut, Lead and Executive Produce Youku Series",
-      "link": "https://variety.com/2026/tv/news/gong-li-tv-drama-debut-youku-mother-son-series-1236963000/",
-      "source": "Variety",
-      "category": "entertainment",
-      "summary": "Gong Li, star of Red Sorghum and Farewell My Concubine, will make her first move into television drama with the lead role in a new series from Youku, the online video platform owned by Alibaba. Gong is also on board as an executive producer of the series, which follows the bond between a mother and [ ]",
-      "published": "2026-12-02T08:30:50+00:00",
-      "fetched": "2026-12-02T09:33:46.326813+00:00"
-    },
-    {
-      "id": "d2cdd8aba12cdff7",
-      "title": "‘The Muppet Christmas Carol’ Director Brian Henson Pays Tribute to Michael Caine, His ‘Delightful’ Ebenezer Scrooge",
-      "link": "https://variety.com/2026/film/features/the-muppet-christmas-carol-michael-caine-brian-henson-ebenezer-scrooge-1236962992/",
-      "source": "Variety",
-      "category": "entertainment",
-      "summary": "My father [Jim Henson] had passed away and I’d just taken over The Jim Henson Company. We were very motivated to make sure that the Muppets continued and really quite terrified of the first big project without him when the idea for “The Muppet Christmas Carol” was given to us by Bill Haber, my agent [ ]",
-      "published": "2026-12-02T08:02:06+00:00",
-      "fetched": "2026-12-02T09:33:46.326849+00:00"
-    },
-    {
-      "id": "03e59c17bf065bb0",
-      "title": "Watch 2 Chainz Team Up With Mary J. Blige for ‘Special’ on ‘Fallon’",
-      "link": "https://www.rollingstone.com/music/music-news/2-chainz-mary-j-blige-special-performance-fallon-1235667879/",
-      "source": "Rolling Stone",
-      "category": "entertainment",
-      "summary": "The rapper will release his 10th album, Playaz Only Live Once , on Friday",
-      "published": "2026-12-02T08:00:19+00:00",
-      "fetched": "2026-12-02T09:33:46.548029+00:00"
-    },
-    {
-      "id": "6a91fc216a5639fe",
-      "title": "Anthony Chen’s First TV Series ‘Fish Head Curry’ Sets Vivian Wu, Wu Kang-ren to Lead",
-      "link": "https://variety.com/2026/tv/markets-festivals/anthony-chen-fish-head-curry-series-vivian-wu-wu-kang-ren-1236962921/",
-      "source": "Variety",
-      "category": "entertainment",
-      "summary": "Vivian Wu ( The Last Emperor, The Joy Luck Club ) and Golden Horse best actor winner Wu Kang-ren ( Abang Adik ) head the cast of Fish Head Curry, the first TV series from Singaporean filmmaker Anthony Chen, who won the Cannes Camera d Or for Ilo Ilo. Chen revealed the cast along with a first publicity still on [ ]",
-      "published": "2026-12-02T08:00:00+00:00",
-      "fetched": "2026-12-02T09:33:46.326873+00:00"
-    },
-    {
-      "id": "26dfd7f0e2da50ad",
-      "title": "Hong Kong-Set Mixed Reality Noir ‘Coltrane,’ Starring Diana Glenn, Launches in China as Pico Space Pro Launch Title (EXCLUSIVE)",
-      "link": "https://variety.com/2026/digital/news/mixed-reality-noir-coltrane-diana-glenn-china-pico-1236962926/",
-      "source": "Variety",
-      "category": "entertainment",
-      "summary": "Coltrane, a five-part mixed reality detective series set in Hong Kong and starring AACTA Award winner Diana Glenn ( The Slap ), launched in China on Dec. 2 as one of the official day-one titles for Pico s new Space Pro device, which went on sale in the country the same day. Australian XR studio New Canvas produced [ ]",
-      "published": "2026-12-02T06:40:00+00:00",
-      "fetched": "2026-12-02T09:33:46.326897+00:00"
-    },
-    {
-      "id": "13e292d75a7d9a6e",
-      "title": "Shah Rukh Khan’s ‘King’ Opens Overseas Advance Bookings Ahead of Dec. 24 Release (EXCLUSIVE)",
-      "link": "https://variety.com/2026/film/news/shah-rukh-khan-king-overseas-advance-bookings-1236962949/",
-      "source": "Variety",
-      "category": "entertainment",
-      "summary": "Shah Rukh Khan s action film King has put tickets on sale in international markets before it opens in cinemas around the world on Dec. 24. Siddharth Anand directed the film, which Khan s production banner Red Chillies Entertainment produced with Marflix Pictures.",
-      "published": "2026-12-02T06:40:00+00:00",
-      "fetched": "2026-12-02T09:33:46.326920+00:00"
     }
   ]
 }
