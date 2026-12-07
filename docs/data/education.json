@@ -1,8 +1,58 @@
 {
   "category": "education",
-  "updated": "2026-12-07T04:48:24.069226+00:00",
+  "updated": "2026-12-07T17:40:07.975979+00:00",
   "count": 150,
   "items": [
+    {
+      "id": "26a921fdcce27b77",
+      "title": "What does it mean to be a scientist in a world with AI?",
+      "link": "https://news.mit.edu/2026/demis-hassabis-what-does-it-mean-be-scientist-world-ai-1207",
+      "source": "MIT News",
+      "category": "education",
+      "summary": "Nobel laureate Demis Hassabis discussed the technology’s potential to transform scientific discovery in a conversation with MIT President Sally Kornbluth.",
+      "published": "2026-12-07T14:00:00+00:00",
+      "fetched": "2026-12-07T17:40:07.164726+00:00"
+    },
+    {
+      "id": "fb648c063cdf4847",
+      "title": "When a “Reading Plague” Swept Across 18th-Century Europe: The Strange Moral Panic Over Novel-Reading",
+      "link": "https://www.openculture.com/2026/12/when-a-reading-plague-swept-across-18th-century-europe.html",
+      "source": "Open Culture",
+      "category": "education",
+      "summary": "If our children must pick up an addiction, any of us would probably be happy if it turned out to be reading novels. That just goes to show how far we really are from the eighteenth century, when many Europeans looked upon excessive literary habits as a cause for decades of moral panic. As early [ ]",
+      "published": "2026-12-07T10:00:39+00:00",
+      "fetched": "2026-12-07T17:40:07.975756+00:00"
+    },
+    {
+      "id": "4a92e4256680b8e5",
+      "title": "Graduate class introduces little-known Dutch artworks to the world",
+      "link": "https://news.mit.edu/2026/graduate-class-introduces-little-known-dutch-artworks-to-the-world-1207",
+      "source": "MIT News",
+      "category": "education",
+      "summary": "The students have drawn from 17th-century paintings and drawings donated to the Institute, to curate a public show at the MIT Museum.",
+      "published": "2026-12-07T10:00:00+00:00",
+      "fetched": "2026-12-07T17:40:07.164754+00:00"
+    },
+    {
+      "id": "068157bc962d60a7",
+      "title": "Physicists “squeeze” the largest object yet, approaching a quantum state",
+      "link": "https://news.mit.edu/2026/physicists-squeeze-largest-object-yet-quantum-state-1207",
+      "source": "MIT News",
+      "category": "education",
+      "summary": "Their new technique could help scientists explore gravity’s effects at the quantum scale.",
+      "published": "2026-12-07T10:00:00+00:00",
+      "fetched": "2026-12-07T17:40:07.164777+00:00"
+    },
+    {
+      "id": "8e0b1f154639b3f9",
+      "title": "Leo Tolstoy’s Masochistic Diary: I Am Guilty of “Sloth,” “Cowardice” & “Sissiness” (1851)",
+      "link": "https://www.openculture.com/2026/12/leo-tolstoys-masochistic-diary-i-am-guilty-of-sloth-cowardice-sissiness-1851.html",
+      "source": "Open Culture",
+      "category": "education",
+      "summary": "1850 was a tough year for Leo Tolstoy. It was a time when his future successes were impossible to see while his past failures were all too obvious. A few years prior, he had been thrown out of the University of Kazan.",
+      "published": "2026-12-07T09:00:54+00:00",
+      "fetched": "2026-12-07T17:40:07.975805+00:00"
+    },
     {
       "id": "f818061cef41f7f5",
       "title": "Carmen Guerra-Garcia: Exploring the physics of electrified gases",
@@ -1452,56 +1502,6 @@
       "summary": "Researchers hope to use these sensors to help people with amputation achieve more natural movements with their prosthetic limbs.",
       "published": "2026-10-29T10:00:00+00:00",
       "fetched": "2026-10-29T11:51:13.796363+00:00"
-    },
-    {
-      "id": "0df6847fdf16fcd9",
-      "title": "The Early Years of Electronic Pop: The Moog Craze, Psychedelic Experiments, and More",
-      "link": "https://www.openculture.com/2026/10/the-early-years-of-electronic-pop-the-moog-craze-psychedelic-experiments-and-more.html",
-      "source": "Open Culture",
-      "category": "education",
-      "summary": "There’s a decent chance you’ve heard at least a couple of tracks from Wendy Carlos’ Switched-On Bach. But when was the last time you put on Switched-On Rock, Switched-On Country, Switched-On Santa, or Switched-On Bacharach? More likely than not, you’ve never even heard of those other albums, which have nothing to do with Carlos and [ ]",
-      "published": "2026-10-29T09:00:29+00:00",
-      "fetched": "2026-10-29T22:04:45.732148+00:00"
-    },
-    {
-      "id": "b5153b2cd546e55e",
-      "title": "Surreal Pinscreen Animations Bring Kafka, Gogol & Mussorgsky to Life (1933–1972)",
-      "link": "https://www.openculture.com/2026/10/surreal-pinscreen-animations-bring-kafka-gogol-mussorgsky-to-life-1933-1972.html",
-      "source": "Open Culture",
-      "category": "education",
-      "summary": "What do Franz Kafka, Nikolai Gogol, and Modest Mussorgsky have in common? They stand alone among their peers for their darkly humorous sensibilities, fascination with the grotesque, imaginative takes on cultural traditions, and a predisposition for the proto-surreal. Like the odd figure lurching through the first movement of Mussorgsky’s Pictures at an Exhibition, they are [ ]",
-      "published": "2026-10-29T08:00:13+00:00",
-      "fetched": "2026-10-29T22:04:45.732213+00:00"
-    },
-    {
-      "id": "4bb41598e8c13163",
-      "title": "New system gives users more control over their online experience",
-      "link": "https://news.mit.edu/2026/new-system-gives-users-more-control-over-online-experience-1029",
-      "source": "MIT News",
-      "category": "education",
-      "summary": "The Social.Wiki framework enables anyone to easily edit social websites within the system, while allowing them to choose the content they see.",
-      "published": "2026-10-29T04:00:00+00:00",
-      "fetched": "2026-10-29T11:51:13.796399+00:00"
-    },
-    {
-      "id": "219dea328df4e170",
-      "title": "Capturing the complete process of embryonic development",
-      "link": "https://news.mit.edu/2026/capturing-complete-process-of-embryonic-development-1028",
-      "source": "MIT News",
-      "category": "education",
-      "summary": "By tracking over 1 million cells, researchers created a detailed map of embryonic development in mice. It could provide development and disease insights.",
-      "published": "2026-10-28T20:30:00+00:00",
-      "fetched": "2026-10-28T21:56:19.996292+00:00"
-    },
-    {
-      "id": "6d1c0c712f9d2078",
-      "title": "Seven MIT affiliates elected to the National Academy of Medicine for 2026",
-      "link": "https://news.mit.edu/2026/mit-affiliates-elected-national-academy-medicine-1028",
-      "source": "MIT News",
-      "category": "education",
-      "summary": "Professor Michael Yaffe and six MIT alumni are honored for their outstanding professional achievement and commitment to service.",
-      "published": "2026-10-28T18:55:00+00:00",
-      "fetched": "2026-10-28T21:56:19.996329+00:00"
     }
   ]
 }
