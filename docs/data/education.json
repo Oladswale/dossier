@@ -1,8 +1,28 @@
 {
   "category": "education",
-  "updated": "2026-12-08T05:49:54.717287+00:00",
+  "updated": "2026-12-08T17:16:49.540823+00:00",
   "count": 150,
   "items": [
+    {
+      "id": "58dd2426345cb466",
+      "title": "When Walter Benjamin Expanded His Mind With Opium, Hashish & Mescaline (1927–1935)",
+      "link": "https://www.openculture.com/2026/12/when-walter-benjamin-expanded-his-mind-with-opium-hashish-mescaline-1927-1935.html",
+      "source": "Open Culture",
+      "category": "education",
+      "summary": "Though we may still find great value in Walter Benjamin’s philosophical essays such as “The Work of Art in the Age of Mechanical Reproduction” and “Theses on the Philosophy of History,” we probably wouldn’t want to live inside his head. “The period of Benjamin’s adulthood and achievement was 1914 to 1940, the darkest in modern [ ]",
+      "published": "2026-12-08T10:00:29+00:00",
+      "fetched": "2026-12-08T17:16:49.540600+00:00"
+    },
+    {
+      "id": "b047c226e90fb909",
+      "title": "Watch the First Film Adaptation of Mary Shelley’s Frankenstein (1910): It’s Now Restored by the Library of Congress",
+      "link": "https://www.openculture.com/2026/12/the-first-film-adaptation-of-mary-shelleys-frankenstein-restored.html",
+      "source": "Open Culture",
+      "category": "education",
+      "summary": "In his Critique of Judgment Immanuel Kant made every attempt to separate the Sublime—the phenomenon that inspires reverence, awe, and imagination—from terror, horror, and monstrosity. But as Barbara Freeman argues, the distinctions fall apart. Nowhere do we see this better dramatized, Freeman writes, than in Mary Shelley’s Frankenstein, which “can be read almost as a parody [ ]",
+      "published": "2026-12-08T09:00:17+00:00",
+      "fetched": "2026-12-08T17:16:49.540640+00:00"
+    },
     {
       "id": "69e40c2d2cfcac55",
       "title": "Following the question",
@@ -1482,26 +1502,6 @@
       "summary": "The findings indicate where adaptive measures are needed most around the United States.",
       "published": "2026-10-30T19:15:00+00:00",
       "fetched": "2026-10-30T21:43:28.419572+00:00"
-    },
-    {
-      "id": "5b295f6331dc8d11",
-      "title": "Q&A: Hey AI, who should I vote for this year?",
-      "link": "https://news.mit.edu/2026/qa-hey-ai-who-should-i-vote-for-this-year-1030",
-      "source": "MIT News",
-      "category": "education",
-      "summary": "MIT professors Adam Berinsky and Chara Podimata discuss a new project to track how AI chatbots are responding to questions about the 2026 U.S. midterm elections.",
-      "published": "2026-10-30T19:00:00+00:00",
-      "fetched": "2026-10-30T21:43:28.419588+00:00"
-    },
-    {
-      "id": "73e35ca7bac8bcf0",
-      "title": "Watch 150 Classic Horror and Suspense Films Free Online: Nosferatu, The Cabinet of Dr. Caligari, Carnival of Souls, Night of the Living Dead & More",
-      "link": "https://www.openculture.com/2026/10/watch-150-classic-horror-and-suspense-films-free-online.html",
-      "source": "Open Culture",
-      "category": "education",
-      "summary": "﻿ From roughly the mid-nineteen-fifties through the mid-nineteen-seventies, the availability of airtime on American television stations exceeded their capacity to fill it with high-quality original programming. This was especially true in the hours when relatively few viewers were awake to tune in, a condition that gave rise to the late-night movie show. Specializing in lesser [ ]",
-      "published": "2026-10-30T08:00:18+00:00",
-      "fetched": "2026-10-30T11:43:57.790168+00:00"
     }
   ]
 }
