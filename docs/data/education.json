@@ -1,8 +1,38 @@
 {
   "category": "education",
-  "updated": "2026-12-07T17:40:07.975979+00:00",
+  "updated": "2026-12-08T05:49:54.717287+00:00",
   "count": 150,
   "items": [
+    {
+      "id": "69e40c2d2cfcac55",
+      "title": "Following the question",
+      "link": "https://news.mit.edu/2026/following-the-question-ellen-roche-1207",
+      "source": "MIT News",
+      "category": "education",
+      "summary": "Professor Ellen Roche fosters an environment where her students can learn, grow, and explore. She was recently honored as Committed to Caring for her student-centered approach.",
+      "published": "2026-12-07T21:55:00+00:00",
+      "fetched": "2026-12-08T05:49:53.858692+00:00"
+    },
+    {
+      "id": "167610ad02603a6e",
+      "title": "Timely, far-reaching theta waves help organize cognition, study shows",
+      "link": "https://news.mit.edu/2026/timely-far-reaching-theta-waves-help-organize-cognition-1207",
+      "source": "MIT News",
+      "category": "education",
+      "summary": "Measuring brain cell activity and brain waves during a task, neuroscientists found “theta” frequency waves dynamically sculpted processes associated with cognition.",
+      "published": "2026-12-07T21:45:00+00:00",
+      "fetched": "2026-12-08T05:49:53.858727+00:00"
+    },
+    {
+      "id": "cf79ed80d9221ab9",
+      "title": "Quantum computing startup AnharmoniQ wins 2026 PITCH.nano competition",
+      "link": "https://news.mit.edu/2026/anharmoniq-wins-pitchnano-competition-1207",
+      "source": "MIT News",
+      "category": "education",
+      "summary": "Three START.nano startups awarded nanoBucks — funds that can be used at MIT.nano’s facilities — supported by Stata Capital Partners, a venture fund founded by Ray Stata ’57, SM ’58.",
+      "published": "2026-12-07T21:25:00+00:00",
+      "fetched": "2026-12-08T05:49:53.858756+00:00"
+    },
     {
       "id": "26a921fdcce27b77",
       "title": "What does it mean to be a scientist in a world with AI?",
@@ -1472,36 +1502,6 @@
       "summary": "﻿ From roughly the mid-nineteen-fifties through the mid-nineteen-seventies, the availability of airtime on American television stations exceeded their capacity to fill it with high-quality original programming. This was especially true in the hours when relatively few viewers were awake to tune in, a condition that gave rise to the late-night movie show. Specializing in lesser [ ]",
       "published": "2026-10-30T08:00:18+00:00",
       "fetched": "2026-10-30T11:43:57.790168+00:00"
-    },
-    {
-      "id": "eca2ca98644ab8b2",
-      "title": "MIT engineers create nanoparticles for delivering personalized cancer vaccines",
-      "link": "https://news.mit.edu/2026/mit-engineers-create-nanoparticles-delivering-personalized-cancer-vaccines-1030",
-      "source": "MIT News",
-      "category": "education",
-      "summary": "The particles carry a customized dose of cancer antigens that can provoke a strong immune response against tumors.",
-      "published": "2026-10-30T04:30:00+00:00",
-      "fetched": "2026-10-30T11:43:56.902308+00:00"
-    },
-    {
-      "id": "5fe44667e61e9a8b",
-      "title": "Next Haunt: A scary “problem set” in the basement of Next House",
-      "link": "https://news.mit.edu/2026/next-haunt-scary-problem-set-basement-next-house-1029",
-      "source": "MIT News",
-      "category": "education",
-      "summary": "For more than a decade, MIT students have turned Next House’s basement into a spooky escape-room style test of puzzles, teamwork, and ingenuity.",
-      "published": "2026-10-29T15:55:00+00:00",
-      "fetched": "2026-10-29T17:39:34.863090+00:00"
-    },
-    {
-      "id": "b0ed9e4ebab95eef",
-      "title": "Magnetic sensors track muscle movement, for better prosthetic limb control",
-      "link": "https://news.mit.edu/2026/magnetic-sensors-track-muscle-movement-better-prosthetic-limb-control-1029",
-      "source": "MIT News",
-      "category": "education",
-      "summary": "Researchers hope to use these sensors to help people with amputation achieve more natural movements with their prosthetic limbs.",
-      "published": "2026-10-29T10:00:00+00:00",
-      "fetched": "2026-10-29T11:51:13.796363+00:00"
     }
   ]
 }
