@@ -1,8 +1,138 @@
 {
   "category": "real-estate",
-  "updated": "2026-12-09T02:56:58.004247+00:00",
+  "updated": "2026-12-09T19:30:44.780335+00:00",
   "count": 150,
   "items": [
+    {
+      "id": "5999f4d7e37e7626",
+      "title": "Fed Raises Interest Rates for Second Time This Year—Defying Trump’s Demand for a Cut",
+      "link": "https://www.realtor.com/news/real-estate-news/fed-meeting-decision-interest-rate-warsh-speech-december-2026/",
+      "source": "Realtor.com News",
+      "category": "real-estate",
+      "summary": "Federal Reserve policymakers have voted to raise the benchmark interest rate for the second time this year.",
+      "published": "2026-12-09T19:01:12+00:00",
+      "fetched": "2026-12-09T19:30:44.779593+00:00"
+    },
+    {
+      "id": "c3a577b384010a3a",
+      "title": "Inside Nicky Hilton’s Lavish Life Between New York and London as She Makes Bombshell Claims About Former Nanny Amid Lobster Salad Scandal",
+      "link": "https://www.realtor.com/news/celebrity-real-estate/nicky-hilton-life-new-york-london-former-nanny-lobster-salad-scandal/",
+      "source": "Realtor.com News",
+      "category": "real-estate",
+      "summary": "Hilton has spent years cultivating an idyllic family life on both sides of the Atlantic, splitting her time between NYC and London.",
+      "published": "2026-12-09T18:48:16+00:00",
+      "fetched": "2026-12-09T19:30:44.779634+00:00"
+    },
+    {
+      "id": "9e1c985fa73b3445",
+      "title": "EXCLUSIVE: There’s a $4.5 Million Condo Up for Grabs in the Upper West Side Landmark Used as The Arconia in ‘Only Murders in the Building’",
+      "link": "https://www.realtor.com/news/unique-homes/only-murders-in-the-building-filming-location-arconia-unit-for-sale/",
+      "source": "Realtor.com News",
+      "category": "real-estate",
+      "summary": "There's an opportunity to snap up a home in the real-life building that serves as the filming location for the fictional Arconia.",
+      "published": "2026-12-09T17:58:53+00:00",
+      "fetched": "2026-12-09T19:30:44.779668+00:00"
+    },
+    {
+      "id": "d8daca70707d7d05",
+      "title": "Murdered Woman’s Signature Appeared on Deed Long After She Disappeared, Offering Clue in 1980 Cold Case",
+      "link": "https://www.realtor.com/news/real-estate-news/new-york-karen-ramsey-murder-signature-forged-property-deed/",
+      "source": "Realtor.com News",
+      "category": "real-estate",
+      "summary": "Karen Ramsey vanished in 1980 and over a year later, her name appeared on a deed to her New York condo.",
+      "published": "2026-12-09T17:41:40+00:00",
+      "fetched": "2026-12-09T19:30:44.779697+00:00"
+    },
+    {
+      "id": "b6137608b9d60514",
+      "title": "Michelle Pfeiffer Reveals Bizarre Childhood Habit That Sparked Her Love of Interior Design—Inside Her Quiet Life at Home With Husband David E. Kelley",
+      "link": "https://www.realtor.com/news/celebrity-real-estate/michelle-pfeiffer-bizzare-childhood-habit-rearrange-furniture/",
+      "source": "Realtor.com News",
+      "category": "real-estate",
+      "summary": "Pfeiffer opened up about her passion for interior design, revealing that she used to secretly rearrange her furniture.",
+      "published": "2026-12-09T17:14:42+00:00",
+      "fetched": "2026-12-09T19:30:44.779727+00:00"
+    },
+    {
+      "id": "fab7ac09e59f790d",
+      "title": "Mortgage Applications Decline Ahead of Likely Fed Rate Hike",
+      "link": "https://www.realtor.com/news/trends/mortgage-applications-this-week-mba-december-9-2026/",
+      "source": "Realtor.com News",
+      "category": "real-estate",
+      "summary": "Mortgage applications dipped ahead of a much-anticipated Federal Reserve decision on rate hikes this week.",
+      "published": "2026-12-09T16:19:16+00:00",
+      "fetched": "2026-12-09T19:30:44.779761+00:00"
+    },
+    {
+      "id": "5c261ac971e2d9a9",
+      "title": "Meghan Markle Reveals the Sweet Holiday Tradition She and Prince Harry Have Kept Alive Since Leaving Their California Mansion for the U.K.",
+      "link": "https://www.realtor.com/news/celebrity-real-estate/meghan-markle-prince-harry-california-holiday-tradition/",
+      "source": "Realtor.com News",
+      "category": "real-estate",
+      "summary": "The Duke and Duchess of Sussex, who returned to England in August, are preparing to celebrate their first festive season since their move.",
+      "published": "2026-12-09T15:38:40+00:00",
+      "fetched": "2026-12-09T19:30:44.779789+00:00"
+    },
+    {
+      "id": "8df602fe91d55a02",
+      "title": "Home Sales Plunge to New 16-Year Low as Surging Mortgage Rate Sideline Buyers",
+      "link": "https://www.realtor.com/news/trends/existing-home-sales-data-nar-november-2026/",
+      "source": "Realtor.com News",
+      "category": "real-estate",
+      "summary": "Existing-home sales dropped to a seasonally adjusted annual rate of 3.49 million in November, the lowest since July 2010.",
+      "published": "2026-12-09T15:15:42+00:00",
+      "fetched": "2026-12-09T19:30:44.779815+00:00"
+    },
+    {
+      "id": "513a6abac97b7322",
+      "title": "America’s Most Livable Cities Struggle With Housing Affordability, AARP Finds",
+      "link": "https://www.realtor.com/news/trends/aarp-most-livable-cities-2026-housing-affordability/",
+      "source": "Realtor.com News",
+      "category": "real-estate",
+      "summary": "America’s most livable communities offer older Americans the promise of independence—but at a price many may struggle to afford.",
+      "published": "2026-12-09T14:00:00+00:00",
+      "fetched": "2026-12-09T19:30:44.779844+00:00"
+    },
+    {
+      "id": "7a4c1b9154ff7441",
+      "title": "2027 Could Be the Best Time to Start Investing in Real Estate (in Years)",
+      "link": "https://www.biggerpockets.com/blog/real-estate-1367",
+      "source": "BiggerPockets Blog",
+      "category": "real-estate",
+      "summary": "This could be the best time to start investing in real estate in years. Some investors got caught buying overpriced or poorly leveraged properties over the past few years. Now [ ]",
+      "published": "2026-12-09T12:00:52+00:00",
+      "fetched": "2026-12-09T19:30:44.558199+00:00"
+    },
+    {
+      "id": "c017a036dfb901c6",
+      "title": "How to Become a Millionaire Through Real Estate (Starting with One Rental)",
+      "link": "https://www.biggerpockets.com/blog/rookie-807",
+      "source": "BiggerPockets Blog",
+      "category": "real-estate",
+      "summary": "Think you need dozens of rentals to become a millionaire through real estate? You don t! Even one rental property is quietly building your wealth in six different ways, all at [ ]",
+      "published": "2026-12-09T12:00:15+00:00",
+      "fetched": "2026-12-09T19:30:44.558239+00:00"
+    },
+    {
+      "id": "f1054a7c57515603",
+      "title": "Fed Interest Rate Decision Live: What FOMC Hike Means for 2027 Homebuyers",
+      "link": "https://www.realtor.com/news/real-estate-news/fed-interest-rate-decision-december-2026-live-updates/",
+      "source": "Realtor.com News",
+      "category": "real-estate",
+      "summary": "Live updates on the Dec. 9 FOMC vote: Wall Street expects a Fed rate hike despite President Trump's push for cuts.",
+      "published": "2026-12-09T12:00:00+00:00",
+      "fetched": "2026-12-09T19:30:44.779869+00:00"
+    },
+    {
+      "id": "91173a67e909b8a9",
+      "title": "These Affordable East Coast Cities Emerge as Top Housing Markets for 2027",
+      "link": "https://www.realtor.com/news/trends/affordable-east-coast-cities-top-housing-markets-2027/",
+      "source": "Realtor.com News",
+      "category": "real-estate",
+      "summary": "Affordable, midsize Northeast cities such as Syracuse, Rochester, and Hartford are projected to lead the 2027 U.S. housing market.",
+      "published": "2026-12-09T10:00:00+00:00",
+      "fetched": "2026-12-09T19:30:44.779895+00:00"
+    },
     {
       "id": "e7cef620b3890643",
       "title": "Kate Chastain Is Making Christmas ‘Magical’ for Her Son at Her ‘Forever Home’",
@@ -1372,136 +1502,6 @@
       "summary": "The actors previously confirmed their separation in a joint statement, revealing that they had already been living apart for \"a while.\"",
       "published": "2026-12-01T15:17:00+00:00",
       "fetched": "2026-12-02T09:33:47.950669+00:00"
-    },
-    {
-      "id": "0dfa528eb9d4d322",
-      "title": "Kanye West Lists $2.7 Million Calabasas Condo He Once Owned With Kim Kardashian as He Faces Foreclosure Lawsuit",
-      "link": "https://www.realtor.com/news/celebrity-real-estate/kanye-west-lists-calabasas-condo-he-owned-with-kim-kardashian/",
-      "source": "Realtor.com News",
-      "category": "real-estate",
-      "summary": "The rapper, who goes by Ye, initially listed the property in May 2026 for $6.2 million before knocking off $750,000 from its price.",
-      "published": "2026-12-01T14:05:32+00:00",
-      "fetched": "2026-12-02T09:33:47.950684+00:00"
-    },
-    {
-      "id": "84772b30fb4b8307",
-      "title": "Zillow: The Housing Market Enters “Peak Despair” (Will 2027 Get Better?)",
-      "link": "https://www.biggerpockets.com/blog/on-the-market-482",
-      "source": "BiggerPockets Blog",
-      "category": "real-estate",
-      "summary": "We’ve entered “peak despair” for the housing market, according to Dr. Kara Ng, Senior Economist at Zillow. It’s a buyer’s market, but nobody wants to buy.",
-      "published": "2026-12-01T12:00:00+00:00",
-      "fetched": "2026-12-02T09:33:47.575068+00:00"
-    },
-    {
-      "id": "b46ea3c4ec41da50",
-      "title": "Across From Bezos’ ‘Billionaire Bunker,’ a Miami Condo Tower Owns Something Rare: The Water",
-      "link": "https://www.realtor.com/news/trends/miami-florida-luxury-condo-tower-owns-water-biscayne-bay/",
-      "source": "Realtor.com News",
-      "category": "real-estate",
-      "summary": "Developer Bruce Eichner’s Continuum 12000 condo tower in North Miami comes with grandfathered rights to 1.5 private acres of Biscayne Bay.",
-      "published": "2026-12-01T10:00:00+00:00",
-      "fetched": "2026-12-02T09:33:47.950701+00:00"
-    },
-    {
-      "id": "1f1ff6606fa1c66e",
-      "title": "Late Sugar Billionaire’s $120 Million Palm Beach Lakefront Estate Tops This Week’s Most Expensive Homes",
-      "link": "https://www.realtor.com/news/unique-homes/alfonso-fanjul-palm-beach-estate-120-million-most-expensive/",
-      "source": "Realtor.com News",
-      "category": "real-estate",
-      "summary": "Billionaire Alfonso Fanjul's Palm Beach estate tops this week's most expensive homes, alongside a New York City condo and a Vail, CO, manse.",
-      "published": "2026-12-01T09:47:00+00:00",
-      "fetched": "2026-12-02T09:33:47.950717+00:00"
-    },
-    {
-      "id": "e00a0a9af0aaf19f",
-      "title": "Airbnb Squatters Are Wreaking Havoc By Refusing To Leave—and One City Is Fighting Back",
-      "link": "https://www.realtor.com/news/trends/airbnb-squatters-washington-dc-council-eviction-law/",
-      "source": "Realtor.com News",
-      "category": "real-estate",
-      "summary": "A proposed amendment to Washington, DC's rental laws would expedite the removal of squatters from short-term rentals.",
-      "published": "2026-11-30T23:01:59+00:00",
-      "fetched": "2026-12-01T07:58:05.939774+00:00"
-    },
-    {
-      "id": "1712b2e37c7ec64d",
-      "title": "Kylie Kelce and Joanna Gaines Think 18 Is Too Young To Leave Home—and Joanna Has Another Age in Mind",
-      "link": "https://www.realtor.com/news/celebrity-real-estate/kylie-kelce-joanna-gaines-age-kids-leave-home/",
-      "source": "Realtor.com News",
-      "category": "real-estate",
-      "summary": "The podcaster and the home design guru would both happily give their kids a few extra years at home before sending them off to college.",
-      "published": "2026-11-30T22:12:47+00:00",
-      "fetched": "2026-12-01T07:58:05.939807+00:00"
-    },
-    {
-      "id": "56ace1b1f9124082",
-      "title": "‘Murphy Brown’ Star Candice Bergen Sells $35 Million Apartment Overlooking Central Park",
-      "link": "https://www.realtor.com/news/trends/murphy-brown-candice-bergen-manhattan-apartment-sold/",
-      "source": "Realtor.com News",
-      "category": "real-estate",
-      "summary": "Despite the Thanksgiving Day holiday, the week ending Nov. 29 trounced the decade-long average of signed luxury contracts in Manhattan.",
-      "published": "2026-11-30T21:40:45+00:00",
-      "fetched": "2026-12-01T07:58:05.939832+00:00"
-    },
-    {
-      "id": "8f1885f3eef232ac",
-      "title": "Rihanna Recalls ‘Terrifying’ Shooting at Her Beverly Hills Home and the Bullet Hole ‘Right by My Temple’",
-      "link": "https://www.realtor.com/news/celebrity-real-estate/rihanna-opens-up-about-beverly-hills-home-shooting/",
-      "source": "Realtor.com News",
-      "category": "real-estate",
-      "summary": "She opened up about the traumatic incident while at an event in Barbados alongside Prime Minister Mia Amor Mottley.",
-      "published": "2026-11-30T19:18:58+00:00",
-      "fetched": "2026-12-01T07:58:05.939855+00:00"
-    },
-    {
-      "id": "60eb8129b2575d2d",
-      "title": "Earthquakes Rattle the Pacific Coastline—but Many Homeowners Aren’t Covered for Quake Damage",
-      "link": "https://www.realtor.com/news/trends/earthquakes-california-alaska-mexico-homeowners-insurance-2026/",
-      "source": "Realtor.com News",
-      "category": "real-estate",
-      "summary": "For some homeowners, earthquakes can lead to more than one type of aftershock: Many aren’t fitted with the proper insurance.",
-      "published": "2026-11-30T18:59:25+00:00",
-      "fetched": "2026-12-01T07:58:05.939878+00:00"
-    },
-    {
-      "id": "4789b2cc67f87011",
-      "title": "Melania Trump Brings ‘America in Bloom’ to the White House for Christmas—With 56 Trees and a Gingerbread Beehive",
-      "link": "https://www.realtor.com/news/celebrity-real-estate/melania-trump-christmas-theme-america-in-bloom-white-house/",
-      "source": "Realtor.com News",
-      "category": "real-estate",
-      "summary": "Melania is no stranger to decorating the pad, having decked the halls five times throughout President Donald Trump's time in office.",
-      "published": "2026-11-30T16:45:54+00:00",
-      "fetched": "2026-11-30T17:31:58.717526+00:00"
-    },
-    {
-      "id": "a6bbbcd36a813869",
-      "title": "Elon Musk and Shivon Zilis Appear to Rekindle Romance—Months After Rumors She’d Moved Out of His $35 Million Austin Compound",
-      "link": "https://www.realtor.com/news/celebrity-real-estate/elon-musk-shivon-zilis-break-up-move-out-of-austin-home/",
-      "source": "Realtor.com News",
-      "category": "real-estate",
-      "summary": "Zilis previously revealed the breakup in an emotional post shared on X on Oct. 2, claiming that the end of their relationship came suddenly.",
-      "published": "2026-11-30T14:55:00+00:00",
-      "fetched": "2026-11-30T17:31:58.717566+00:00"
-    },
-    {
-      "id": "ec49cba1ba37c0f1",
-      "title": "Inside Dakota Johnson’s Hidden Hills Hideaway With Deep Hollywood Roots",
-      "link": "https://www.realtor.com/news/celebrity-real-estate/dakota-johnson-hidden-hills-home-interior-design/",
-      "source": "Realtor.com News",
-      "category": "real-estate",
-      "summary": "The actress, who recently starred in Taylor Swift's newest music video, opened up about the interior design details of her new home.",
-      "published": "2026-11-30T14:03:00+00:00",
-      "fetched": "2026-11-30T17:31:58.717593+00:00"
-    },
-    {
-      "id": "54bf370d9aa522b7",
-      "title": "The Home Equity Tax Trap: Outdated Capital Gains Rules Keep 600,000 Homes Off the Market Each Year, Study Finds",
-      "link": "https://www.realtor.com/news/real-estate-news/capital-gains-tax-study-keeps-600k-homes-off-the-market-nar-study-2026/",
-      "source": "Realtor.com News",
-      "category": "real-estate",
-      "summary": "Outdated capital gains thresholds could hit about 1 in 3 homeowners with a massive home equity tax—and it's locking up supply.",
-      "published": "2026-11-30T14:00:00+00:00",
-      "fetched": "2026-11-30T17:31:58.717622+00:00"
     }
   ]
 }

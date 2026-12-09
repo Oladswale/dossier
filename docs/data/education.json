@@ -1,6 +1,6 @@
 {
   "category": "education",
-  "updated": "2026-12-09T02:56:57.301343+00:00",
+  "updated": "2026-12-09T19:30:44.259604+00:00",
   "count": 150,
   "items": [
     {
@@ -12,6 +12,76 @@
       "summary": "Engineers used satellite observations to show a significant spike in nitrogen oxide emissions from a major data center in the U.S.",
       "published": "2026-12-09T19:20:00+00:00",
       "fetched": "2026-12-09T02:56:56.333122+00:00"
+    },
+    {
+      "id": "042b7da4bdaf376a",
+      "title": "An AI sensor can tell from thin air when someone is taking an antidepressant",
+      "link": "https://news.mit.edu/2026/ai-sensor-can-tell-when-someone-takes-an-antidepressant-1209",
+      "source": "MIT News",
+      "category": "education",
+      "summary": "An AI model from MIT CSAIL detects signs of antidepressant use from breathing during sleep, which could help clinicians spot a lapse in treatment before symptoms return.",
+      "published": "2026-12-09T16:25:00+00:00",
+      "fetched": "2026-12-09T19:30:43.479533+00:00"
+    },
+    {
+      "id": "0faa5db2a6271010",
+      "title": "How a soil microbe defends itself in a toxin-filled environment",
+      "link": "https://news.mit.edu/2026/how-soil-microbe-defends-itself-toxin-filled-environment-1209",
+      "source": "MIT News",
+      "category": "education",
+      "summary": "MIT researchers discovered a molecular pump that soil bacteria use to expel harmful compounds, offering a clue into how root microbiomes take shape.",
+      "published": "2026-12-09T16:00:00+00:00",
+      "fetched": "2026-12-09T19:30:43.479568+00:00"
+    },
+    {
+      "id": "79f4583b4b9ac438",
+      "title": "MIT to site a Google quantum computer at its new Quantum Systems Laboratory",
+      "link": "https://news.mit.edu/2026/mit-site-google-quantum-computer-new-quantum-systems-laboratory-1209",
+      "source": "MIT News",
+      "category": "education",
+      "summary": "The quantum computing system will enable researchers to work with on-premises hardware to explore the full transformative potential of quantum science and engineering.",
+      "published": "2026-12-09T11:30:00+00:00",
+      "fetched": "2026-12-09T19:30:43.479598+00:00"
+    },
+    {
+      "id": "8eca0d90d7a98d20",
+      "title": "Bill Murray Reads Walt Whitman, Hemingway & Other Writers at the Acropolis in Athens",
+      "link": "https://www.openculture.com/2026/12/bill-murray-reads-walt-whitman-hemingway-other-writers-at-the-acropolis-in-athens.html",
+      "source": "Open Culture",
+      "category": "education",
+      "summary": "In 2013, while filming The Monuments Men in Berlin, Bill Murray boarded a flight to New York. His seatmate approached lugging a large musical-instrument case. “Are you going to be able to fit that thing in the overhead?” asked Murray.",
+      "published": "2026-12-09T10:00:22+00:00",
+      "fetched": "2026-12-09T19:30:44.259342+00:00"
+    },
+    {
+      "id": "3daab7a5e0aa43b2",
+      "title": "A better way to identify unknown molecules",
+      "link": "https://news.mit.edu/2026/better-way-to-identify-unknown-molecules-1209",
+      "source": "MIT News",
+      "category": "education",
+      "summary": "The “ICEBERG” deep-learning model could accelerate drug discovery, improve disease diagnoses, or enhance pollution monitoring.",
+      "published": "2026-12-09T10:00:00+00:00",
+      "fetched": "2026-12-09T19:30:43.479626+00:00"
+    },
+    {
+      "id": "d657ac0a95199637",
+      "title": "Watch the Completely Unsafe, Vertigo-Inducing Footage of Workers Building New York’s Iconic Skyscrapers",
+      "link": "https://www.openculture.com/2026/12/completely-unsafe-vertigo-inducing-footage-of-workers-building-new-yorks-iconic-skyscrapers.html",
+      "source": "Open Culture",
+      "category": "education",
+      "summary": "Would anyone in their right mind sign up for a job that had a high risk of mortality/disability? Or a job where red hot metal is being hurled directly at your face? Back in the 1920s this was the lot of the men who built New York’s skyline, the men who constructed the Chrysler Building [ ]",
+      "published": "2026-12-09T09:00:42+00:00",
+      "fetched": "2026-12-09T19:30:44.259400+00:00"
+    },
+    {
+      "id": "0124ad48e4f4ff95",
+      "title": "Designing deep-learning models that require less memory and power when deployed",
+      "link": "https://news.mit.edu/2026/designing-deep-learning-models-require-less-memory-power-when-deployed-1209",
+      "source": "MIT News",
+      "category": "education",
+      "summary": "With a new technique, engineers could reduce the amount of time, money, and electricity required for AI training while developing models most suitable for their intended tasks.",
+      "published": "2026-12-09T05:00:00+00:00",
+      "fetched": "2026-12-09T19:30:43.479656+00:00"
     },
     {
       "id": "13eddec478fa8c81",
@@ -1432,76 +1502,6 @@
       "summary": "IDHR communications officer Vera Grbic helps connect the MIT community with resources, support, and information through clear and accessible messaging.",
       "published": "2026-11-02T20:45:00+00:00",
       "fetched": "2026-11-03T00:05:29.382449+00:00"
-    },
-    {
-      "id": "4400dfc6b30e7771",
-      "title": "Jeffery Lim wants to open up cloud research",
-      "link": "https://news.mit.edu/2026/jeffery-lim-wants-to-open-up-cloud-research-1102",
-      "source": "MIT News",
-      "category": "education",
-      "summary": "The Lincoln Laboratory scholar developed a hardware platform inspired by proprietary infrastructure, allowing researchers to design and evaluate their cloud technology in a realistic environment.",
-      "published": "2026-11-02T20:00:00+00:00",
-      "fetched": "2026-11-03T00:05:29.382482+00:00"
-    },
-    {
-      "id": "2ed16b79cc5474a0",
-      "title": "Powering up for a pivotal moment",
-      "link": "https://news.mit.edu/2026/powering-up-for-pivotal-moment-1102",
-      "source": "MIT News",
-      "category": "education",
-      "summary": "From a nuclear revival to qubits, the MIT Energy Initiative’s annual research conference tracked deployment of today’s technologies to discovery of tomorrow’s breakthroughs.",
-      "published": "2026-11-02T19:55:00+00:00",
-      "fetched": "2026-11-03T00:05:29.382517+00:00"
-    },
-    {
-      "id": "ca9de1fc5f05a5fa",
-      "title": "A Beginner’s Guide to Philosophy: From Logic to Epistemology to Metaphysics",
-      "link": "https://www.openculture.com/2026/11/a-beginners-guide-to-philosophy-from-logic-to-epistemology-to-metaphysics.html",
-      "source": "Open Culture",
-      "category": "education",
-      "summary": "These are, perhaps, not the very best times for humanities majors. Seldom do we even hear the once-standard defense that, by pursuing a course of study in subjects of that kind, students “learn how to think.” Such a justification still points to real value, at least in the most demanding settings. Take Harvard’s course Humanities [ ]",
-      "published": "2026-11-02T10:00:38+00:00",
-      "fetched": "2026-11-02T13:56:32.061236+00:00"
-    },
-    {
-      "id": "1d0726e07b0240f6",
-      "title": "A flexible new route to designer materials built from nanoparticles",
-      "link": "https://news.mit.edu/2026/flexible-new-route-designer-materials-from-nanoparticles-1102",
-      "source": "MIT News",
-      "category": "education",
-      "summary": "Pliable connector molecules could be key to creating nanoparticle-based materials for photonics, chemical catalysis, medicine, and more.",
-      "published": "2026-11-02T10:00:00+00:00",
-      "fetched": "2026-11-02T13:56:31.008897+00:00"
-    },
-    {
-      "id": "4fb3dba744ac9250",
-      "title": "Watch David Bowie Take MTV to Task for Failing to Play Music Videos by Black Artists (1983)",
-      "link": "https://www.openculture.com/2026/11/watch-david-bowie-take-mtv-to-task-for-failing-to-play-music-videos-by-black-artists-1983.html",
-      "source": "Open Culture",
-      "category": "education",
-      "summary": "The old vaudeville phrase “Will it play in Peoria?” has its roots in the late 19th century, specifically in Horatio Alger’s novel Five Hundred Dollars; Or Jacob Marlowe’s Secret. Like all of the books Alger wrote extolling the virtues of thrift, study, grooming, industry, etc., this one articulates a middle American bootstraps philosophy and rags-to-riches mythology, while [ ]",
-      "published": "2026-11-02T09:00:57+00:00",
-      "fetched": "2026-11-02T13:56:32.061286+00:00"
-    },
-    {
-      "id": "a540ea12f5817296",
-      "title": "Regina Barzilay and Jim Collins win Pritzker Prize for AI and Science Research Excellence for work in AI-enabled antibiotic discovery",
-      "link": "https://news.mit.edu/2026/regina-barzilay-jim-collins-win-pritzker-prize-ai-and-science-research-excellence-1102",
-      "source": "MIT News",
-      "category": "education",
-      "summary": "The MIT professors collaborated to identify the first AI-discovered antibiotic, a scientific breakthrough that is widely recognized as a milestone in AI-driven drug discovery.",
-      "published": "2026-11-02T05:35:00+00:00",
-      "fetched": "2026-11-03T00:05:29.382592+00:00"
-    },
-    {
-      "id": "e5f4d66dca320f34",
-      "title": "MIT in the media: “Unpack My Cambridge\" with President Sally Kornbluth",
-      "link": "https://news.mit.edu/2026/mit-media-unpack-my-cambridge-president-sally-kornbluth",
-      "source": "MIT News",
-      "category": "education",
-      "summary": "Kornbluth: “We hope to see you here soon on a visit to MIT, whether you are a prospective student, whether you are a tourist or whether you are just someone who likes really cool things.”",
-      "published": "2026-11-02T05:00:00+00:00",
-      "fetched": "2026-11-03T22:37:24.120424+00:00"
     }
   ]
 }
