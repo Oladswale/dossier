@@ -1,8 +1,48 @@
 {
   "category": "education",
-  "updated": "2026-12-08T17:16:49.540823+00:00",
+  "updated": "2026-12-09T02:56:57.301343+00:00",
   "count": 150,
   "items": [
+    {
+      "id": "0dabe54f86a04e41",
+      "title": "Data centers can produce pollution that is detectable from space, MIT study finds",
+      "link": "https://news.mit.edu/2026/data-centers-can-produce-pollution-detectable-from-space-1208",
+      "source": "MIT News",
+      "category": "education",
+      "summary": "Engineers used satellite observations to show a significant spike in nitrogen oxide emissions from a major data center in the U.S.",
+      "published": "2026-12-09T19:20:00+00:00",
+      "fetched": "2026-12-09T02:56:56.333122+00:00"
+    },
+    {
+      "id": "13eddec478fa8c81",
+      "title": "Bridging mining innovation and operations",
+      "link": "https://news.mit.edu/2026/bridging-mining-innovation-and-operations-1208",
+      "source": "MIT News",
+      "category": "education",
+      "summary": "At the MIT Minerals Stewardship Consortium annual meeting, diverse stakeholders advance systems-level innovation in mining and materials recovery.",
+      "published": "2026-12-08T22:10:00+00:00",
+      "fetched": "2026-12-09T02:56:56.333150+00:00"
+    },
+    {
+      "id": "b6ba587472052fc7",
+      "title": "MIT hosts first annual gathering of Leinweber Physics Postdoctoral Fellows to discuss the future of physics",
+      "link": "https://news.mit.edu/2026/mit-hosts-first-annual-gathering-leinweber-physics-postdoctoral-fellows-1208",
+      "source": "MIT News",
+      "category": "education",
+      "summary": "The MIT Center for Theoretical Physics - A Leinweber Institute invited fellows from all nine Leinweber institutes and forums around the nation.",
+      "published": "2026-12-08T21:50:00+00:00",
+      "fetched": "2026-12-09T02:56:56.333172+00:00"
+    },
+    {
+      "id": "3ba78f00b028caf4",
+      "title": "MIT student leaders: Q&A with Johnnie Jones VI, a conversation-starter at Camp Infinite",
+      "link": "https://news.mit.edu/2026/mit-student-leaders-qa-johnnie-jones-camp-infinite-1208",
+      "source": "MIT News",
+      "category": "education",
+      "summary": "The senior mathematics major helps first-year MIT students discover what they want from the Institute — and themselves — during a three-day pre-orientation program.",
+      "published": "2026-12-08T18:45:00+00:00",
+      "fetched": "2026-12-09T02:56:56.333201+00:00"
+    },
     {
       "id": "58dd2426345cb466",
       "title": "When Walter Benjamin Expanded His Mind With Opium, Hashish & Mescaline (1927–1935)",
@@ -1462,46 +1502,6 @@
       "summary": "Kornbluth: “We hope to see you here soon on a visit to MIT, whether you are a prospective student, whether you are a tourist or whether you are just someone who likes really cool things.”",
       "published": "2026-11-02T05:00:00+00:00",
       "fetched": "2026-11-03T22:37:24.120424+00:00"
-    },
-    {
-      "id": "12ded8df44fffd10",
-      "title": "MIT engineers design a safer, more efficient vaccination system for farmed fish",
-      "link": "https://news.mit.edu/2026/mit-engineers-design-safer-more-efficient-vaccination-system-farmed-fish-1102",
-      "source": "MIT News",
-      "category": "education",
-      "summary": "Water-resistant microneedles made from food-grade silk could deliver vaccines to help prevent the spread of disease in aquaculture.",
-      "published": "2026-11-02T05:00:00+00:00",
-      "fetched": "2026-11-02T13:56:31.008926+00:00"
-    },
-    {
-      "id": "87f4ee5dec64427c",
-      "title": "MIT affiliates named 2026 Schmidt Sciences AI2050 Fellows",
-      "link": "https://news.mit.edu/2026/mit-affiliates-named-schmidt-sciences-ai2050-fellows-1030",
-      "source": "MIT News",
-      "category": "education",
-      "summary": "Five MIT faculty members and two additional alumni are honored with fellowships to advance research on beneficial AI.",
-      "published": "2026-10-30T20:15:00+00:00",
-      "fetched": "2026-10-30T21:43:28.419537+00:00"
-    },
-    {
-      "id": "c7a658aefd9f7190",
-      "title": "J-PAL North America launches ARTEMIS to train early-career researchers",
-      "link": "https://news.mit.edu/2026/j-pal-north-america-launches-artemis-train-early-career-researchers-1030",
-      "source": "MIT News",
-      "category": "education",
-      "summary": "The Applied Research Training in Evaluation, Methods, and Impact Studies program provides dedicated support to help researchers overcome barriers to pursue and obtain funding for randomized evaluations.",
-      "published": "2026-10-30T19:30:00+00:00",
-      "fetched": "2026-10-30T21:43:28.419560+00:00"
-    },
-    {
-      "id": "98f9f07000c14bfc",
-      "title": "Study pinpoints states with steepest warming trends since 1980",
-      "link": "https://news.mit.edu/2026/study-pinpoints-states-with-steepest-warming-trends-1030",
-      "source": "MIT News",
-      "category": "education",
-      "summary": "The findings indicate where adaptive measures are needed most around the United States.",
-      "published": "2026-10-30T19:15:00+00:00",
-      "fetched": "2026-10-30T21:43:28.419572+00:00"
     }
   ]
 }
