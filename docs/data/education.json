@@ -1,8 +1,78 @@
 {
   "category": "education",
-  "updated": "2026-12-09T19:30:44.259604+00:00",
+  "updated": "2026-12-10T11:42:30.310830+00:00",
   "count": 150,
   "items": [
+    {
+      "id": "6a5d07f3f08231a8",
+      "title": "What Really Happened to the Library of Alexandria? A Historian Sets the Record Straight",
+      "link": "https://www.openculture.com/2026/12/what-really-happened-to-the-library-of-alexandria.html",
+      "source": "Open Culture",
+      "category": "education",
+      "summary": "The Library of Alexandria has remained a symbol much longer than it ever existed as a place. It has demonstrated its symbolic value in works from Gibbon’s account of Rome’s decline and fall to the Hollywood spectacle of Cleopatra to Carl Sagan’s Cosmos. And perhaps its destruction has actually guaranteed its continuing relevance: still today, we invoke [ ]",
+      "published": "2026-12-10T10:00:21+00:00",
+      "fetched": "2026-12-10T11:42:30.310593+00:00"
+    },
+    {
+      "id": "75d59853edd2d8db",
+      "title": "Wearable Books: In Medieval Times, They Took Old Manuscripts & Turned Them into Clothes",
+      "link": "https://www.openculture.com/2026/12/wearable-books-in-medieval-times.html",
+      "source": "Open Culture",
+      "category": "education",
+      "summary": "I like old newspaper, smoothing it out to read about what was happening on the day an older relative packed away the good crystal or some other fragile tchotchke. Traveling in India, I dug how the snacks I purchased to eat on the train came wrapped in old book pages. When my traveling companion realized [ ]",
+      "published": "2026-12-10T09:00:12+00:00",
+      "fetched": "2026-12-10T11:42:30.310634+00:00"
+    },
+    {
+      "id": "bcd8e682f5ee387d",
+      "title": "Reasoning system guides LLMs to choose the best problem-solving strategy",
+      "link": "https://news.mit.edu/2026/reasoning-system-guides-llms-choose-best-problem-solving-strategy-1210",
+      "source": "MIT News",
+      "category": "education",
+      "summary": "A new technique called AlgoPilot would help LLMs tackle multifaceted tasks like robot task planning or supply chain optimization.",
+      "published": "2026-12-10T05:00:00+00:00",
+      "fetched": "2026-12-10T11:42:29.533640+00:00"
+    },
+    {
+      "id": "87c87d155f516697",
+      "title": "No GPS? No problem.",
+      "link": "https://news.mit.edu/2026/no-gps-no-problem-1210",
+      "source": "MIT News",
+      "category": "education",
+      "summary": "The new “Meridian” navigation system helps robots lock in on their location by matching aerial images with what they see from the ground.",
+      "published": "2026-12-10T05:00:00+00:00",
+      "fetched": "2026-12-10T11:42:29.533672+00:00"
+    },
+    {
+      "id": "caf9aed96a840997",
+      "title": "Tackling society’s biggest challenges with interdisciplinary expertise",
+      "link": "https://news.mit.edu/2026/tackling-biggest-challenges-with-interdisciplinary-expertise-1209",
+      "source": "MIT News",
+      "category": "education",
+      "summary": "At an event marking 10 years of the Social and Engineering Systems PhD program, attendees reflected on the program’s beginnings, explored research, and looked to the future.",
+      "published": "2026-12-09T22:15:00+00:00",
+      "fetched": "2026-12-10T11:42:29.533700+00:00"
+    },
+    {
+      "id": "cdb2a9096c778e4d",
+      "title": "MIT Science Bowl High School Invitational sees highest number of teams yet",
+      "link": "https://news.mit.edu/2026/mit-science-bowl-high-school-invitational-sees-highest-number-teams-yet-1209",
+      "source": "MIT News",
+      "category": "education",
+      "summary": "High school teams build skills at the MIT-student-led invitational and prepare for the national science competition.",
+      "published": "2026-12-09T21:45:00+00:00",
+      "fetched": "2026-12-10T11:42:29.533720+00:00"
+    },
+    {
+      "id": "84e1329fa644a911",
+      "title": "A love letter to learning",
+      "link": "https://news.mit.edu/2026/love-letter-learning-scarlet-gitelson-1209",
+      "source": "MIT News",
+      "category": "education",
+      "summary": "First-year MIT student Scarlet Gitelson says the Institute’s free and open course materials played a big role in bringing her to campus.",
+      "published": "2026-12-09T21:35:00+00:00",
+      "fetched": "2026-12-10T11:42:29.533742+00:00"
+    },
     {
       "id": "0dabe54f86a04e41",
       "title": "Data centers can produce pollution that is detectable from space, MIT study finds",
@@ -12,6 +82,16 @@
       "summary": "Engineers used satellite observations to show a significant spike in nitrogen oxide emissions from a major data center in the U.S.",
       "published": "2026-12-09T19:20:00+00:00",
       "fetched": "2026-12-09T02:56:56.333122+00:00"
+    },
+    {
+      "id": "e8c89f85cc352449",
+      "title": "A new protocol “purifies” qubits to preserve their fragile states",
+      "link": "https://news.mit.edu/2026/new-protocol-purifies-qubits-to-preserve-their-fragile-states-1209",
+      "source": "MIT News",
+      "category": "education",
+      "summary": "The approach, called QPA, reduces quantum errors and could advance the development of practical quantum computers.",
+      "published": "2026-12-09T17:00:00+00:00",
+      "fetched": "2026-12-10T11:42:29.533769+00:00"
     },
     {
       "id": "042b7da4bdaf376a",
@@ -1422,86 +1502,6 @@
       "summary": "Members of the student-run MIT Combat Robotics Club learn through destruction.",
       "published": "2026-11-04T05:00:00+00:00",
       "fetched": "2026-11-04T13:20:44.563408+00:00"
-    },
-    {
-      "id": "9a0c20cbc44ad2cc",
-      "title": "3 Questions: Building more resilient minerals supply chains",
-      "link": "https://news.mit.edu/2026/3-questions-building-more-resilient-minerals-supply-chains-1103",
-      "source": "MIT News",
-      "category": "education",
-      "summary": "Elsa Olivetti, co-director of the MIT Minerals Stewardship Consortium, discusses how research and collaborations can strengthen mineral supply chains.",
-      "published": "2026-11-03T21:50:00+00:00",
-      "fetched": "2026-11-03T22:37:24.120266+00:00"
-    },
-    {
-      "id": "eda3c1ed1a6fc374",
-      "title": "Featured video: Changing the conversation about endometriosis",
-      "link": "https://news.mit.edu/2026/featured-video-changing-conversation-about-endometriosis-1103",
-      "source": "MIT News",
-      "category": "education",
-      "summary": "Documentary shines a powerful light on a painful disease that affects 265 million women, highlights efforts at MIT’s Center for Gynepathology Research to study the disease and find treatments.",
-      "published": "2026-11-03T21:00:00+00:00",
-      "fetched": "2026-11-03T22:37:24.120334+00:00"
-    },
-    {
-      "id": "415970dadf2c3826",
-      "title": "Building connections across the research infrastructure",
-      "link": "https://news.mit.edu/2026/building-connections-across-research-infrastructure-1103",
-      "source": "MIT News",
-      "category": "education",
-      "summary": "MIT.nano and the Northeast Microelectronics Coalition gathered facility leaders and technology professionals from across the nation to explore ways to make shared-access facilities more connected.",
-      "published": "2026-11-03T19:30:00+00:00",
-      "fetched": "2026-11-03T22:37:24.120359+00:00"
-    },
-    {
-      "id": "fa62f1dd0c70a977",
-      "title": "The San Francisco Public Library Launches a Free Online Archive with 80,000+ Historical Images & Documents to Explore & Download",
-      "link": "https://www.openculture.com/2026/11/the-san-francisco-public-library-launches-a-free-online-archive-with-80000-historical-images-documents-to-explore-download.html",
-      "source": "Open Culture",
-      "category": "education",
-      "summary": "Over 100,000 people move to the San Francisco Bay Area each year. Their motivations for doing so no doubt vary, but these days, the ambition to make a fortune at the epicenter of the tech industry — especially amid the rapidly inflating AI bubble — is hardly unheard of. Unfortunately, that desire can be so [ ]",
-      "published": "2026-11-03T10:00:29+00:00",
-      "fetched": "2026-11-03T13:05:26.692697+00:00"
-    },
-    {
-      "id": "f60f9665d31b78a8",
-      "title": "Soviet Animations of Winnie the Pooh, Created by the Innovative Animator Fyodor Khitruk",
-      "link": "https://www.openculture.com/2026/11/soviet-animations-of-winnie-the-pooh-created-by-the-innovative-animator-fyodor-khitruk.html",
-      "source": "Open Culture",
-      "category": "education",
-      "summary": "In 1962, the animator Fyodor Khitruk made his directorial debut with Story of One Crime, a film that broke with a Soviet tendency to make imitations of Disney-style animations. The film, as The Guardian explained in its 2012 obituary for the animator, came as a shock. It was stylistically simple and dealt with themes that Disney films would never [ ]",
-      "published": "2026-11-03T09:00:03+00:00",
-      "fetched": "2026-11-03T22:37:25.169005+00:00"
-    },
-    {
-      "id": "5fbb7a597137e325",
-      "title": "Watch Soviet Animations of Winnie the Pooh, Created by the Innovative Animator Fyodor Khitruk",
-      "link": "https://www.openculture.com/2026/11/soviet-animations-of-winnie-the-pooh-created-by-the-innovative-animator-fyodor-khitruk.html",
-      "source": "Open Culture",
-      "category": "education",
-      "summary": "In 1962, the animator Fyodor Khitruk made his directorial debut with Story of One Crime, a film that broke with a Soviet tendency to make imitations of Disney-style animations. The film, as The Guardian explained in its 2012 obituary for the animator, came as a shock. It was stylistically simple and dealt with themes that Disney films would never [ ]",
-      "published": "2026-11-03T09:00:03+00:00",
-      "fetched": "2026-11-03T13:05:26.692739+00:00"
-    },
-    {
-      "id": "c50f34d6acebaa69",
-      "title": "Lemelson-MIT brings invention education to classrooms from kindergarten to college",
-      "link": "https://news.mit.edu/2026/lemelson-mit-brings-invention-education-classrooms-kindergarten-college-1102",
-      "source": "MIT News",
-      "category": "education",
-      "summary": "A new initiative in California, Tennessee, and New England puts learning by doing at the center of students’ STEM pathways, in step with MIT for America’s focus on helping students design, make, and innovate.",
-      "published": "2026-11-02T21:25:00+00:00",
-      "fetched": "2026-11-03T00:05:29.382411+00:00"
-    },
-    {
-      "id": "6efb1b35a9c13616",
-      "title": "Faces of MIT: Vera Grbic",
-      "link": "https://news.mit.edu/2026/faces-of-mit-vera-grbic-1102",
-      "source": "MIT News",
-      "category": "education",
-      "summary": "IDHR communications officer Vera Grbic helps connect the MIT community with resources, support, and information through clear and accessible messaging.",
-      "published": "2026-11-02T20:45:00+00:00",
-      "fetched": "2026-11-03T00:05:29.382449+00:00"
     }
   ]
 }

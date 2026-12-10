@@ -1,8 +1,108 @@
 {
   "category": "real-estate",
-  "updated": "2026-12-09T19:30:44.780335+00:00",
+  "updated": "2026-12-10T11:42:30.956019+00:00",
   "count": 150,
   "items": [
+    {
+      "id": "ec1a23db301db8f9",
+      "title": "From Living in a Van to Forging a $58 Million Empire: How a Texas Homebuilder Conquered Luxury Real Estate",
+      "link": "https://www.realtor.com/news/trends/bwi-contractors-stacie-thompson-texas-homebuilder-interview/",
+      "source": "Realtor.com News",
+      "category": "real-estate",
+      "summary": "For a quarter-century, BWI Contractors founder Stacie Thompson has been designing and building both luxury homes and affordable housing.",
+      "published": "2026-12-10T10:00:00+00:00",
+      "fetched": "2026-12-10T11:42:30.955405+00:00"
+    },
+    {
+      "id": "3256abc4f7299b74",
+      "title": "Inside ‘Selling Sunset’ Newcomer Tara Burns’ Chic L.A. Duplex—Complete With a Custom ‘Cloffice’ for Her 200 Pairs of Shoes",
+      "link": "https://www.realtor.com/news/celebrity-real-estate/selling-sunset-tara-burns-los-angeles-home-cloffice/",
+      "source": "Realtor.com News",
+      "category": "real-estate",
+      "summary": "Step inside \"Selling Sunset\" star Tara Burns’ 1928 Los Angeles duplex, featuring a custom \"cloffice\" for her designer wardrobe and business.",
+      "published": "2026-12-10T09:49:00+00:00",
+      "fetched": "2026-12-10T11:42:30.955442+00:00"
+    },
+    {
+      "id": "92c029dfd39e2b0d",
+      "title": "Home Flipping Profits Plunge to 15-Year Low of $44,589 as High Rates Squeeze Investors",
+      "link": "https://www.realtor.com/news/trends/home-flipping-profits-15-year-low-attom-q3-2026/",
+      "source": "Realtor.com News",
+      "category": "real-estate",
+      "summary": "Home flippers are struggling to turn a profit as rising purchase prices, high interest rates, and softer resale values squeeze margins.",
+      "published": "2026-12-10T05:02:00+00:00",
+      "fetched": "2026-12-10T11:42:30.955463+00:00"
+    },
+    {
+      "id": "eb2ae6491cccceae",
+      "title": "New York Cut Red Tape To Build More Housing—Up to 4,400 Planned Homes Are Now Moving Ahead Faster",
+      "link": "https://www.realtor.com/news/real-estate-news/new-york-housing-reform-environmental-review/",
+      "source": "Realtor.com News",
+      "category": "real-estate",
+      "summary": "New York's push to cut red tape is accelerating plans for thousands of homes, offering an early test of a national housing reform movement.",
+      "published": "2026-12-09T23:13:30+00:00",
+      "fetched": "2026-12-10T11:42:30.955487+00:00"
+    },
+    {
+      "id": "ff02de9c6722d6bc",
+      "title": "Jack Osbourne Opens Up About the Quiet At-Home Side of Ozzy Osbourne—and How It Shaped His Life With 5 Girls",
+      "link": "https://www.realtor.com/news/celebrity-real-estate/jack-osbourne-remembers-life-at-home-ozzy-osbourne/",
+      "source": "Realtor.com News",
+      "category": "real-estate",
+      "summary": "The reality TV personality explained what it was really like to live with the late rocker, and how he's raising his own five girls.",
+      "published": "2026-12-09T22:45:38+00:00",
+      "fetched": "2026-12-10T11:42:30.955509+00:00"
+    },
+    {
+      "id": "d4142b9202684e5e",
+      "title": "YouTube Star David Dobrik Snaps Up Glen Campbell’s Former Hollywood Hills Estate for $9.8 Million in Off-Market Deal",
+      "link": "https://www.realtor.com/news/celebrity-real-estate/youtube-star-david-dobrik-buys-hollywood-home/",
+      "source": "Realtor.com News",
+      "category": "real-estate",
+      "summary": "The 30-year-old social media star secured the Los Angeles property in an off-market transaction.",
+      "published": "2026-12-09T21:56:32+00:00",
+      "fetched": "2026-12-10T11:42:30.955530+00:00"
+    },
+    {
+      "id": "5a12b7337c16cc40",
+      "title": "Staging a House on a Budget: 12 Ideas That’ll Wow Buyers Without Using AI",
+      "link": "https://www.realtor.com/advice/sell/budget-friendly-staging-tips/",
+      "source": "Realtor.com News",
+      "category": "real-estate",
+      "summary": "Sellers, staging a house on a budget is entirely possible. To make your home look great without breaking the bank, try these DIY staging tips.",
+      "published": "2026-12-09T21:07:00+00:00",
+      "fetched": "2026-12-10T11:42:30.955551+00:00"
+    },
+    {
+      "id": "9746209c4f085681",
+      "title": "Jason Kelce Breaks Down in Tears as He Recalls His Father’s Heartbreaking Sacrifices To Give His Family a Magical Christmas at Home",
+      "link": "https://www.realtor.com/news/sports/jason-kelce-breaks-down-his-father-sacrifices-family-christmas-at-home/",
+      "source": "Realtor.com News",
+      "category": "real-estate",
+      "summary": "The former Philadelphia Eagles star became visibly emotional as he reflected on the sacrifices his parents made behind closed doors.",
+      "published": "2026-12-09T20:47:03+00:00",
+      "fetched": "2026-12-10T11:42:30.955574+00:00"
+    },
+    {
+      "id": "5c48f81fd4dd2128",
+      "title": "Glenn Close and John Malkovich Recall an Awkward Encounter in the Guesthouse of Her ‘Fantastic’ Montana Home",
+      "link": "https://www.realtor.com/news/celebrity-real-estate/glenn-close-john-malkovich-bozeman-montana-guesthouse/",
+      "source": "Realtor.com News",
+      "category": "real-estate",
+      "summary": "The \"Dangerous Liaisons\" co-stars recently opened up about a hilarious moment that went down when Malkovich visited Close's Bozeman abode.",
+      "published": "2026-12-09T20:20:47+00:00",
+      "fetched": "2026-12-10T11:42:30.955596+00:00"
+    },
+    {
+      "id": "29b85350dc299183",
+      "title": "This Home Holds the Guinness Record for Christmas Lights—Wait Until You See the Electricity Bill",
+      "link": "https://www.realtor.com/news/trends/guinness-record-for-christmas-lights-electricity-bill/",
+      "source": "Realtor.com News",
+      "category": "real-estate",
+      "summary": "Their lights bring holiday cheer to their neighborhood and helped them break a world record, but they don’t come cheap.",
+      "published": "2026-12-09T19:36:51+00:00",
+      "fetched": "2026-12-10T11:42:30.955619+00:00"
+    },
     {
       "id": "5999f4d7e37e7626",
       "title": "Fed Raises Interest Rates for Second Time This Year—Defying Trump’s Demand for a Cut",
@@ -1402,106 +1502,6 @@
       "summary": "Los Angeles has ordered evacuations at roughly 215 properties as torrential rains threaten to unleash destructive floods and mudslides.",
       "published": "2026-12-01T20:45:36+00:00",
       "fetched": "2026-12-02T09:33:47.950504+00:00"
-    },
-    {
-      "id": "b47b0798ff176b0b",
-      "title": "NYC Halts Work at 36 Construction Sites Tied to Crews Working at Brooklyn Building Collapse",
-      "link": "https://www.realtor.com/news/real-estate-news/brooklyn-building-collapse-dob-safety-sweep-stop-work-orders/",
-      "source": "Realtor.com News",
-      "category": "real-estate",
-      "summary": "On Tuesday, NYC's Department of Buildings released the results of the first phase of investigations into more than 160 properties.",
-      "published": "2026-12-01T20:11:25+00:00",
-      "fetched": "2026-12-02T09:33:47.950518+00:00"
-    },
-    {
-      "id": "1cd4f397577c718d",
-      "title": "Rob Lowe Reveals He Took a 50% Pay Cut for ‘The West Wing’ in a Desperate Bid To Spend More Time at His California Home With His Family",
-      "link": "https://www.realtor.com/news/celebrity-real-estate/rob-lowe-took-a-pay-cut-for-west-wing-more-time-at-california-home/",
-      "source": "Realtor.com News",
-      "category": "real-estate",
-      "summary": "The actor opened up about the financial dilemma he faced when he was offered a starring role in the hit political drama \"The West Wing.\"",
-      "published": "2026-12-01T19:29:48+00:00",
-      "fetched": "2026-12-02T09:33:47.950537+00:00"
-    },
-    {
-      "id": "d6f2c96875b724e4",
-      "title": "Joe Jonas Offloads Swanky $6.5 Million Brooklyn Residence Complete With a Color-Drenched Speakeasy-Inspired Lounge",
-      "link": "https://www.realtor.com/news/celebrity-real-estate/joe-jonas-sells-brooklyn-ny-condominium-speakeasy-lounge/",
-      "source": "Realtor.com News",
-      "category": "real-estate",
-      "summary": "The pop rocker has offloaded the lavish residence he purchased in 2024 in Dumbo, which boasts impressive skyline views.",
-      "published": "2026-12-01T19:09:34+00:00",
-      "fetched": "2026-12-02T09:33:47.950552+00:00"
-    },
-    {
-      "id": "240d6dd2620182b1",
-      "title": "Rachael Ray Revisits Devastating Home Fire After Seeing Billy Crystal’s Broadway Show",
-      "link": "https://www.realtor.com/news/celebrity-real-estate/rachael-ray-praises-billy-crystal-broadway-show-house-fire/",
-      "source": "Realtor.com News",
-      "category": "real-estate",
-      "summary": "The celebrity chef, whose own home burned down, lauded the comedian's \"beautiful story\" after losing his family home to wildfire.",
-      "published": "2026-12-01T17:35:30+00:00",
-      "fetched": "2026-12-02T09:33:47.950568+00:00"
-    },
-    {
-      "id": "19af39e794e908cc",
-      "title": "Michael Caine Dies at His London Home Aged 93: Inside the Oscar Winner’s Extraordinary Real Estate Portfolio—From His English Country Estate to His Lavish Miami Retreat",
-      "link": "https://www.realtor.com/news/celebrity-real-estate/micheal-caine-dies-at-london-home-inside-real-estate-portfolio/",
-      "source": "Realtor.com News",
-      "category": "real-estate",
-      "summary": "The two-time Academy Award winner died at home on Dec. 1, surrounded by his wife of 53 years, Shakira Caine, and their loved ones.",
-      "published": "2026-12-01T17:25:22+00:00",
-      "fetched": "2026-12-02T09:33:47.950587+00:00"
-    },
-    {
-      "id": "22eca84c6fc4f593",
-      "title": "Disney Family Sells Irish Castle Retreat to American Buyers for $6.8 Million",
-      "link": "https://www.realtor.com/news/trends/disney-irish-castle-cork-sold/",
-      "source": "Realtor.com News",
-      "category": "real-estate",
-      "summary": "The 56-acre estate, purchased by Roy E. Disney in 1989, includes a nine-bedroom home and a three-bedroom guesthouse.",
-      "published": "2026-12-01T17:22:58+00:00",
-      "fetched": "2026-12-02T09:33:47.950602+00:00"
-    },
-    {
-      "id": "e41ce164ae781517",
-      "title": "Kristen Wiig Sells Stunning Pasadena Home for $4.6 Million—Taking an Over $800,000 Loss",
-      "link": "https://www.realtor.com/news/celebrity-real-estate/kristen-wiig-sells-pasadena-home-for-price-cut/",
-      "source": "Realtor.com News",
-      "category": "real-estate",
-      "summary": "The \"Bridesmaids\" star, 53, purchased the architecturally abode for $5.5 million in February, only to put it back on the market in May.",
-      "published": "2026-12-01T16:49:02+00:00",
-      "fetched": "2026-12-02T09:33:47.950619+00:00"
-    },
-    {
-      "id": "24373e3e048fab0e",
-      "title": "NYC’s $563 Million Pied-à-Terre Tax Faces Legal Showdown as Bills Come Due",
-      "link": "https://www.realtor.com/news/real-estate-news/nyc-pied-a-terre-tax-lawsuits-constitutional-challenge/",
-      "source": "Realtor.com News",
-      "category": "real-estate",
-      "summary": "State attorneys call the surcharge a “moderate financial obligation,” but some longtime homeowners say it could force them to sell.",
-      "published": "2026-12-01T16:46:18+00:00",
-      "fetched": "2026-12-02T09:33:47.950636+00:00"
-    },
-    {
-      "id": "3d3f1b795eafe813",
-      "title": "Sean ‘Diddy’ Combs’ Set for Early Prison Release—Months After He Sold His $55 Million Miami Mansion",
-      "link": "https://www.realtor.com/news/celebrity-real-estate/sean-diddy-combs-prison-release-date-latest/",
-      "source": "Realtor.com News",
-      "category": "real-estate",
-      "summary": "Diddy was found guilty on two counts of transportation to engage in prostitution and was initially sentenced to 50 months in prison.",
-      "published": "2026-12-01T15:31:00+00:00",
-      "fetched": "2026-12-02T09:33:47.950652+00:00"
-    },
-    {
-      "id": "42ea6ec43bbd7e24",
-      "title": "Amanda Seyfried Files for Divorce From Husband Thomas Sadoski After 9 Years of Marriage—After She Listed Longtime L.A. Home for $3.2 Million",
-      "link": "https://www.realtor.com/news/celebrity-real-estate/amanda-seyfried-thomas-sadoski-marriage-divorce-los-angeles-home/",
-      "source": "Realtor.com News",
-      "category": "real-estate",
-      "summary": "The actors previously confirmed their separation in a joint statement, revealing that they had already been living apart for \"a while.\"",
-      "published": "2026-12-01T15:17:00+00:00",
-      "fetched": "2026-12-02T09:33:47.950669+00:00"
     }
   ]
 }
