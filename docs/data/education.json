@@ -1,8 +1,38 @@
 {
   "category": "education",
-  "updated": "2026-12-11T04:51:41.105710+00:00",
+  "updated": "2026-12-11T22:31:03.318784+00:00",
   "count": 150,
   "items": [
+    {
+      "id": "6e79ebcc60733dc4",
+      "title": "Olivier de Weck named head of the Department of Aeronautics and Astronautics",
+      "link": "https://news.mit.edu/2026/olivier-de-weck-named-head-department-aeronautics-astronautics-1211",
+      "source": "MIT News",
+      "category": "education",
+      "summary": "The systems engineering and space logistics expert has served as interim head of AeroAstro since June.",
+      "published": "2026-12-11T21:50:00+00:00",
+      "fetched": "2026-12-11T22:31:02.566473+00:00"
+    },
+    {
+      "id": "d3ca313bf8d80254",
+      "title": "From Earth, a new view of the universe",
+      "link": "https://news.mit.edu/2026/from-earth-new-view-of-universe-1211",
+      "source": "MIT News",
+      "category": "education",
+      "summary": "With National Science Foundation support, MIT researchers are adapting fusion experiments to investigate stellar reactions and improve understanding of how stars form elements.",
+      "published": "2026-12-11T18:55:00+00:00",
+      "fetched": "2026-12-11T22:31:02.566507+00:00"
+    },
+    {
+      "id": "0d8067b22def3969",
+      "title": "The Most Famous Killing in History: How Julius Caesar Was Actually Assassinated, Re-Created in 3D Animation",
+      "link": "https://www.openculture.com/2026/12/how-julius-caesar-was-actually-assassinated.html",
+      "source": "Open Culture",
+      "category": "education",
+      "summary": "The assassination of Julius Caesar took place more than two millennia ago, but we all know how it went down. We’ve seen Brutus slay him at the movies in Joseph L. Mankiewicz’s Julius Caesar and Cleopatra, on TV in the series Rome, and on our video game consoles in Assassin’s Creed Origins.",
+      "published": "2026-12-11T09:00:40+00:00",
+      "fetched": "2026-12-11T22:31:03.318578+00:00"
+    },
     {
       "id": "81802d198ef1343a",
       "title": "MIT advances leadership at the intersection of energy innovation and public policy",
@@ -1472,36 +1502,6 @@
       "summary": "The case of the copyright history of Fritz Lang’s influential sci-fi masterpiece Metropolis is as convoluted as the history of its film print. Lang’s vision and his original almost-three-hour cut were doomed to censorship right from the start. The Nazis took out its more socialist scenes.",
       "published": "2026-11-04T19:45:39+00:00",
       "fetched": "2026-11-04T22:56:43.360418+00:00"
-    },
-    {
-      "id": "390691a58f739120",
-      "title": "Mentees, colleagues, friends share remembrances of Susumu Tonegawa",
-      "link": "https://news.mit.edu/2026/sharing-remembrances-susumu-tonegawa-1104",
-      "source": "MIT News",
-      "category": "education",
-      "summary": "To remember the longtime professor, lab members, alumni, colleagues, and other well-wishers gathered with members of his family in MIT Building 46 and online.",
-      "published": "2026-11-04T19:25:00+00:00",
-      "fetched": "2026-11-04T22:56:42.593613+00:00"
-    },
-    {
-      "id": "dd3a2bb703a44fdb",
-      "title": "A New Search Engine Lets You Explore 4 Million Works of Art & Historical Photographs from Museums and Libraries Around the World",
-      "link": "https://www.openculture.com/2026/11/a-new-search-engine-lets-you-explore-4-million-works-of-art.html",
-      "source": "Open Culture",
-      "category": "education",
-      "summary": "We live in an age when you can describe practically anything you want to see in words, then see it almost immediately. Nobody will ever have laid eyes upon that particular sight before — and quite possibly, nobody ever will again. There we have both the upside and the downside of artificial intelligence-powered image generation.",
-      "published": "2026-11-04T10:00:55+00:00",
-      "fetched": "2026-11-04T13:20:45.250972+00:00"
-    },
-    {
-      "id": "a82fd9b6dea4d379",
-      "title": "If Fritz Lang’s Iconic Film Metropolis Had a Kraftwerk Soundtrack",
-      "link": "https://www.openculture.com/2026/11/the-romanovs-last-spectacular-ball-brought-to-life-in-color-photographs.html",
-      "source": "Open Culture",
-      "category": "education",
-      "summary": "The case of the copyright history of Fritz Lang’s influential sci-fi masterpiece Metropolis is as convoluted as the history of its film print. Lang’s vision and his original almost-three-hour cut were doomed to censorship right from the start. The Nazis took out its more socialist scenes.",
-      "published": "2026-11-04T09:00:35+00:00",
-      "fetched": "2026-11-04T13:20:45.251010+00:00"
     }
   ]
 }

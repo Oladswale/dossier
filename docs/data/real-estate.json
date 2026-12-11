@@ -1,8 +1,218 @@
 {
   "category": "real-estate",
-  "updated": "2026-12-11T04:51:41.734414+00:00",
+  "updated": "2026-12-11T22:31:04.030722+00:00",
   "count": 150,
   "items": [
+    {
+      "id": "12844c23eee4ed52",
+      "title": "Former MLB Star Clay Buchholz Relists Lavish Texas Megamansion for $10.25 Million—After Slashing More Than $3 Million From Its Original Asking Price",
+      "link": "https://www.realtor.com/news/sports/mlb-star-clay-buchholz-relists-texas-mansion-for-sale/",
+      "source": "Realtor.com News",
+      "category": "real-estate",
+      "summary": "Buchholz had most recently been seeking $10.6 million for the dwelling before it was removed from the public market in May.",
+      "published": "2026-12-11T22:13:42+00:00",
+      "fetched": "2026-12-11T22:31:04.029863+00:00"
+    },
+    {
+      "id": "f47efd759e2a4592",
+      "title": "Florida HOA Tries to Ban Family’s Beloved Christmas Display, Dubbing it ‘Obnoxious’",
+      "link": "https://www.realtor.com/news/trends/florida-hoa-christmas-lights-display-millbrook-manor/",
+      "source": "Realtor.com News",
+      "category": "real-estate",
+      "summary": "A Florida family is fighting to keep their elaborate Christmas display after their HOA threatened to shut it down.",
+      "published": "2026-12-11T21:47:31+00:00",
+      "fetched": "2026-12-11T22:31:04.029913+00:00"
+    },
+    {
+      "id": "44c578fb11115455",
+      "title": "Developer’s Dream of 14-Mile Bridge Over Long Island Sound Could Spur Property Value Boom",
+      "link": "https://www.realtor.com/news/trends/bridge-connecticut-long-island-freedom-crossing-proposal-baaja/",
+      "source": "Realtor.com News",
+      "category": "real-estate",
+      "summary": "The intention is to create an alternative route between Long Island and Connecticut that allows travelers to avoid New York City traffic.",
+      "published": "2026-12-11T20:32:12+00:00",
+      "fetched": "2026-12-11T22:31:04.029942+00:00"
+    },
+    {
+      "id": "0d768507e8d7bc50",
+      "title": "Country Star Kane Brown Surprises Woman With a Year of Free Rent and a New Car After She Reveals Her Struggle To Find an Affordable Home",
+      "link": "https://www.realtor.com/news/celebrity-real-estate/kane-brown-surprises-woman-a-year-of-free-rent-and-car-affordable-home/",
+      "source": "Realtor.com News",
+      "category": "real-estate",
+      "summary": "The singer joined forces with social media personality Zachery Dereniowski to reward a woman named Genevieve.",
+      "published": "2026-12-11T20:22:13+00:00",
+      "fetched": "2026-12-11T22:31:04.029968+00:00"
+    },
+    {
+      "id": "71b492bea1b0533b",
+      "title": "Winter Is the Easiest Time for Buyers To Miss Invasive Plants and Grading Flaws",
+      "link": "https://www.realtor.com/advice/home-improvement/winter-homebuyers-inspection-invasive-plants-grading-flaws/",
+      "source": "Realtor.com News",
+      "category": "real-estate",
+      "summary": "The home may look idyllic in the snow, but it could be hiding issues that will only sprout in spring. Here's how to check.",
+      "published": "2026-12-11T20:02:34+00:00",
+      "fetched": "2026-12-11T22:31:04.029992+00:00"
+    },
+    {
+      "id": "077827f376c37e03",
+      "title": "Erin Napier Recalls Sweet Moment Husband Ben Napier Won Her Over 22 Years Ago—And Revealed the Business Her Daughters Are Working On Today",
+      "link": "https://www.realtor.com/news/reality-tv/erin-ben-napier-early-relationship-daughters-business/",
+      "source": "Realtor.com News",
+      "category": "real-estate",
+      "summary": "The \"Home Town\" hosts have been together for 22 years, and recently recreated some of the sweet moments from their early relationship.",
+      "published": "2026-12-11T19:43:08+00:00",
+      "fetched": "2026-12-11T22:31:04.030020+00:00"
+    },
+    {
+      "id": "fba9a9d915fab985",
+      "title": "Ciara and Russell Wilson Reveal the Glamorous Renovation of Their Connecticut Home on 19 Acres Before Welcoming Baby No. 5",
+      "link": "https://www.realtor.com/news/celebrity-real-estate/ciara-russell-wilson-connecticut-home-renovation/",
+      "source": "Realtor.com News",
+      "category": "real-estate",
+      "summary": "The musician and former NFL quarterback recently moved to Connecticut for more space for their growing family.",
+      "published": "2026-12-11T19:22:52+00:00",
+      "fetched": "2026-12-11T22:31:04.030044+00:00"
+    },
+    {
+      "id": "0b5362e546f8bff3",
+      "title": "‘Million Dollar Listing’ Star Josh Flagg Expands His Real Estate Empire With $17.2 Million Purchase in New York City’s Upper East Side",
+      "link": "https://www.realtor.com/news/celebrity-real-estate/million-dollar-listing-star-josh-flagg-buys-new-york-city-properties/",
+      "source": "Realtor.com News",
+      "category": "real-estate",
+      "summary": "The Bravo personality secured the three Manhattan properties in a private transaction, totaling to $17.2 million.",
+      "published": "2026-12-11T18:53:46+00:00",
+      "fetched": "2026-12-11T22:31:04.030070+00:00"
+    },
+    {
+      "id": "70d96ba0c00111ee",
+      "title": "Elon Musk and Ashley St. Clair Appear in Court After He Says He’ll Seek Full Custody of Their Son",
+      "link": "https://www.realtor.com/news/celebrity-real-estate/elon-musk-ashley-st-clair-son-romulus-custody/",
+      "source": "Realtor.com News",
+      "category": "real-estate",
+      "summary": "Musk, who is known to have fathered at least 14 children with four different women, appeared in court alongside Clair to fight for custody.",
+      "published": "2026-12-11T18:45:00+00:00",
+      "fetched": "2026-12-11T22:31:04.030096+00:00"
+    },
+    {
+      "id": "e2527a82aba7ee5e",
+      "title": "Buying an Older Home? Renovation Experts Say Preserving These Features Pays Off Big at Resale",
+      "link": "https://www.realtor.com/advice/home-improvement/older-home-renovation-preserving-features-experts/",
+      "source": "Realtor.com News",
+      "category": "real-estate",
+      "summary": "Buying an older home can home with a lot of renovation work, but you don't want to kill the charm at the same time.",
+      "published": "2026-12-11T18:41:57+00:00",
+      "fetched": "2026-12-11T22:31:04.030120+00:00"
+    },
+    {
+      "id": "7eaee9a2e2ded111",
+      "title": "Justin Timberlake Shares Rare Glimpse of Family Life in New Documentary as Jessica Biel Admits Concern Over His Absence From Montana Home",
+      "link": "https://www.realtor.com/news/celebrity-real-estate/justin-timberlake-documentary-jessica-biel-montana-home/",
+      "source": "Realtor.com News",
+      "category": "real-estate",
+      "summary": "The family primarily resides in an exclusive club in Big Sky, but Biel cited fears that Timberlake's career requires too much time away.",
+      "published": "2026-12-11T18:18:37+00:00",
+      "fetched": "2026-12-11T22:31:04.030144+00:00"
+    },
+    {
+      "id": "d22bb50f53e1195a",
+      "title": "Young Retirees in Their 40s and 50s Are Flocking to These Chic Sunbelt Cities",
+      "link": "https://www.realtor.com/news/trends/retiring-young-best-cities-scottsdale-nalples-charleston/",
+      "source": "Realtor.com News",
+      "category": "real-estate",
+      "summary": "These cities are hotspots for young retirees seeking ample outdoor recreation, dining and entertainment, and social connections.",
+      "published": "2026-12-11T18:00:35+00:00",
+      "fetched": "2026-12-11T22:31:04.030167+00:00"
+    },
+    {
+      "id": "9a9de30ed0b09b6a",
+      "title": "‘Rehab Addict’ Star Nicole Curtis Reveals She’s Taken On More Homes Than Ever Before—10 Months After HGTV Axed Her Show",
+      "link": "https://www.realtor.com/news/reality-tv/hgtv-rehab-addict-nicole-curtis-takes-on-more-homes-detroit/",
+      "source": "Realtor.com News",
+      "category": "real-estate",
+      "summary": "The 50-year-old home restoration expert took to Instagram on Dec. 9 to share an update on her professional endeavors.",
+      "published": "2026-12-11T17:08:10+00:00",
+      "fetched": "2026-12-11T22:31:04.030192+00:00"
+    },
+    {
+      "id": "46f26f6cdab67798",
+      "title": "Heavy Rain in the East and Accumulating Midwest Snow Threaten Homeowners With Costly Storm Damage",
+      "link": "https://www.realtor.com/news/trends/december-storm-heavy-rain-flooding-snow-map/",
+      "source": "Realtor.com News",
+      "category": "real-estate",
+      "summary": "The next storm concerning the U.S. will soak the South and East this weekend into Monday and bring snow to other parts.",
+      "published": "2026-12-11T16:52:51+00:00",
+      "fetched": "2026-12-11T22:31:04.030215+00:00"
+    },
+    {
+      "id": "dfb501337b3f1b8b",
+      "title": "Mortgage Calculator: Here’s How Much You Need To Buy a $430K Home at a 7.23% Rate",
+      "link": "https://www.realtor.com/advice/finance/mortgage-payment-calculator-afford-december-10/",
+      "source": "Realtor.com News",
+      "category": "real-estate",
+      "summary": "Mortgage rates are still leveling off, though still far above the price buyers want to pay. How will this affect sellers in the long run?",
+      "published": "2026-12-11T15:02:00+00:00",
+      "fetched": "2026-12-11T22:31:04.030241+00:00"
+    },
+    {
+      "id": "5875edfaaa5cf557",
+      "title": "‘American Pie’ Singer Don McLean Dies at 81: Inside His Expansive Real Estate Portfolio—From His 300-Acre Maine Estate to His California Desert Retreat",
+      "link": "https://www.realtor.com/news/celebrity-real-estate/american-pie-singer-don-mclean-dies-inside-his-property-portfolio/",
+      "source": "Realtor.com News",
+      "category": "real-estate",
+      "summary": "McLean has died at the age of 81, leaving behind an extraordinary musical legacy as well as an extensive real estate portfolio.",
+      "published": "2026-12-11T14:42:52+00:00",
+      "fetched": "2026-12-11T22:31:04.030267+00:00"
+    },
+    {
+      "id": "8fbdf5d59430cead",
+      "title": "Midwestern Gem Dubbed ‘Screw City’ Reclaims Lead as the Hottest Housing Market",
+      "link": "https://www.realtor.com/news/trends/rockford-illinois-hottest-housing-markets/",
+      "source": "Realtor.com News",
+      "category": "real-estate",
+      "summary": "With its proximity to larger metros, lasting affordability, and packed community events, Rockford is attractive to families.",
+      "published": "2026-12-11T12:35:00+00:00",
+      "fetched": "2026-12-11T22:31:04.030289+00:00"
+    },
+    {
+      "id": "0ecc147c2f0d226f",
+      "title": "Why You Need Rental Properties in Retirement (Not Just Stocks)",
+      "link": "https://www.biggerpockets.com/blog/real-estate-1368",
+      "source": "BiggerPockets Blog",
+      "category": "real-estate",
+      "summary": "Rental properties are the best retirement assets, and I’d even argue your retirement plan is incomplete without them. If you give me 30 minutes or so, I’m pretty sure I [ ]",
+      "published": "2026-12-11T12:00:57+00:00",
+      "fetched": "2026-12-11T22:31:03.626446+00:00"
+    },
+    {
+      "id": "bf0a84b7a8e2b928",
+      "title": "Mid-Term vs. Long-Term Rentals: Which (Actually) Makes More Money (Rookie Reply)",
+      "link": "https://www.biggerpockets.com/blog/rookie-808",
+      "source": "BiggerPockets Blog",
+      "category": "real-estate",
+      "summary": "A lower purchase price, higher rent, and more passive income can all make your first rental property look like a great deal on paper. But do you know the real [ ]",
+      "published": "2026-12-11T12:00:11+00:00",
+      "fetched": "2026-12-11T22:31:03.626484+00:00"
+    },
+    {
+      "id": "0f3ac752dec54bdb",
+      "title": "Major Housing Market Shift as 7 More Cities Flip Into Buyer’s Territory",
+      "link": "https://www.realtor.com/news/trends/7-major-metros-enter-buyers-territory-market-clock-december-2026/",
+      "source": "Realtor.com News",
+      "category": "real-estate",
+      "summary": "A record 45 metros shifted toward buyers as high mortgage rates, rising inventory, and widespread price cuts boosted homebuyer leverage.",
+      "published": "2026-12-11T10:00:00+00:00",
+      "fetched": "2026-12-11T22:31:04.030313+00:00"
+    },
+    {
+      "id": "1640c90d72344b17",
+      "title": "‘I Bought a $90K Duplex Sight Unseen From 500 Miles Away—Now It Brings In $1.9K a Month’",
+      "link": "https://www.realtor.com/news/first-person/my-first-deal-90k-cleveland-duplex-sight-unseen/",
+      "source": "Realtor.com News",
+      "category": "real-estate",
+      "summary": "A 34-year-old in Nashville bought a Cleveland duplex sight unseen and renovated it. Now, it brings in a profit. See his full numbers.",
+      "published": "2026-12-11T09:51:00+00:00",
+      "fetched": "2026-12-11T22:31:04.030340+00:00"
+    },
     {
       "id": "2e646c3201d138b4",
       "title": "Andy Cohen Scores a $3.1 Million Condo in the Historic West Village Building He Already Calls Home",
@@ -1292,216 +1502,6 @@
       "summary": "The hotel heiress, whose endeavors have spanned fragrances to skin care, is preparing to venture into the hospitality industry.",
       "published": "2026-12-03T17:42:28+00:00",
       "fetched": "2026-12-04T09:19:38.953932+00:00"
-    },
-    {
-      "id": "9fd17b1abd77f6d8",
-      "title": "Drake Maye Eyes Playoff Return After Ankle Injury Nearly Ended His Season—Inside the Massachusetts Home Where He’s Been Recovering",
-      "link": "https://www.realtor.com/news/sports/drake-maye-ankle-injury-massachusetts-home-where-he-could-recover/",
-      "source": "Realtor.com News",
-      "category": "real-estate",
-      "summary": "According to reports, Maye fractured his ankle and may be sidelined for the remainder of the season.",
-      "published": "2026-12-03T17:34:00+00:00",
-      "fetched": "2026-12-04T09:19:38.953957+00:00"
-    },
-    {
-      "id": "489360c4eb42ba55",
-      "title": "What a Shrinking U.S. Population Means for the Housing Market",
-      "link": "https://www.realtor.com/news/trends/us-population-shrinking-2026-housing-market/",
-      "source": "Realtor.com News",
-      "category": "real-estate",
-      "summary": "The country's population is shrinking for the first time in its history. But that doesn't mean homes are going to become more affordable.",
-      "published": "2026-12-03T17:16:43+00:00",
-      "fetched": "2026-12-04T09:19:38.953981+00:00"
-    },
-    {
-      "id": "be4f21dc9bf41fd6",
-      "title": "Mortgage Rates Hold Steady as Markets Await Fed Decision—Offering Stability for Buyers",
-      "link": "https://www.realtor.com/news/trends/mortgage-rates-this-week-december-3-2026/",
-      "source": "Realtor.com News",
-      "category": "real-estate",
-      "summary": "The average rate on 30-year fixed mortgages held steady at 7.21% for the week ending Dec. 3, same as last week.",
-      "published": "2026-12-03T17:00:07+00:00",
-      "fetched": "2026-12-04T09:19:38.954006+00:00"
-    },
-    {
-      "id": "40a1ba410a39bb58",
-      "title": "Bitcoin Takes a Dive as Stock Market Slumps: How Does It Now Stack Up Against Real Estate Investments and Other Popular Assets",
-      "link": "https://www.realtor.com/advice/finance/real-estate-investment-gold-bitcoin/",
-      "source": "Realtor.com News",
-      "category": "real-estate",
-      "summary": "Crypto’s latest drop has investors rattled. How do long-term real estate returns stack up against volatile crypto and stock markets?",
-      "published": "2026-12-03T16:19:00+00:00",
-      "fetched": "2026-12-04T09:19:38.954034+00:00"
-    },
-    {
-      "id": "a675070d556c4994",
-      "title": "EXCLUSIVE: ‘Maine Cabin Masters’ Returns for New Season as Crew Takes On Its Most Ambitious Waterfront Renovations",
-      "link": "https://www.realtor.com/news/reality-tv/maine-cabin-masters-returns-for-new-season-ambitious-waterfront-renovations/",
-      "source": "Realtor.com News",
-      "category": "real-estate",
-      "summary": "Realtor.com® can exclusively reveal that the series will return to screens on Monday, Dec. 28, at 9 p.m. ET/PT.",
-      "published": "2026-12-03T16:00:00+00:00",
-      "fetched": "2026-12-04T09:19:38.954063+00:00"
-    },
-    {
-      "id": "9e6eaf1f23ac0b05",
-      "title": "Gwyneth Paltrow Reveals How She and Husband Brad Falchuk Have Embraced a New Life at Home After Their Children Moved Out",
-      "link": "https://www.realtor.com/news/celebrity-real-estate/gwyneth-paltrow-husband-brad-falchuk-new-life-at-home-children-moved-out/",
-      "source": "Realtor.com News",
-      "category": "real-estate",
-      "summary": "The Goop founder, 54, has opened up about how she and Falchuk, 55, have adjusted to life as empty nesters, during a wide-ranging interview.",
-      "published": "2026-12-03T14:46:46+00:00",
-      "fetched": "2026-12-04T09:19:38.954089+00:00"
-    },
-    {
-      "id": "a6782674dd545c34",
-      "title": "Jeff Bezos Thinks He Can Fix the Housing Market",
-      "link": "https://www.biggerpockets.com/blog/on-the-market-483",
-      "source": "BiggerPockets Blog",
-      "category": "real-estate",
-      "summary": "Jeff Bezos wants to build houses. The government wants to make rich homeowners even richer. And mortgage rates could come down next year.",
-      "published": "2026-12-03T12:00:13+00:00",
-      "fetched": "2026-12-03T13:56:45.073604+00:00"
-    },
-    {
-      "id": "b23e9dba6ba53884",
-      "title": "Mapped: Cities Where Home Values Are Expected To Fall in 2027",
-      "link": "https://www.realtor.com/news/trends/home-prices-forecast-2027-cities/",
-      "source": "Realtor.com News",
-      "category": "real-estate",
-      "summary": "After seeing robust COVID-19 pandemic-era price growth, cities across Texas and Florida are expected to see falling prices in 2027.",
-      "published": "2026-12-03T10:00:00+00:00",
-      "fetched": "2026-12-03T13:56:45.420583+00:00"
-    },
-    {
-      "id": "7f628c092d081a01",
-      "title": "‘Southern Charm’ Star Austen Kroll Opens the Doors to His Dream Bachelor Pad in Charleston",
-      "link": "https://www.realtor.com/news/celebrity-real-estate/southern-charm-star-austen-kroll-charleston-home/",
-      "source": "Realtor.com News",
-      "category": "real-estate",
-      "summary": "The Bravo star purchased his downtown Charleston abode in 2021 and has spent the past five years putting his personal stamp on the property.",
-      "published": "2026-12-03T09:48:00+00:00",
-      "fetched": "2026-12-03T13:56:45.420626+00:00"
-    },
-    {
-      "id": "7a488cb8fd54e5d1",
-      "title": "As America’s Churches Empty Out, a Fight Is Brewing Over Their Real Estate",
-      "link": "https://www.realtor.com/news/trends/america-church-closures-real-estate-housing-development/",
-      "source": "Realtor.com News",
-      "category": "real-estate",
-      "summary": "As West-Park Presbyterian Church fights to redevelop its property, new research shows the housing potential of America’s church-owned land.",
-      "published": "2026-12-03T05:01:00+00:00",
-      "fetched": "2026-12-03T13:56:45.420661+00:00"
-    },
-    {
-      "id": "c7f4142986746077",
-      "title": "Should a Multifamily Property Be Your First Deal?",
-      "link": "https://www.biggerpockets.com/blog/should-a-multifamily-property-be-your-first-deal",
-      "source": "BiggerPockets Blog",
-      "category": "real-estate",
-      "summary": "I owned a triplex in Houston for about four years. It was 10 minutes from the University of Houston. Three front doors, and I lived behind one of them.",
-      "published": "2026-12-03T02:17:00+00:00",
-      "fetched": "2026-12-04T09:19:38.460077+00:00"
-    },
-    {
-      "id": "470386c951a2afd7",
-      "title": "Disabled Veteran Says She Must Now Sell Her Home After $10K HOA Battle Over Wild Boars",
-      "link": "https://www.realtor.com/news/trends/florida-hoa-wild-boars-dispute-ridge-manor/",
-      "source": "Realtor.com News",
-      "category": "real-estate",
-      "summary": "A disabled Air Force veteran says she’s selling her Florida home after a $10,000 HOA battle over her trellises meant to deter wild boars.",
-      "published": "2026-12-02T23:03:52+00:00",
-      "fetched": "2026-12-03T13:56:45.420693+00:00"
-    },
-    {
-      "id": "023cd1c8edf5eaea",
-      "title": "Britney Spears Drops Jewelry Line and Reveals She Still Keeps Her Most Iconic Costumes Inside the Louisiana Mansion She Built Years Ago",
-      "link": "https://www.realtor.com/news/celebrity-real-estate/britney-spears-kentwood-louisiana-estate-serenity/",
-      "source": "Realtor.com News",
-      "category": "real-estate",
-      "summary": "The pop sensation purchased 7.4 acres in her hometown in 1999 and built a French Country-style abode she still has ties to today.",
-      "published": "2026-12-02T22:16:34+00:00",
-      "fetched": "2026-12-03T13:56:45.420723+00:00"
-    },
-    {
-      "id": "8814ef76d965aa3d",
-      "title": "Gilded Age Upper East Side Mansion That Formerly Served as the Cartier Family’s Pied-á-Terre Hits the Market for $65 Million",
-      "link": "https://www.realtor.com/news/unique-homes/cartier-family-upper-east-side-new-york-mansion-for-sale/",
-      "source": "Realtor.com News",
-      "category": "real-estate",
-      "summary": "Now a landmark, the historic home boasts most of its original opulence after a handful of restorations made over the past century.",
-      "published": "2026-12-02T20:18:39+00:00",
-      "fetched": "2026-12-03T13:56:45.420776+00:00"
-    },
-    {
-      "id": "cb292cf0aeb4a8ce",
-      "title": "Pedro Pascal Reveals Why He ‘Refuses To Leave’ the Los Angeles Airbnb He Rented 6 Years Ago—Despite Its Lack of Privacy",
-      "link": "https://www.realtor.com/news/celebrity-real-estate/pedro-pascal-refuses-to-leave-los-angeles-airbnb-years/",
-      "source": "Realtor.com News",
-      "category": "real-estate",
-      "summary": "The 51-year-old has spent the past six years living in a rental that he initially booked for a fortnight at the height of the pandemic.",
-      "published": "2026-12-02T19:26:05+00:00",
-      "fetched": "2026-12-03T13:56:45.420822+00:00"
-    },
-    {
-      "id": "2263cbd9e6c31bc7",
-      "title": "Why One Room in Your House Stays Freezing Cold No Matter How High You Crank the Thermostat",
-      "link": "https://www.realtor.com/advice/home-improvement/cranking-up-the-thermostat-wont-fix-one-freezing-room/",
-      "source": "Realtor.com News",
-      "category": "real-estate",
-      "summary": "Electric bills are at an all-time high, which is why more than ever you need to think about heating your home more strategically.",
-      "published": "2026-12-02T19:03:20+00:00",
-      "fetched": "2026-12-03T13:56:45.420851+00:00"
-    },
-    {
-      "id": "697e426d748abc35",
-      "title": "Miami Ex-Con Is Accused of Posing as Real Estate Broker and Promising Housing for Gift Cards",
-      "link": "https://www.realtor.com/news/trends/miami-real-estate-fraud-norberto-iglesias-arrest/",
-      "source": "Realtor.com News",
-      "category": "real-estate",
-      "summary": "Miami Springs, FL, resident Norberto Iglesias was charged with acting as an unlicensed real estate broker and fraud.",
-      "published": "2026-12-02T17:49:34+00:00",
-      "fetched": "2026-12-03T13:56:45.420876+00:00"
-    },
-    {
-      "id": "cf26beaabd49273e",
-      "title": "Taylor Swift Welcomes Julia Roberts Into Her New York City Townhouse as She Reveals Intimate Details About Her Wedding to Travis Kelce",
-      "link": "https://www.realtor.com/news/celebrity-real-estate/taylor-swift-julia-roberts-interview-new-york-city-townhouse-wedding-travis-kelce/",
-      "source": "Realtor.com News",
-      "category": "real-estate",
-      "summary": "The singer, 36, invited the Oscar-winning actress, 59, to her Tribeca residence in early November for a candid conversation.",
-      "published": "2026-12-02T17:40:04+00:00",
-      "fetched": "2026-12-03T13:56:45.420903+00:00"
-    },
-    {
-      "id": "254abc1d657bef49",
-      "title": "‘Glee’ Star Amber Riley Tearfully Asks for Support After Fire Destroys Sister’s New Apartment",
-      "link": "https://www.realtor.com/news/celebrity-real-estate/amber-riley-glee-dancing-with-the-stars-help-sister-home-fire/",
-      "source": "Realtor.com News",
-      "category": "real-estate",
-      "summary": "The \"Dancing with the Stars\" winner shared a tearful message about the importance of community during a challenging time for her family.",
-      "published": "2026-12-02T17:20:23+00:00",
-      "fetched": "2026-12-03T13:56:45.420932+00:00"
-    },
-    {
-      "id": "130b89deb118f751",
-      "title": "Chris Pratt and Katherine Schwarzenegger Finally Sell California Megamansion for $17 Million on Their Fifth Try",
-      "link": "https://www.realtor.com/news/celebrity-real-estate/chris-pratt-katherine-schwarzenegger-sell-california-mansion-under-asking-price/",
-      "source": "Realtor.com News",
-      "category": "real-estate",
-      "summary": "Pratt, 47, and Schwarzenegger, 36, initially listed the sprawling Pacific Palisades mansion for $32 million in July 2023,",
-      "published": "2026-12-02T16:30:37+00:00",
-      "fetched": "2026-12-03T13:56:45.420958+00:00"
-    },
-    {
-      "id": "115c4b6e284cad9a",
-      "title": "Baldwin Park Rents Are Falling, but Can Renters Afford To Buy in the L.A. Hot Spot?",
-      "link": "https://www.realtor.com/advice/hyperlocal/baldwin-park-rents-drop-afford-to-buy-los-angeles/",
-      "source": "Realtor.com News",
-      "category": "real-estate",
-      "summary": "According to the latest rent report from Realtor.com®, the nation s rental market is showing signs of a turnaround. October 2026 marked the first month of year-over-year rent growth since June",
-      "published": "2026-12-02T16:22:53+00:00",
-      "fetched": "2026-12-03T13:56:45.420994+00:00"
     }
   ]
 }
