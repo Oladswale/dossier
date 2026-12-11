@@ -1,8 +1,238 @@
 {
   "category": "finance",
-  "updated": "2026-12-10T11:42:15.445429+00:00",
+  "updated": "2026-12-11T04:51:26.185627+00:00",
   "count": 150,
   "items": [
+    {
+      "id": "14199d5eafe2096e",
+      "title": "GameStop’s stock drops 13% after the company proposes more than doubling its share count",
+      "link": "https://www.marketwatch.com/story/gamestops-stock-drops-13-after-the-company-floats-more-than-double-its-share-count-430e37df?mod=mw_rss_topstories",
+      "source": "MarketWatch Top Stories",
+      "category": "finance",
+      "summary": "GameStop says the proceeds of a massive stock offering could go toward matters like financing a bid for eBay.",
+      "published": "2026-12-11T00:16:00+00:00",
+      "fetched": "2026-12-11T04:51:23.207962+00:00"
+    },
+    {
+      "id": "dbd2f2e92c426678",
+      "title": "Costco says it’s using tariff refunds to cut prices on steaks and coffee, but the benefits could be running out",
+      "link": "https://www.marketwatch.com/story/costco-says-its-using-tariff-refunds-to-cut-prices-on-steaks-and-coffee-but-the-benefits-could-be-running-out-9269682d?mod=mw_rss_topstories",
+      "source": "MarketWatch Top Stories",
+      "category": "finance",
+      "summary": "Costco said it had received $489 million so far in refunds from Trump’s emergency-powers tariffs, or 90% of the refunds expected.",
+      "published": "2026-12-10T23:32:00+00:00",
+      "fetched": "2026-12-11T04:51:23.208001+00:00"
+    },
+    {
+      "id": "9b533c6cdb1c28a6",
+      "title": "Clearing out my parents’ house was a legal nightmare. How can I downsize without putting my kids through the same ordeal?",
+      "link": "https://www.marketwatch.com/story/clearing-out-my-parents-house-was-a-legal-nightmare-how-can-i-downsize-without-putting-my-children-through-the-same-ordeal-6537d804?mod=mw_rss_topstories",
+      "source": "MarketWatch Top Stories",
+      "category": "finance",
+      "summary": "The Moneyist shares his five rules for downsizing.",
+      "published": "2026-12-10T22:45:00+00:00",
+      "fetched": "2026-12-11T04:51:23.208025+00:00"
+    },
+    {
+      "id": "4701cf5243dac870",
+      "title": "Nvidia has lost nearly $1 trillion in market cap since Jensen Huang’s return",
+      "link": "https://www.marketwatch.com/story/nvidia-has-lost-nearly-1-trillion-in-market-cap-since-jensen-huangs-return-61f70ce4?mod=mw_rss_topstories",
+      "source": "MarketWatch Top Stories",
+      "category": "finance",
+      "summary": "The chip maker’s stock has basically erased all of the gains it racked up following its CEO’s reinstatement.",
+      "published": "2026-12-10T22:41:00+00:00",
+      "fetched": "2026-12-11T04:51:23.208048+00:00"
+    },
+    {
+      "id": "4650916562b6cd6c",
+      "title": "Jensen Huang outlines new plan to stop Nvidia chip smuggling as he appears before Congress once more",
+      "link": "https://www.marketwatch.com/story/jensen-huang-outlines-new-plan-to-stop-nvidia-chip-smuggling-as-he-appears-before-congress-once-more-3dfd17f4?mod=mw_rss_topstories",
+      "source": "MarketWatch Top Stories",
+      "category": "finance",
+      "summary": "Huang’s prepared remarks for House appearance reveal plans for a system that “would have addressed the diversion concerns raised about Megaspeed” had they been in place earlier.",
+      "published": "2026-12-10T22:25:00+00:00",
+      "fetched": "2026-12-11T04:51:23.208080+00:00"
+    },
+    {
+      "id": "4840fa34eef570a6",
+      "title": "These investors didn’t blink when their retirement accounts fell 30%",
+      "link": "https://www.marketwatch.com/story/could-you-stomach-a-bitcoin-funded-retirement-right-now-b555c08f?mod=mw_rss_topstories",
+      "source": "MarketWatch Top Stories",
+      "category": "finance",
+      "summary": "Lessons about whether to “sell or stay” as prices fall off a cliff.",
+      "published": "2026-12-10T22:13:00+00:00",
+      "fetched": "2026-12-11T04:51:23.208109+00:00"
+    },
+    {
+      "id": "2e7951ecf6336eb9",
+      "title": "Did the Fed just go too far in hiking rates? Cracks in AI debt and riskier credit say so.",
+      "link": "https://www.marketwatch.com/story/did-the-fed-just-go-too-far-in-hiking-rates-cracks-in-ai-debt-and-riskier-credit-say-so-e97fa3da?mod=mw_rss_topstories",
+      "source": "MarketWatch Top Stories",
+      "category": "finance",
+      "summary": "Wall Street just logged its ugliest day more than a month. A hawkish Fed is starting to choke off AI’s debt lifeline.",
+      "published": "2026-12-10T21:39:00+00:00",
+      "fetched": "2026-12-11T04:51:23.208140+00:00"
+    },
+    {
+      "id": "54c213b664fb2c78",
+      "title": "Prediction markets whiff on Time ‘Person of the Year’ after Dario Amodei revealed as winner",
+      "link": "https://www.cnbc.com/2026/12/10/time-person-year-dario-amodei-prediction-markets.html",
+      "source": "CNBC Finance",
+      "category": "finance",
+      "summary": "Anthropic CEO Dario Amodei had just a 1% chance of receiving the honor. New York City Mayor Zohran Mamdani had more than 90% odds.",
+      "published": "2026-12-10T21:12:47+00:00",
+      "fetched": "2026-12-11T04:51:23.502117+00:00"
+    },
+    {
+      "id": "42d55f24b70ebf26",
+      "title": "Nigerian equities shed N6.1 trillion as cement stocks tumble",
+      "link": "https://nairametrics.com/2026/12/10/breaking-nigerian-equities-shed-n6-1-trillion-as-cement-stocks-tumble/",
+      "source": "Nairametrics",
+      "category": "finance",
+      "summary": "Nigerian equities fell sharply on Thursday, December 10, 2026, as losses in Dangote Cement, BUA Cement and Dangote Refinery wiped N6.1 trillion off market capitalisation. The post Nigerian equities shed N6.1 trillion as cement stocks tumble appeared first on Nairametrics .",
+      "published": "2026-12-10T19:35:32+00:00",
+      "fetched": "2026-12-11T04:51:23.872498+00:00"
+    },
+    {
+      "id": "13017fb39c68cbff",
+      "title": "Nigeria’s CNG stations hit 128 as FG commissions four new facilities",
+      "link": "https://nairametrics.com/2026/12/10/nigerias-cng-stations-hit-128-as-fg-commissions-four-new-facilities/",
+      "source": "Nairametrics",
+      "category": "finance",
+      "summary": "The Federal Government on Thursday commissioned four new Compressed Natural Gas (CNG) stations, expanding the total number of commissioned facilities to 128. The post Nigeria’s CNG stations hit 128 as FG commissions four new facilities appeared first on Nairametrics .",
+      "published": "2026-12-10T19:17:43+00:00",
+      "fetched": "2026-12-11T04:51:23.872544+00:00"
+    },
+    {
+      "id": "467e68fa54bd55ef",
+      "title": "Nigerian Breweries Celebrates 80 Nigerians with ₦80 Million in 80th Anniversary National Story Collection",
+      "link": "https://nairametrics.com/2026/12/10/nigerian-breweries-celebrates-80-nigerians-with-%e2%82%a680-million-in-80th-anniversary-national-story-collection/",
+      "source": "Nairametrics",
+      "category": "finance",
+      "summary": "Eighty Nigerians have emerged as winners of Nigerian Breweries Plc s 80th Anniversary National Story Collection campaign, with each winner set to receive ₦1 million for sharing memorable experiences and stories reflecting their connections with the company over the years. The campaign, part of Nigerian Breweries 80th anniversary celebrations themed “Together, Every Moment,” invited Nigerians to [ ] The post Nigerian Breweries Celebrates 80 Nigerians with ₦80 Million in 80th Anniversary National Story Collection appeared first on Nairametrics .",
+      "published": "2026-12-10T17:56:10+00:00",
+      "fetched": "2026-12-11T04:51:23.872600+00:00"
+    },
+    {
+      "id": "c09f2ea5a146c254",
+      "title": "UK cuts overseas recruitment occupations by 84% as government prioritises local workers",
+      "link": "https://nairametrics.com/2026/12/10/uk-cuts-overseas-recruitment-occupations-by-84-as-government-prioritises-local-workers/",
+      "source": "Nairametrics",
+      "category": "finance",
+      "summary": "The United Kingdom government has reduced the number of medium-skilled occupations eligible for overseas recruitment under its Temporary Shortage List to 28, representing an 84% decline from approximately 175 occupations previously eligible under the Skilled Worker route. The post UK cuts overseas recruitment occupations by 84% as government prioritises local workers appeared first on Nairametrics .",
+      "published": "2026-12-10T16:13:21+00:00",
+      "fetched": "2026-12-11T04:51:23.872636+00:00"
+    },
+    {
+      "id": "65bf61ef13dd5720",
+      "title": "NUC warns Nigerians against enrolling in seven institutions flagged in Ghana",
+      "link": "https://nairametrics.com/2026/12/10/nuc-warns-nigerians-against-enrolling-in-seven-institutions-flagged-in-ghana/",
+      "source": "Nairametrics",
+      "category": "finance",
+      "summary": "The National Universities Commission (NUC) has warned Nigerians against enrolling in seven Nigerian-linked institutions listed as unrecognised by Ghana’s Tertiary Education Commission (GTEC), saying certificates obtained from them are not recognised in Nigeria. The post NUC warns Nigerians against enrolling in seven institutions flagged in Ghana appeared first on Nairametrics .",
+      "published": "2026-12-10T15:30:40+00:00",
+      "fetched": "2026-12-11T04:51:23.872675+00:00"
+    },
+    {
+      "id": "4f9b6a53d2aeff10",
+      "title": "Nigeria’s superior cocoa exports collapse 97.6% to N4.60 billion in Q3 2026",
+      "link": "https://nairametrics.com/2026/12/10/nigerias-superior-cocoa-exports-collapse-97-6-to-n4-60-billion-in-q3-2026/",
+      "source": "Nairametrics",
+      "category": "finance",
+      "summary": "Nigeria's exports of superior-quality cocoa beans fell sharply to N4.60 billion in the third quarter of 2026, representing a 97.6% decline from N193.96 billion recorded in the corresponding period of 2025. The post Nigeria’s superior cocoa exports collapse 97.6% to N4.60 billion in Q3 2026 appeared first on Nairametrics .",
+      "published": "2026-12-10T15:12:49+00:00",
+      "fetched": "2026-12-11T04:51:23.872710+00:00"
+    },
+    {
+      "id": "6cbf62adc94e0996",
+      "title": "Trump just signed a law to speed up energy projects. What it means for consumers and businesses",
+      "link": "https://www.cnbc.com/2026/12/05/baaja-permitting-law-energy-data-centers.html",
+      "source": "CNBC Finance",
+      "category": "finance",
+      "summary": "A new measure signed into law by President Donald Trump could speed up the federal permitting timeline. These groups are likely to benefit from it.",
+      "published": "2026-12-10T15:04:52+00:00",
+      "fetched": "2026-12-11T04:51:23.502219+00:00"
+    },
+    {
+      "id": "cd2380feab803135",
+      "title": "Nigeria’s power crisis rooted in flawed incentives, subsidy structure – NESG CEO",
+      "link": "https://nairametrics.com/2026/12/10/nigerias-power-crisis-rooted-in-flawed-incentives-subsidy-structure-nesg-ceo/",
+      "source": "Nairametrics",
+      "category": "finance",
+      "summary": "Nigeria’s failure to fix its electricity sector is rooted in decades of flawed political bargains, poorly structured subsidies and incentives that favour rent-seeking over investment, the Chief Executive Officer of the Nigerian Economic Summit Group (NESG), Dr Tayo Aduloju, has said. The post Nigeria’s power crisis rooted in flawed incentives, subsidy structure – NESG CEO appeared first on Nairametrics .",
+      "published": "2026-12-10T15:02:55+00:00",
+      "fetched": "2026-12-11T04:51:23.872751+00:00"
+    },
+    {
+      "id": "daa8e4d76c8f29a7",
+      "title": "Digital Creator Summit Advances U.S.–Nigeria Commercial Ties in the Digital Economy",
+      "link": "https://nairametrics.com/2026/12/10/digital-creator-summit-advances-u-s-nigeria-commercial-ties-in-the-digital-economy/",
+      "source": "Nairametrics",
+      "category": "finance",
+      "summary": "The U.S. Consulate General Lagos, in partnership with Penzaarville Africa, convened more than 120 Nigerian digital creators for a two-day Digital Creator Summit 2026. This November 24–25 Summit highlighted opportunities for American technology companies to expand their commercial presence in Nigeria s growing creator economy and for Nigerian creators to leverage U.S.",
+      "published": "2026-12-10T14:37:58+00:00",
+      "fetched": "2026-12-11T04:51:23.872803+00:00"
+    },
+    {
+      "id": "31581d82bce3deba",
+      "title": "Nigeria’s Remittance Reforms: The Progress, the Policy and the Road Ahead",
+      "link": "https://nairametrics.com/2026/12/10/nigerias-remittance-reforms-the-progress-the-policy-and-the-road-ahead/",
+      "source": "Nairametrics",
+      "category": "finance",
+      "summary": "Behind every remittance is a story. A parent receiving money for school fees, a family paying a hospital bill, a young entrepreneur getting support to start a business, or a household building a home with the help of a relative abroad. Every month, millions of Nigerians depend on these transfers.",
+      "published": "2026-12-10T14:25:42+00:00",
+      "fetched": "2026-12-11T04:51:23.872850+00:00"
+    },
+    {
+      "id": "6bcfddca52fcdab6",
+      "title": "Swipha Celebrates 50th Anniversary, Commissions New Ultra-Modern Warehouse/Office Complex",
+      "link": "https://nairametrics.com/2026/12/10/swipha-celebrates-50th-anniversary-commissions-new-ultra-modern-warehouse-office-complex/",
+      "source": "Nairametrics",
+      "category": "finance",
+      "summary": "Swiss Pharma Nigeria Limited (SWIPHA), one of Nigeria s leading pharmaceutical manufacturing and distribution companies and a subsidiary of Micro Labs Limited, India, on Wednesday, December 9, 2026, celebrated its 50th Anniversary with the commissioning of a new ultra-modern warehouse facility and office complex at its corporate head office in Dopemu, Lagos.The event, which brought together [ ] The post Swipha Celebrates 50th Anniversary, Commissions New Ultra-Modern Warehouse/Office Complex appeared first on Nairametrics .",
+      "published": "2026-12-10T14:19:38+00:00",
+      "fetched": "2026-12-11T04:51:23.872922+00:00"
+    },
+    {
+      "id": "cd867dbca8b2f2d2",
+      "title": "Aliko Dangote, Bola Tinubu make Google’s top 3 trending Nigerians in 2026",
+      "link": "https://nairametrics.com/2026/12/10/aliko-dangote-bola-tinubu-make-googles-top-3-trending-nigerians-in-2026/",
+      "source": "Nairametrics",
+      "category": "finance",
+      "summary": "President Bola Ahmed Tinubu and billionaire industrialist Aliko Dangote have emerged among Nigeria’s three most searched trending personalities on Google in 2026, following businessman and social media personality Linus Williams, popularly known as BLord, who topped the ranking. The post Aliko Dangote, Bola Tinubu make Google’s top 3 trending Nigerians in 2026 appeared first on Nairametrics .",
+      "published": "2026-12-10T14:13:06+00:00",
+      "fetched": "2026-12-11T04:51:23.872978+00:00"
+    },
+    {
+      "id": "e6f4c6f451020cfc",
+      "title": "Tantalizers seeks N5 billion, nearly four times its nine-month revenue, to fuel food and fisheries push",
+      "link": "https://nairametrics.com/2026/12/10/tantalizers-seeks-n5-billion-nearly-four-times-its-nine-month-revenue-to-fuel-food-and-fisheries-push/",
+      "source": "Nairametrics",
+      "category": "finance",
+      "summary": "Tantalizers Plc has opened a N5 billion non-interest commercial paper offer to boost working capital and fund growth in its food and fisheries businesses. The post Tantalizers seeks N5 billion, nearly four times its nine-month revenue, to fuel food and fisheries push appeared first on Nairametrics .",
+      "published": "2026-12-10T13:11:17+00:00",
+      "fetched": "2026-12-11T04:51:23.873017+00:00"
+    },
+    {
+      "id": "8f922d16d7049e73",
+      "title": "How we selected our second Builders’ List",
+      "link": "https://techcabal.com/2026/12/10/how-we-selected-our-second-builders-list/",
+      "source": "TechCabal",
+      "category": "finance",
+      "summary": "Like last year, we began The Builders’ List by asking the same question: who is doing consequential work in the ecosystem that we must not overlook? Often, the answer is not the most visible person in a company.",
+      "published": "2026-12-10T12:28:28+00:00",
+      "fetched": "2026-12-11T04:51:26.185413+00:00"
+    },
+    {
+      "id": "d6ea29d9ce40fa4f",
+      "title": "Nigeria joins World Bank-backed $10 billion coalition to expand water and sanitation financing",
+      "link": "https://nairametrics.com/2026/12/10/nigeria-joins-world-bank-backed-10-billion-coalition-to-expand-water-and-sanitation-financing/",
+      "source": "Nairametrics",
+      "category": "finance",
+      "summary": "Nigeria has joined 17 other countries in a World Bank-backed initiative targeting $10 billion in financing to expand access to safe water and sanitation over the next five years. The post Nigeria joins World Bank-backed $10 billion coalition to expand water and sanitation financing appeared first on Nairametrics .",
+      "published": "2026-12-10T12:11:14+00:00",
+      "fetched": "2026-12-11T04:51:23.873055+00:00"
+    },
     {
       "id": "5ee4fde11669a982",
       "title": "👨🏿‍🚀TechCabal Daily – Builders’ List goes live today!",
@@ -1272,236 +1502,6 @@
       "summary": "“We tried emailing his uncle to ask why we didn’t get our money, but he won’t call or email us back.”",
       "published": "2026-12-07T23:15:00+00:00",
       "fetched": "2026-12-08T05:49:37.865303+00:00"
-    },
-    {
-      "id": "9b7d6c2a2e9884c6",
-      "title": "Bitcoin’s doomsday clock is ticking again. Is the AI encryption scare just a blip, or something worse?",
-      "link": "https://www.marketwatch.com/story/bitcoins-doomsday-clock-is-ticking-again-is-the-ai-encryption-scare-just-a-blip-or-something-worse-588195dd?mod=mw_rss_topstories",
-      "source": "MarketWatch Top Stories",
-      "category": "finance",
-      "summary": "The crypto industry is no stranger to doomsday predictions. Every regulatory crackdown and spectacular implosion of some of its biggest players has set off another round of bitcoin obituaries. Yet each time, it bounced back.",
-      "published": "2026-12-07T21:51:00+00:00",
-      "fetched": "2026-12-08T05:49:37.865334+00:00"
-    },
-    {
-      "id": "762dfe3d765c215c",
-      "title": "Micron is ‘the canary in the AI coal mine,’ raising the stakes for next week’s earnings",
-      "link": "https://www.marketwatch.com/story/micron-is-the-canary-in-the-ai-coal-mine-raising-the-stakes-for-next-weeks-earnings-3c619dd3?mod=mw_rss_topstories",
-      "source": "MarketWatch Top Stories",
-      "category": "finance",
-      "summary": "Micron’s stock is falling Monday as the AI trade comes under pressure and investors assess some cautious analyst commentary.",
-      "published": "2026-12-07T21:30:00+00:00",
-      "fetched": "2026-12-08T05:49:37.865371+00:00"
-    },
-    {
-      "id": "8c565790bdff0638",
-      "title": "Lilly’s newest weight-loss shot helped patients lose more weight than Zepbound",
-      "link": "https://www.marketwatch.com/story/lillys-newest-weight-loss-shot-helped-patients-lose-more-weight-than-zepbound-09dd8365?mod=mw_rss_topstories",
-      "source": "MarketWatch Top Stories",
-      "category": "finance",
-      "summary": "The company plans to submit drug, which is called retatrutide, to U.S. regulators early next year.",
-      "published": "2026-12-07T21:27:00+00:00",
-      "fetched": "2026-12-08T05:49:37.865392+00:00"
-    },
-    {
-      "id": "340a42146e4c02c6",
-      "title": "Two reasons why CoreWeave and other neocloud stocks fell on Monday",
-      "link": "https://www.marketwatch.com/story/two-reasons-coreweave-and-other-neocloud-stocks-are-falling-on-monday-09b6f642?mod=mw_rss_topstories",
-      "source": "MarketWatch Top Stories",
-      "category": "finance",
-      "summary": "CoreWeave is moving to raise money through a stock offering, and a new report casts a more skeptical light on neocloud revenue prospects.",
-      "published": "2026-12-07T21:24:00+00:00",
-      "fetched": "2026-12-08T05:49:37.865412+00:00"
-    },
-    {
-      "id": "886e2645ab549208",
-      "title": "Tesla’s stock slides as SpaceX merger talks are called off, but one analyst sees a ‘silver lining’",
-      "link": "https://www.marketwatch.com/story/teslas-stock-slides-as-spacex-merger-talks-are-called-off-f67d7d6a?mod=mw_rss_topstories",
-      "source": "MarketWatch Top Stories",
-      "category": "finance",
-      "summary": "“Tesla’s shareholders and board likely believe the stock is worth a significant premium to where it currently trades, and they were not willing to accept terms that undervalued it,” one analyst says.",
-      "published": "2026-12-07T21:20:00+00:00",
-      "fetched": "2026-12-08T05:49:37.865439+00:00"
-    },
-    {
-      "id": "b4a42c3de46f6f30",
-      "title": "Why Meta’s stock is bucking the tech sector’s weakness and charming investors",
-      "link": "https://www.marketwatch.com/story/why-metas-stock-is-bucking-the-tech-sectors-weakness-and-charming-investors-1dd4ab0c?mod=mw_rss_topstories",
-      "source": "MarketWatch Top Stories",
-      "category": "finance",
-      "summary": "An analyst says Wall Street may be reacting to signs of early traction for Muse Charm, a $299 device that aims to bring AI into the real world.",
-      "published": "2026-12-07T21:18:00+00:00",
-      "fetched": "2026-12-08T05:49:37.865461+00:00"
-    },
-    {
-      "id": "0225bc3b39f7d80e",
-      "title": "The Fed's looming interest rate increase is the easy part. What comes next will be harder",
-      "link": "https://www.cnbc.com/2026/12/07/fed-rate-hike-december-2026-outlook.html",
-      "source": "CNBC Finance",
-      "category": "finance",
-      "summary": "Raising rates might be the easiest decision the Fed will have to make for a while.",
-      "published": "2026-12-07T20:42:19+00:00",
-      "fetched": "2026-12-08T05:49:38.017207+00:00"
-    },
-    {
-      "id": "ad7182bfb4de823f",
-      "title": "Kalshi wants the Supreme Court to punt on sports prediction markets case",
-      "link": "https://www.cnbc.com/2026/12/07/kalshi-wants-scotus-to-punt-on-sports-prediction-markets-case.html",
-      "source": "CNBC Finance",
-      "category": "finance",
-      "summary": "The event contract platform said in a brief on Monday that lower courts need to reconsider previous decisions based on new rules from regulators.",
-      "published": "2026-12-07T20:14:20+00:00",
-      "fetched": "2026-12-08T05:49:38.017234+00:00"
-    },
-    {
-      "id": "45ff91063c9e2ceb",
-      "title": "Debt Crisis: Oyedele explains why FG gets less than 40% of federation revenue",
-      "link": "https://nairametrics.com/2026/12/07/debt-crisis-oyedele-explains-why-fg-gets-less-than-40-of-federation-revenue/",
-      "source": "Nairametrics",
-      "category": "finance",
-      "summary": "The Federal Government receives less than 40% of revenue distributed from the Federation Account, limiting its ability to meet spending obligations despite rising national collections, according to the Minister of Finance and Coordinating Minister of the Economy, Taiwo Oyedele. Oyedele made this clarification on Monday, December 7, 2026, in Abuja, while assessing President Bola Tinubu’s [ ] The post Debt Crisis: Oyedele explains why FG gets less than 40% of federation revenue appeared first on Nairametrics .",
-      "published": "2026-12-07T18:23:46+00:00",
-      "fetched": "2026-12-08T05:49:38.403882+00:00"
-    },
-    {
-      "id": "fd62353dedfe2826",
-      "title": "NGX sell-off wipes out N4.26 trillion, MTN and energy stocks lead losses",
-      "link": "https://nairametrics.com/2026/12/07/ngx-sell-off-wipes-out-n4-26-trillion-mtn-and-energy-stocks-lead-losses/",
-      "source": "Nairametrics",
-      "category": "finance",
-      "summary": "The Nigerian Exchange (NGX) equities market opened the week on a sharply negative note on Monday, 7th December 2026, as intense profit-taking and sell-offs in major market heavyweights wiped out N4.26 trillion in equity market capitalisation. The post NGX sell-off wipes out N4.26 trillion, MTN and energy stocks lead losses appeared first on Nairametrics .",
-      "published": "2026-12-07T18:20:59+00:00",
-      "fetched": "2026-12-08T05:49:38.403925+00:00"
-    },
-    {
-      "id": "1ce4374f38e7b6d4",
-      "title": "Nigeria’s trade surplus rises 63.42% to N9.57 trillion in Q3 2026",
-      "link": "https://nairametrics.com/2026/12/07/nigerias-trade-surplus-rises-63-42-to-n9-57-trillion-in-q3-2026/",
-      "source": "Nairametrics",
-      "category": "finance",
-      "summary": "Nigeria’s merchandise trade surplus rose by 63.42% year-on-year to N9.57 trillion in the third quarter of 2026, as exports continued to exceed imports despite higher import spending. The National Bureau of Statistics (NBS), in its latest foreign trade report, said total merchandise trade stood at N44.93 trillion during the quarter, representing a 12.98% increase from [ ] The post Nigeria’s trade surplus rises 63.42% to N9.57 trillion in Q3 2026 appeared first on Nairametrics .",
-      "published": "2026-12-07T18:18:19+00:00",
-      "fetched": "2026-12-08T05:49:38.403978+00:00"
-    },
-    {
-      "id": "8df5df9dbdac8c1d",
-      "title": "How Apple’s stock earned the title of ‘super’ staple within your portfolio, according to an analyst",
-      "link": "https://www.marketwatch.com/story/how-apples-stock-earned-the-title-of-super-staple-within-your-portfolio-according-to-an-analyst-2c027125?mod=mw_rss_topstories",
-      "source": "MarketWatch Top Stories",
-      "category": "finance",
-      "summary": "Apple is winning over investors with its steady upgrade cycle and share buybacks while the rest of Big Tech spends on AI.",
-      "published": "2026-12-07T17:34:00+00:00",
-      "fetched": "2026-12-07T17:39:54.673875+00:00"
-    },
-    {
-      "id": "b1839ec46a6da6ff",
-      "title": "My adviser wants me to sell my mutual funds and start tax-loss harvesting. Is that wise?",
-      "link": "https://www.marketwatch.com/story/i-have-a-700-000-investment-account-my-adviser-wants-me-to-sell-my-mutual-funds-and-start-tax-loss-harvesting-is-that-wise-16ee8191?mod=mw_rss_topstories",
-      "source": "MarketWatch Top Stories",
-      "category": "finance",
-      "summary": "“I have a $700,000 investment account.”",
-      "published": "2026-12-07T17:30:00+00:00",
-      "fetched": "2026-12-07T17:39:54.673907+00:00"
-    },
-    {
-      "id": "18aff324e9c7a986",
-      "title": "What it costs Nigerian businesses to build around infrastructure gaps",
-      "link": "https://techcabal.com/2026/12/07/nigerian-businesses-infrastructure-gaps/",
-      "source": "TechCabal",
-      "category": "finance",
-      "summary": "At a convening of Nigerian business executives, faster growth and cooling inflation showed that Nigeria’s reforms were beginning to work, but businesses still faced high operating costs and unreliable infrastructure.",
-      "published": "2026-12-07T17:05:26+00:00",
-      "fetched": "2026-12-07T17:39:56.502165+00:00"
-    },
-    {
-      "id": "0ccd17eb59b40eb4",
-      "title": "FATF: AGF launches Nigeria’s Trust Registration Portal to prevent money laundering",
-      "link": "https://nairametrics.com/2026/12/07/fatf-agf-launches-nigerias-trust-registration-portal-to-prevent-money-laundering/",
-      "source": "Nairametrics",
-      "category": "finance",
-      "summary": "The Attorney-General of the Federation and Minister of Justice, Prince Lateef Fagbemi, SAN, has launched Nigeria’s Trust Registration Portal, a national digital platform established to prevent money laundering in compliance with Financial Action Task Force (FATF) guidelines. The post FATF: AGF launches Nigeria’s Trust Registration Portal to prevent money laundering appeared first on Nairametrics .",
-      "published": "2026-12-07T16:27:15+00:00",
-      "fetched": "2026-12-07T17:39:55.241650+00:00"
-    },
-    {
-      "id": "7789cfc681a32b49",
-      "title": "Will the U.S. government shut down this week? Here are the odds.",
-      "link": "https://www.marketwatch.com/story/will-the-u-s-government-shut-down-this-week-here-are-the-odds-6321c331?mod=mw_rss_topstories",
-      "source": "MarketWatch Top Stories",
-      "category": "finance",
-      "summary": "Flight disruptions, economic data delays and more could result if funding lapses",
-      "published": "2026-12-07T16:14:00+00:00",
-      "fetched": "2026-12-07T17:39:54.673946+00:00"
-    },
-    {
-      "id": "d8ed024963e235a0",
-      "title": "Enviable Group sets 10-year vision for African expansion, industrial growth",
-      "link": "https://nairametrics.com/2026/12/07/enviable-group-sets-10-year-vision-for-african-expansion-industrial-growth/",
-      "source": "Nairametrics",
-      "category": "finance",
-      "summary": "Enviable Group has unveiled a 10-year strategic vision focused on building a lasting institution, expanding its presence across Africa and accelerating industrial development. The post Enviable Group sets 10-year vision for African expansion, industrial growth appeared first on Nairametrics .",
-      "published": "2026-12-07T16:08:39+00:00",
-      "fetched": "2026-12-07T17:39:55.241689+00:00"
-    },
-    {
-      "id": "92cdc935b9606297",
-      "title": "Loyal workforce powers Julius Berger’s success – Lubasch",
-      "link": "https://nairametrics.com/2026/12/07/loyal-workforce-powers-julius-bergers-success-lubasch/",
-      "source": "Nairametrics",
-      "category": "finance",
-      "summary": "Julius Berger Nigeria Plc last week, honoured 812 employees for their long service and commitment to the company, celebrating careers spanning up to 45 years and underscoring the critical role of its workforce in building some of Nigeria s most iconic infrastructure projects. The recognition came at the company s 2026 Long Service Award Ceremony, where management [ ] The post Loyal workforce powers Julius Berger s success Lubasch appeared first on Nairametrics .",
-      "published": "2026-12-07T15:56:58+00:00",
-      "fetched": "2026-12-07T17:39:55.241730+00:00"
-    },
-    {
-      "id": "9441b9b370b232ba",
-      "title": "Buy any dip following the Fed meeting: The market has already done the central bank’s job, analyst says",
-      "link": "https://www.marketwatch.com/story/buy-any-dip-following-the-fed-meeting-the-market-has-already-done-the-central-banks-job-analyst-says-1104d813?mod=mw_rss_topstories",
-      "source": "MarketWatch Top Stories",
-      "category": "finance",
-      "summary": "Financial conditions have already tightened ahead of the Federal Reserve’s next interest-rate decision, according to Morgan Stanley.",
-      "published": "2026-12-07T15:51:00+00:00",
-      "fetched": "2026-12-07T17:39:54.673978+00:00"
-    },
-    {
-      "id": "f84636da2ca7c3b6",
-      "title": "Moderate drinkers live longer than people who rarely drink, a new study shows. But it might have more to do with wealth than wine.",
-      "link": "https://www.marketwatch.com/story/moderate-drinkers-live-longer-a-new-study-shows-but-it-might-have-more-to-do-with-wealth-than-wine-6a13dd58?mod=mw_rss_topstories",
-      "source": "MarketWatch Top Stories",
-      "category": "finance",
-      "summary": "A new study that found moderate drinkers have a lower risk of death hasn’t ended the debate over alcohol’s purported health benefits.",
-      "published": "2026-12-07T15:44:00+00:00",
-      "fetched": "2026-12-07T17:39:54.674002+00:00"
-    },
-    {
-      "id": "3f059e0a62d31678",
-      "title": "MSport Brings Football Fans Closer to the Game with Chelsea, BVB and #BetOnAlmostAnything",
-      "link": "https://nairametrics.com/2026/12/07/msport-football-betting-in-africa-chelsea-borussia-dortmund-and-more-ways-to-play/",
-      "source": "Nairametrics",
-      "category": "finance",
-      "summary": "The Grand Finales are next. With the MSport Football Challenge now completed in Abuja, Port Harcourt, Kumasi and Takoradi, attention turns to Lagos and Accra, just as MSport and Borussia Dortmund launch a new TV commercial, #BetOnAlmostAnything. Together with MSport s partnerships with Chelsea FC and BVB, they tell one story: football is better when fans [ ] The post MSport Brings Football Fans Closer to the Game with Chelsea, BVB and #BetOnAlmostAnything appeared first on Nairametrics .",
-      "published": "2026-12-07T15:40:38+00:00",
-      "fetched": "2026-12-07T17:39:55.241770+00:00"
-    },
-    {
-      "id": "eeff64fef9db663b",
-      "title": "Nvidia’s stock drops as 10-Q delay raises fresh questions for investors",
-      "link": "https://www.marketwatch.com/story/nvidias-stock-drops-as-10-q-delay-raises-fresh-questions-for-investors-8c674d36?mod=mw_rss_topstories",
-      "source": "MarketWatch Top Stories",
-      "category": "finance",
-      "summary": "Analysts will be looking out for additional risk factors and financial disclosures on Wednesday, which is the extended deadline for Nvidia’s quarterly filing.",
-      "published": "2026-12-07T15:39:00+00:00",
-      "fetched": "2026-12-07T17:39:54.674026+00:00"
-    },
-    {
-      "id": "15611fc4a59a0120",
-      "title": "My husband’s family cut us out of his grandmother’s will and ghosted us. Were we cheated?",
-      "link": "https://www.marketwatch.com/story/my-husbands-family-cut-us-out-of-his-grandmothers-will-and-ghosted-us-were-we-cheated-38aebdf7?mod=mw_rss_topstories",
-      "source": "MarketWatch Top Stories",
-      "category": "finance",
-      "summary": "“My husband received $5,000, but I believe the rest of his family received more.”",
-      "published": "2026-12-07T15:35:00+00:00",
-      "fetched": "2026-12-07T17:39:54.674047+00:00"
     }
   ]
 }

@@ -1,8 +1,148 @@
 {
   "category": "real-estate",
-  "updated": "2026-12-10T11:42:30.956019+00:00",
+  "updated": "2026-12-11T04:51:41.734414+00:00",
   "count": 150,
   "items": [
+    {
+      "id": "2e646c3201d138b4",
+      "title": "Andy Cohen Scores a $3.1 Million Condo in the Historic West Village Building He Already Calls Home",
+      "link": "https://www.realtor.com/news/celebrity-real-estate/andy-cohen-purchases-west-village-condo-in-existing-building/",
+      "source": "Realtor.com News",
+      "category": "real-estate",
+      "summary": "The \"Watch What Happens Live\" host first bought an $18.21 million penthouse in the building in 2022, but is ready for more space.",
+      "published": "2026-12-10T22:45:33+00:00",
+      "fetched": "2026-12-11T04:51:41.733677+00:00"
+    },
+    {
+      "id": "d8d2a64a18ca475c",
+      "title": "Kelsey Grammer Says Americans Struggling With High Mortgage Rates and Prices Should ‘Move’ or ‘Get a Second Job’",
+      "link": "https://www.realtor.com/news/celebrity-real-estate/kelsey-grammer-get-second-job-high-mortgage-rates/",
+      "source": "Realtor.com News",
+      "category": "real-estate",
+      "summary": "The \"Frasier\" star said he \"didn't get close to buying a house\" until he was 39 and claimed that \"every generation goes through this stuff.",
+      "published": "2026-12-10T21:42:33+00:00",
+      "fetched": "2026-12-11T04:51:41.733713+00:00"
+    },
+    {
+      "id": "06eca686777d1a06",
+      "title": "Counting On Your 401(k) for a Down Payment or Retirement? Why This Multiday Outage Is a Wake-Up Call",
+      "link": "https://www.realtor.com/advice/finance/401k-multiday-outage-homeowner-impact/",
+      "source": "Realtor.com News",
+      "category": "real-estate",
+      "summary": "A recent high-profile outage highlights the risks of using a 401(k) loan to finance a home purchase.",
+      "published": "2026-12-10T21:22:30+00:00",
+      "fetched": "2026-12-11T04:51:41.733736+00:00"
+    },
+    {
+      "id": "8f26b303cef55fcf",
+      "title": "Mark Wahlberg Tied to $59.5 Million Sale of James Bond-Inspired Florida Estate Neighboring the ‘Billionaires Row’ Mansion He Purchased Last Year",
+      "link": "https://www.realtor.com/news/celebrity-real-estate/mark-wahlberg-buys-james-bond-inspired-billionaires-row-home/",
+      "source": "Realtor.com News",
+      "category": "real-estate",
+      "summary": "The actor is saying goodbye to the lavish \"Billionaires Row\" estate he snapped up last year, having upgraded to a larger property nearby.",
+      "published": "2026-12-10T20:54:41+00:00",
+      "fetched": "2026-12-11T04:51:41.733762+00:00"
+    },
+    {
+      "id": "3afc0c0160c372d3",
+      "title": "Landlord Accused of Sexually Abusing and Stalking Tenants Now Faces DOJ Probe",
+      "link": "https://www.realtor.com/news/real-estate-news/landlord-iowa-steve-vandenberg-arrested-charges/",
+      "source": "Realtor.com News",
+      "category": "real-estate",
+      "summary": "An Iowa landlord has been charged with nine criminal counts following an investigation involving at least five alleged victims.",
+      "published": "2026-12-10T19:59:49+00:00",
+      "fetched": "2026-12-11T04:51:41.733783+00:00"
+    },
+    {
+      "id": "08773f6c7911c3cd",
+      "title": "Don’t Call the Plumber Just Yet—Why Fixing a Dripping Faucet Can Cost More Than Leaving It Be",
+      "link": "https://www.realtor.com/advice/home-improvement/fixing-a-dripping-faucet-cost-analysis/",
+      "source": "Realtor.com News",
+      "category": "real-estate",
+      "summary": "A faucet dripping once per second wastes more than 3,000 gallons a year—but what is it costing your wallet?",
+      "published": "2026-12-10T19:42:04+00:00",
+      "fetched": "2026-12-11T04:51:41.733808+00:00"
+    },
+    {
+      "id": "132ca58b33cb57a4",
+      "title": "Trapped in their Driveways: Why Highway Commuters are Flooding into a Quiet Suburban Town",
+      "link": "https://www.realtor.com/news/trends/piscataway-nj-homeowners-highway-traffic/",
+      "source": "Realtor.com News",
+      "category": "real-estate",
+      "summary": "Commuter traffic spillover from nearby interstates is flooding the streets of Piscataway, NJ, and locals are searching for a solution.",
+      "published": "2026-12-10T18:51:47+00:00",
+      "fetched": "2026-12-11T04:51:41.733830+00:00"
+    },
+    {
+      "id": "ca86cbca27d0422a",
+      "title": "Anthropic CEO Dario Amodei Is Time’s Person of the Year—How His Home Life Sets Him Apart From Other Tech Billionaires",
+      "link": "https://www.realtor.com/news/trends/anthropic-ceo-dario-amodei-home-real-estate-portfolio/",
+      "source": "Realtor.com News",
+      "category": "real-estate",
+      "summary": "The Anthropic co-founder was named Time's Person of the Year, highlighting his unusual approach to life as an influential person in tech.",
+      "published": "2026-12-10T18:49:46+00:00",
+      "fetched": "2026-12-11T04:51:41.733854+00:00"
+    },
+    {
+      "id": "c3aa37baacae1c81",
+      "title": "Mortgage Rates Hit 7.23% After Another Fed Rate Hike",
+      "link": "https://www.realtor.com/news/trends/mortgage-rates-this-week-december-10-2026/",
+      "source": "Realtor.com News",
+      "category": "real-estate",
+      "summary": "The average rate on 30-year fixed mortgages increased to 7.23% for the week ending Dec. 10, up 2 basis points from last week.",
+      "published": "2026-12-10T17:00:00+00:00",
+      "fetched": "2026-12-11T04:51:41.733875+00:00"
+    },
+    {
+      "id": "c2b3b55836cbdc8e",
+      "title": "Pfizer Building Evacuated in Fire, Months After Collapse Scare",
+      "link": "https://www.realtor.com/news/real-estate-news/pfizer-building-manhattan-fire-evacuation-collapse/",
+      "source": "Realtor.com News",
+      "category": "real-estate",
+      "summary": "Three workers were injured and hundreds more were evacuated Thursday after a fire broke out at the former Pfizer Building in Manhattan.",
+      "published": "2026-12-10T16:11:22+00:00",
+      "fetched": "2026-12-11T04:51:41.733896+00:00"
+    },
+    {
+      "id": "bae014d45073cb78",
+      "title": "‘The Murder of JonBenét Ramsey’ Puts Family’s Former Boulder, CO, Home in the Spotlight Once Again—as Father Remains Hopeful Cold Case Will Be Solved",
+      "link": "https://www.realtor.com/news/trends/murder-of-jonbenet-ramsey-netflix-series-boulder-colorado-home/",
+      "source": "Realtor.com News",
+      "category": "real-estate",
+      "summary": "The infamous cold case is regaining attention with a new Netflix limited series starring Melissa McCarthy and Clive Owen.",
+      "published": "2026-12-10T15:35:00+00:00",
+      "fetched": "2026-12-11T04:51:41.733930+00:00"
+    },
+    {
+      "id": "208eaa3d178f7162",
+      "title": "Inflation Holds Steady at 3.7% as Fed Resumes Efforts To Tame It",
+      "link": "https://www.realtor.com/news/trends/cpi-inflation-prices-november-2026/",
+      "source": "Realtor.com News",
+      "category": "real-estate",
+      "summary": "Overall consumer prices were up 3.7% in November from a year ago, while core inflation increased 2.9%, both in line with' forecasts.",
+      "published": "2026-12-10T14:12:33+00:00",
+      "fetched": "2026-12-11T04:51:41.733950+00:00"
+    },
+    {
+      "id": "ee71a331602f4e76",
+      "title": "Jesse McCartney and Pregnant Wife Katie Bid Farewell to $2.4 Million Hollywood Hills Home Ahead of Baby No. 2’s Arrival",
+      "link": "https://www.realtor.com/news/celebrity-real-estate/jesse-mccartney-wife-katie-sell-hollywood-hills-home/",
+      "source": "Realtor.com News",
+      "category": "real-estate",
+      "summary": "The couple enlisted Bryce Pennel and Melanie Haschek of The Pennel Group to represent them in the sale.",
+      "published": "2026-12-10T14:05:52+00:00",
+      "fetched": "2026-12-11T04:51:41.733973+00:00"
+    },
+    {
+      "id": "21d8020b6619844f",
+      "title": "You Have 6 Years Until the U.S. Retirement System Begins to Break",
+      "link": "https://www.biggerpockets.com/blog/on-the-market-485",
+      "source": "BiggerPockets Blog",
+      "category": "real-estate",
+      "summary": "The U.S. retirement system is about to break. Within six years, the Social Security trust fund will run out of money.",
+      "published": "2026-12-10T12:00:47+00:00",
+      "fetched": "2026-12-11T04:51:41.391594+00:00"
+    },
     {
       "id": "ec1a23db301db8f9",
       "title": "From Living in a Van to Forging a $58 Million Empire: How a Texas Homebuilder Conquered Luxury Real Estate",
@@ -1362,146 +1502,6 @@
       "summary": "According to the latest rent report from Realtor.com®, the nation s rental market is showing signs of a turnaround. October 2026 marked the first month of year-over-year rent growth since June",
       "published": "2026-12-02T16:22:53+00:00",
       "fetched": "2026-12-03T13:56:45.420994+00:00"
-    },
-    {
-      "id": "1d385f81bcc887e5",
-      "title": "Mortgage Applications Decline Despite Pullback in Rates and Stock Market Rally",
-      "link": "https://www.realtor.com/news/trends/mortgage-applications-rates-this-week-mba-december-2-2026/",
-      "source": "Realtor.com News",
-      "category": "real-estate",
-      "summary": "Mortgage applications declined even as interest rates decreased slightly this past week.",
-      "published": "2026-12-02T15:20:35+00:00",
-      "fetched": "2026-12-03T13:56:45.421019+00:00"
-    },
-    {
-      "id": "5691720eaa942825",
-      "title": "Inside Warren Buffett’s Surprisingly Modest Property Portfolio as He Steps Down as Berkshire Hathaway Chairman",
-      "link": "https://www.realtor.com/news/trends/warren-buffett-property-portfolio-berkshire-chairman/",
-      "source": "Realtor.com News",
-      "category": "real-estate",
-      "summary": "Berkshire Hathaway announced that Buffett has stepped down as chairman, with his son, Howard G. Buffett, taking over.",
-      "published": "2026-12-02T15:11:00+00:00",
-      "fetched": "2026-12-03T13:56:45.421047+00:00"
-    },
-    {
-      "id": "b010750ce00e6c67",
-      "title": "California Mudslides Decimate Scores of Homes, With 72-Year-Old Missing and Presumed Dead",
-      "link": "https://www.realtor.com/news/trends/california-mudslides-floods-ventura-county-homes-damaged/",
-      "source": "Realtor.com News",
-      "category": "real-estate",
-      "summary": "A 72-year-old man is presumed dead after record-breaking rainfall sent mud and floodwaters into homes across California's Ventura County.",
-      "published": "2026-12-02T15:09:16+00:00",
-      "fetched": "2026-12-03T13:56:45.421105+00:00"
-    },
-    {
-      "id": "cc6fd0b373e240d1",
-      "title": "Halle Berry Sells Hollywood Hills Mansion For $10 Million After Just 7 Weeks on the Market—Ending 21 Years of Ownership",
-      "link": "https://www.realtor.com/news/celebrity-real-estate/halle-berry-sells-hollywood-hills-mansion-after-weeks-on-the-market/",
-      "source": "Realtor.com News",
-      "category": "real-estate",
-      "summary": "The actress listed her compound for $11.9 million on Oct. 6, with records indicating that the property went under contract on Nov. 25.",
-      "published": "2026-12-02T13:58:36+00:00",
-      "fetched": "2026-12-03T13:56:45.421138+00:00"
-    },
-    {
-      "id": "a36cf74185858ac8",
-      "title": "Rental Renovations with the Highest Returns (100%+ ROIs)",
-      "link": "https://www.biggerpockets.com/blog/real-estate-1364",
-      "source": "BiggerPockets Blog",
-      "category": "real-estate",
-      "summary": "These rental renovations can get you a 100% return on your money. Invest $5,000, and get $10,000 out in home value. But it’s not just about when you sell or [ ]",
-      "published": "2026-12-02T12:00:26+00:00",
-      "fetched": "2026-12-03T13:56:45.073648+00:00"
-    },
-    {
-      "id": "5b0a3d298659c56d",
-      "title": "New Airbnb House Rules (What Changes for Hosts NOW)",
-      "link": "https://www.biggerpockets.com/blog/rookie-804",
-      "source": "BiggerPockets Blog",
-      "category": "real-estate",
-      "summary": "No more checkout chores. No more rental agreements. And a brand-new set of house rules that has hosts up in arms.",
-      "published": "2026-12-02T12:00:15+00:00",
-      "fetched": "2026-12-03T13:56:45.073683+00:00"
-    },
-    {
-      "id": "001d79dd9836ebb0",
-      "title": "Housing Forecast 2027: Mortgage Rates Near 7% Will Strain Affordability, but Buyers Gain Negotiating Power",
-      "link": "https://www.realtor.com/news/trends/housing-forecast-2027-mortgage-rates-buyers-negotiating-power/",
-      "source": "Realtor.com News",
-      "category": "real-estate",
-      "summary": "The Realtor.com 2027 forecast predicts that mortgage rates will average 6.9% and push existing-home sales to a 32-year low.",
-      "published": "2026-12-02T10:00:00+00:00",
-      "fetched": "2026-12-03T13:56:45.421164+00:00"
-    },
-    {
-      "id": "44b312d5a40cb840",
-      "title": "Legendary Investor Warren Buffett, the ‘Oracle of Omaha,’ Dies at Age 96",
-      "link": "https://www.realtor.com/news/trends/warren-buffett-death-died-omaha-obituary/",
-      "source": "Realtor.com News",
-      "category": "real-estate",
-      "summary": "Warren Buffett, the legendary investor who helped transform Berkshire Hathaway into one of the nation's largest homebuilders, died Tuesday.",
-      "published": "2026-12-01T23:32:56+00:00",
-      "fetched": "2026-12-02T09:33:47.950398+00:00"
-    },
-    {
-      "id": "cea0993b260ffbd2",
-      "title": "Flock Cameras Could Discourage Nearly a Third From Moving to a Neighborhood, Survey Finds",
-      "link": "https://www.realtor.com/news/trends/flock-cameras-policies-neighborhood-discourage-moving-lending-tree-survey/",
-      "source": "Realtor.com News",
-      "category": "real-estate",
-      "summary": "Nine in 10 Americans surveyed would have concerns about the cameras in their city, but some said public safety outweighs privacy concerns.",
-      "published": "2026-12-01T23:21:07+00:00",
-      "fetched": "2026-12-02T09:33:47.950422+00:00"
-    },
-    {
-      "id": "e1d6d10b257a6610",
-      "title": "House Advances Controversial Permitting Bill That Could Speed Up Homebuilding",
-      "link": "https://www.realtor.com/news/real-estate-news/house-vote-baaja-infrastructure-bill-passed/",
-      "source": "Realtor.com News",
-      "category": "real-estate",
-      "summary": "House Republicans overcame Democratic concerns to pass a bipartisan permitting reform bill that could boost homebuilding.",
-      "published": "2026-12-01T23:08:10+00:00",
-      "fetched": "2026-12-02T09:33:47.950438+00:00"
-    },
-    {
-      "id": "81453bdfbb512eab",
-      "title": "Ben Napier Gifted Erin a New Bathroom to Celebrate 18 Years of Marriage: ‘She Got a New Throne’",
-      "link": "https://www.realtor.com/news/reality-tv/ben-erin-napier-wedding-anniversary-gift-new-bathroom/",
-      "source": "Realtor.com News",
-      "category": "real-estate",
-      "summary": "The \"Home Town\" hosts marked their Porcelain Anniversary with an appropriate present: a new full bathroom.",
-      "published": "2026-12-01T22:32:09+00:00",
-      "fetched": "2026-12-02T09:33:47.950455+00:00"
-    },
-    {
-      "id": "829fd56f8b834e77",
-      "title": "Richard Gere’s Wife Alejandra Shares Rare Glimpse Inside Family’s Christmas Celebrations in Spain—2 Years After Leaving the U.S.",
-      "link": "https://www.realtor.com/news/celebrity-real-estate/richard-gere-wife-alejandra-shares-rare-christmas-celebrations-spain-home/",
-      "source": "Realtor.com News",
-      "category": "real-estate",
-      "summary": "Two years after the actor and his spouse relocated from the U.S. to Spain, Alejandra shared a look at their Christmas preparations.",
-      "published": "2026-12-01T21:31:29+00:00",
-      "fetched": "2026-12-02T09:33:47.950473+00:00"
-    },
-    {
-      "id": "5c37c0842cceb756",
-      "title": "Meghan Markle Reveals the Hosting Hack She’s Used Since Her Very First Apartment—and Takes on a Festive New Gig in the U.K.",
-      "link": "https://www.realtor.com/news/celebrity-real-estate/meghan-markle-holiday-hosting-british-christmas-new-job/",
-      "source": "Realtor.com News",
-      "category": "real-estate",
-      "summary": "From her college apartment to today, the Duchess of Sussex still practices the same welcoming hosting philosophy.",
-      "published": "2026-12-01T21:04:49+00:00",
-      "fetched": "2026-12-02T09:33:47.950490+00:00"
-    },
-    {
-      "id": "f8a879fbaa3c03a5",
-      "title": "Life-Threatening Floods Batter Southern California, Forcing Hundreds To Flee Their Homes",
-      "link": "https://www.realtor.com/news/trends/southern-california-flooding-evacuations-mudslides/",
-      "source": "Realtor.com News",
-      "category": "real-estate",
-      "summary": "Los Angeles has ordered evacuations at roughly 215 properties as torrential rains threaten to unleash destructive floods and mudslides.",
-      "published": "2026-12-01T20:45:36+00:00",
-      "fetched": "2026-12-02T09:33:47.950504+00:00"
     }
   ]
 }

@@ -1,8 +1,28 @@
 {
   "category": "education",
-  "updated": "2026-12-10T11:42:30.310830+00:00",
+  "updated": "2026-12-11T04:51:41.105710+00:00",
   "count": 150,
   "items": [
+    {
+      "id": "81802d198ef1343a",
+      "title": "MIT advances leadership at the intersection of energy innovation and public policy",
+      "link": "https://news.mit.edu/2026/mit-advances-leadership-intersection-energy-innovation-public-policy-1210",
+      "source": "MIT News",
+      "category": "education",
+      "summary": "The MIT Technology and Policy Program visited GE Vernova in Washington, to advance collaborative research energy policy.",
+      "published": "2026-12-10T22:10:00+00:00",
+      "fetched": "2026-12-11T04:51:40.332100+00:00"
+    },
+    {
+      "id": "a0730243cbd0aa3b",
+      "title": "Sophia Henneberg and Shu-Heng Shao receive Department of Energy Early Career Awards",
+      "link": "https://news.mit.edu/2026/sophia-henneberg-shu-heng-shao-receive-doe-early-career-awards-1210",
+      "source": "MIT News",
+      "category": "education",
+      "summary": "MIT faculty members in Physics and Nuclear Science and Engineering are among 67 scientists and engineers recognized as exceptional researchers for 2026.",
+      "published": "2026-12-10T21:55:00+00:00",
+      "fetched": "2026-12-11T04:51:40.332129+00:00"
+    },
     {
       "id": "6a5d07f3f08231a8",
       "title": "What Really Happened to the Library of Alexandria? A Historian Sets the Record Straight",
@@ -1482,26 +1502,6 @@
       "summary": "The case of the copyright history of Fritz Lang’s influential sci-fi masterpiece Metropolis is as convoluted as the history of its film print. Lang’s vision and his original almost-three-hour cut were doomed to censorship right from the start. The Nazis took out its more socialist scenes.",
       "published": "2026-11-04T09:00:35+00:00",
       "fetched": "2026-11-04T13:20:45.251010+00:00"
-    },
-    {
-      "id": "2bf8ffb17c1b1967",
-      "title": "MIT-led team receives funding to develop a wearable monitor for early disease detection",
-      "link": "https://news.mit.edu/2026/mit-led-team-receives-funding-for-early-disease-detection-wearable-monitor-1104",
-      "source": "MIT News",
-      "category": "education",
-      "summary": "Awarded up to $38 million from ARPA-H, the team aims to create a low-power, noninvasive sensor patch that measures heart failure and sepsis biomarkers in real-time.",
-      "published": "2026-11-04T05:00:00+00:00",
-      "fetched": "2026-11-04T13:20:44.563386+00:00"
-    },
-    {
-      "id": "156bceeecd63bd38",
-      "title": "Dream, build, destroy, repeat",
-      "link": "https://news.mit.edu/2026/dream-build-destroy-repeat-combat-robotics-club-1104",
-      "source": "MIT News",
-      "category": "education",
-      "summary": "Members of the student-run MIT Combat Robotics Club learn through destruction.",
-      "published": "2026-11-04T05:00:00+00:00",
-      "fetched": "2026-11-04T13:20:44.563408+00:00"
     }
   ]
 }
