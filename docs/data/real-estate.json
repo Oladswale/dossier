@@ -1,8 +1,28 @@
 {
   "category": "real-estate",
-  "updated": "2026-12-11T22:31:04.030722+00:00",
+  "updated": "2026-12-12T12:36:30.241144+00:00",
   "count": 150,
   "items": [
+    {
+      "id": "b87f213b96ca92bb",
+      "title": "HBO’s ‘The Gilded Age’ Puts Historic Upstate New York in the Spotlight—and Buyers Are Moving In",
+      "link": "https://www.realtor.com/news/trends/hbo-the-gilded-age-historic-upstate-new-york-cities/",
+      "source": "Realtor.com News",
+      "category": "real-estate",
+      "summary": "The series is shining a spotlight on Troy, Albany, and Schenectady, where historic homes are drawing buyers priced out of New York City.",
+      "published": "2026-12-12T11:05:00+00:00",
+      "fetched": "2026-12-12T12:36:30.240773+00:00"
+    },
+    {
+      "id": "609f995c3db00e8d",
+      "title": "Legendary Hollywood Stuntman Tim Trella’s Contemporary Bell Canyon, CA, Estate To Hit Market for $4.25 Million",
+      "link": "https://www.realtor.com/news/unique-homes/hollywood-stunt-pro-tim-trella-lists-bell-canyon-california-home/",
+      "source": "Realtor.com News",
+      "category": "real-estate",
+      "summary": "Tim Trella, a stuntman with more than 180 Hollywood film credits, is offloading his stunning contemporary home in Southern California.",
+      "published": "2026-12-11T23:19:29+00:00",
+      "fetched": "2026-12-12T12:36:30.240795+00:00"
+    },
     {
       "id": "12844c23eee4ed52",
       "title": "Former MLB Star Clay Buchholz Relists Lavish Texas Megamansion for $10.25 Million—After Slashing More Than $3 Million From Its Original Asking Price",
@@ -12,6 +32,16 @@
       "summary": "Buchholz had most recently been seeking $10.6 million for the dwelling before it was removed from the public market in May.",
       "published": "2026-12-11T22:13:42+00:00",
       "fetched": "2026-12-11T22:31:04.029863+00:00"
+    },
+    {
+      "id": "6171bf8b604e8321",
+      "title": "Florida HOA Tries To Ban Family’s Beloved Christmas Display, Dubbing it ‘Obnoxious’",
+      "link": "https://www.realtor.com/news/trends/florida-hoa-christmas-lights-display-millbrook-manor/",
+      "source": "Realtor.com News",
+      "category": "real-estate",
+      "summary": "A Florida family is fighting to keep their elaborate Christmas display after their HOA threatened to shut it down.",
+      "published": "2026-12-11T21:47:31+00:00",
+      "fetched": "2026-12-12T12:36:30.240819+00:00"
     },
     {
       "id": "f47efd759e2a4592",
@@ -1472,36 +1502,6 @@
       "summary": "Electric fireplaces skip the wood, ash, and chimney mess. Whether they save money depends on what else in the house they let you turn down.",
       "published": "2026-12-03T19:16:31+00:00",
       "fetched": "2026-12-04T09:19:38.953881+00:00"
-    },
-    {
-      "id": "d2d87b8dd5b64b82",
-      "title": "She Sold Everything, Then Bought Duplexes in a City She’s Never Visited: How Violeta Sandoval Built 10 Doors",
-      "link": "https://www.biggerpockets.com/blog/deal-diary-violeta-sandoval",
-      "source": "BiggerPockets Blog",
-      "category": "real-estate",
-      "summary": "Name Violeta Sandoval Location San Antonio, Texas (investing in Milwaukee, Wisconsin, and San Antonio, Texas) Occupation Full-time real estate investor and community builder (military veteran) Assets Five duplexes, 10 doors [ ]",
-      "published": "2026-12-03T18:10:32+00:00",
-      "fetched": "2026-12-04T09:19:38.460033+00:00"
-    },
-    {
-      "id": "96b600400b386157",
-      "title": "Mariska Hargitay Shares Rare Glimpse Into ‘Extraordinary Moments’ With Her 3 Children at Home",
-      "link": "https://www.realtor.com/news/celebrity-real-estate/mariska-hargitay-children-husband-home-life-new-york/",
-      "source": "Realtor.com News",
-      "category": "real-estate",
-      "summary": "The \"Law and Order: Special Victims Unit\" icon is opening up about her family, sharing her most cherished memories.",
-      "published": "2026-12-03T17:56:09+00:00",
-      "fetched": "2026-12-04T09:19:38.953907+00:00"
-    },
-    {
-      "id": "2c40e2d151e57113",
-      "title": "Paris Hilton Reveals She Is Turning Her $63.1 Million Los Angeles Megamansion Into a Testing Ground for Her Own Hotel Empire",
-      "link": "https://www.realtor.com/news/celebrity-real-estate/paris-hilton-turning-los-angeles-home-into-hotel/",
-      "source": "Realtor.com News",
-      "category": "real-estate",
-      "summary": "The hotel heiress, whose endeavors have spanned fragrances to skin care, is preparing to venture into the hospitality industry.",
-      "published": "2026-12-03T17:42:28+00:00",
-      "fetched": "2026-12-04T09:19:38.953932+00:00"
     }
   ]
 }

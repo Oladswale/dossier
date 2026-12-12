@@ -1,8 +1,108 @@
 {
   "category": "entertainment",
-  "updated": "2026-12-11T22:31:02.293236+00:00",
+  "updated": "2026-12-12T12:36:28.448984+00:00",
   "count": 150,
   "items": [
+    {
+      "id": "0c55dbfaf747e05e",
+      "title": "Emmanuel Marre’s ‘A Man of His Time,’ Marine Atlan’s ‘La Gradiva’ Win Louis Delluc Prizes",
+      "link": "https://variety.com/2026/film/global/emmanuel-marres-man-of-his-time-gradiva-louis-delluc-prizes-1236973083/",
+      "source": "Variety",
+      "category": "entertainment",
+      "summary": "Emmanuel Marre s A Man of His Time ( Notre Salut ), a drama set against the backdrop of France s collaborationist Vichy regime, won the prestigious Louis Delluc Prize at a ceremony held in Paris this week. Marine Atlan s La Gradiva, a coming-of-age drama revolving around a group of French teenagers on a school trip to Italy, won [ ]",
+      "published": "2026-12-12T12:32:31+00:00",
+      "fetched": "2026-12-12T12:36:28.142436+00:00"
+    },
+    {
+      "id": "c6e0f24d33765e5d",
+      "title": "France’s Lumiere Awards: ‘La Gradiva’ and ‘De Gaulle’ Lead Nominations",
+      "link": "https://variety.com/2026/film/global/france-lumiere-awards-la-gradiva-de-gaulle-lead-nominations-1236973074/",
+      "source": "Variety",
+      "category": "entertainment",
+      "summary": "Marine Atlan s feature debut La Gradiva and Antonin Baudry s historical epic De Gaulle are leading the nominations for the 32nd Lumiere Awards, France s equivalent to the Golden Globes, with seven and six nods, respectively. Emmanuel Marre s A Man of His Time, Ryusuke Hamaguchi s All of a Sudden and Stéphane Brizé s Un Bon Petit Soldat follow [ ]",
+      "published": "2026-12-12T09:26:46+00:00",
+      "fetched": "2026-12-12T12:36:28.142472+00:00"
+    },
+    {
+      "id": "ce17a764eb09164c",
+      "title": "China Film Archive Bets on AI Restoration as Thai Counterpart Warns of Fabricated Detail",
+      "link": "https://variety.com/2026/film/festivals/china-film-archive-ai-restoration-thai-caution-1236973071/",
+      "source": "Variety",
+      "category": "entertainment",
+      "summary": "The China Film Archive (CFA) presented AI-assisted restoration software it developed in-house at the 8th Hainan Island International Film Festival, while the Thai Film Archive warned that AI can invent details that contradict a film s historical record. Zuo Ying, a restoration expert at the CFA, said the software works in three steps: automated restoration, manual [ ]",
+      "published": "2026-12-12T07:32:44+00:00",
+      "fetched": "2026-12-12T12:36:28.142497+00:00"
+    },
+    {
+      "id": "88fc33211069b900",
+      "title": "Rosie O’Donnell Is Back in the U.S.: ‘It Feels Very Different Than It Did Before I Left’",
+      "link": "https://www.rollingstone.com/tv-movies/tv-movie-news/rosie-odonnell-moved-back-united-states-1235675022/",
+      "source": "Rolling Stone",
+      "category": "entertainment",
+      "summary": "The actor-comedian moved to Ireland shortly before Donald Trump took office for the second time",
+      "published": "2026-12-12T06:16:32+00:00",
+      "fetched": "2026-12-12T12:36:28.297864+00:00"
+    },
+    {
+      "id": "20604ec12ad5ea47",
+      "title": "‘Cable Guy’ Pilot With Jake Johnson, Damon Wayans Jr. Not Moving Forward at Hulu (EXCLUSIVE)",
+      "link": "https://variety.com/2026/tv/news/cable-guy-pilot-jake-johnson-damon-wayans-jr-hulu-scrapped-1236973058/",
+      "source": "Variety",
+      "category": "entertainment",
+      "summary": "The Hulu comedy pilot inspired by The Cable Guy starring Jake Johnson and Damon Wayans Jr. will not be moving forward to series, Variety has learned exclusively. The pilot was originally reported to be in the works at Hulu in June.",
+      "published": "2026-12-12T04:30:00+00:00",
+      "fetched": "2026-12-12T12:36:28.142522+00:00"
+    },
+    {
+      "id": "f7626009699125b4",
+      "title": "Britney Spears Isn’t Crying a River Over Justin Timberlake’s Doc",
+      "link": "https://www.rollingstone.com/music/music-news/britney-spears-justin-timberlake-doc-memoir-excerpt-1235675009/",
+      "source": "Rolling Stone",
+      "category": "entertainment",
+      "summary": "The star took a cheeky jab at her ex's series with a choice excerpt from her memoir, The Woman in Me",
+      "published": "2026-12-12T02:01:16+00:00",
+      "fetched": "2026-12-12T12:36:28.297884+00:00"
+    },
+    {
+      "id": "3484d957d838dd5d",
+      "title": "‘Bad Day’ Review: Cameron Diaz Misses the Mark in a Chaotic Netflix Comedy",
+      "link": "https://variety.com/2026/film/reviews/bad-day-review-cameron-diaz-1236972993/",
+      "source": "Variety",
+      "category": "entertainment",
+      "summary": "Almost all of the right elements exist in “Bad Day” for it to be a good movie: a pedigreed comedy writer and director, a star working firmly in her wheelhouse, a killer supporting cast, and perhaps most importantly, an indefatigable collection of relatable annoyances. So why does it add up to so much less than [ ]",
+      "published": "2026-12-12T01:38:46+00:00",
+      "fetched": "2026-12-12T12:36:28.142557+00:00"
+    },
+    {
+      "id": "fb6603dc3a410fc8",
+      "title": "Screenwriters Larry Karaszewski and Scott Alexander Recount a Brilliant Career in the ‘Anti-Biopic’ Business: ‘Because They’re True Stories, the Wilder, the Better’",
+      "link": "https://variety.com/2026/film/news/larry-karaszewski-scott-alexander-screenwriters-press-club-1236972935/",
+      "source": "Variety",
+      "category": "entertainment",
+      "summary": "It s not just that truth is stranger than fiction, but that truth can be more allowable than fiction, screenwriters Scott Alexander and Larry Karaszewski have found — at least when it comes to getting fewer notes from studio executives, who are less prone to complain about the tone or implausibility of a real-life event. This [ ]",
+      "published": "2026-12-12T01:37:31+00:00",
+      "fetched": "2026-12-12T12:36:28.142587+00:00"
+    },
+    {
+      "id": "4b8fd486e545fcd5",
+      "title": "Denis Villeneuve Explains Bold ‘Dune 3’ Choices, From Aging Up Chalamet to Changing Zendaya’s Arc, and Casting Pattinson as Bond: ‘I Think the Pope Must Have an Opinion’",
+      "link": "https://variety.com/2026/film/awards/denis-villeneuve-dune-3-robert-pattinson-james-bond-1236972528/",
+      "source": "Variety",
+      "category": "entertainment",
+      "summary": "Denis Villeneuve’s own mother has an opinion about James Bond. So do his brothers. And, he suspects, probably even the Pope.",
+      "published": "2026-12-12T00:25:15+00:00",
+      "fetched": "2026-12-12T12:36:28.142618+00:00"
+    },
+    {
+      "id": "3d45d23a97d6078c",
+      "title": "Jesse Eisenberg on Writing Musical Theater Songs for Years Before ‘The Debut,’ and How He Created Julianne Moore’s Big Musical Moment",
+      "link": "https://variety.com/2026/film/features/jesse-eisenberg-the-debut-songs-julianne-moore-1236972911/",
+      "source": "Variety",
+      "category": "entertainment",
+      "summary": "Jesse Eisenberg has been writing musical theater music for 20 years. “I’ve been too shy to show it to people,” he admits in the middle of promoting his latest film, “The Debut.” Eisenberg is somewhere in New York, on his way to an appearance. It’s only in recent years that he’s been a part of [ ]",
+      "published": "2026-12-11T22:45:58+00:00",
+      "fetched": "2026-12-12T12:36:28.142645+00:00"
+    },
     {
       "id": "12ddb21babde1104",
       "title": "The 25+ Best Gifts for In-Laws, According to My Husband’s Wife",
@@ -1402,106 +1502,6 @@
       "summary": "Designed by Deborah Nadoolman Landis, the jacket is one of two the pop icon wore in the celebrated music video for his hit single",
       "published": "2026-12-07T21:05:04+00:00",
       "fetched": "2026-12-08T05:49:53.468994+00:00"
-    },
-    {
-      "id": "1a860069fb4d51e8",
-      "title": "Sexual Assaults Plague Our Campuses. New York City Is Holding Colleges to Account",
-      "link": "https://www.rollingstone.com/politics/political-commentary/sexual-assault-on-campus-new-york-city-hearing-reform-1235670671/",
-      "source": "Rolling Stone",
-      "category": "entertainment",
-      "summary": "Two recent cases of drug-fueled abuse — one fatal — show that higher-education institutions and the federal government are failing to protect students from harm. Now, the City Council is demanding answers",
-      "published": "2026-12-07T17:37:52+00:00",
-      "fetched": "2026-12-07T17:40:06.475187+00:00"
-    },
-    {
-      "id": "f496893429e2fc2c",
-      "title": "Golden Globe Reactions: Inde Navarrette Played ‘GTA 6’ to Calm Her Nerves, John Leguizamo ‘Emotional’ After First Nod in Three Decades and More",
-      "link": "https://variety.com/lists/golden-globes-reactions-nominations-2027/",
-      "source": "Variety",
-      "category": "entertainment",
-      "summary": "The lead-up to Golden Globe nominations can be quite anxiety-inducing, so first-time nominee Inde Navarrette turned to video games to quell her nerves. Last night I was so nervous, the Obsession star told Variety after her nomination for best actress in a motion picture (musical or comedy) was announced. I was playing GTA 6 to [ ]",
-      "published": "2026-12-07T17:35:15+00:00",
-      "fetched": "2026-12-07T17:40:06.254862+00:00"
-    },
-    {
-      "id": "721d34fa27e71b76",
-      "title": "‘The Simpsons Movie 2’ Trailer Parodies ‘Avengers: Doomsday’ With Homer as Captain America, Reveals Title ‘The Simpsons vs. The Future’",
-      "link": "https://variety.com/2026/tv/news/simpsons-movie-2-trailer-avengers-doomsday-1236825406/",
-      "source": "Variety",
-      "category": "entertainment",
-      "summary": "Simpsons, assemble! Homer and Bart Simpson spoof Avengers: Doomsday with the first trailer for The Simpsons vs. The Future: The Movie, releasing in theaters on Sept.",
-      "published": "2026-12-07T17:17:07+00:00",
-      "fetched": "2026-12-07T17:40:06.254907+00:00"
-    },
-    {
-      "id": "e540586b8a01da68",
-      "title": "Search Resumes for Missing Malaysia Airways Flight MH370",
-      "link": "https://www.rollingstone.com/culture/culture-news/malaysia-airways-mh370-search-resumes-missing-flight-1235670974/",
-      "source": "Rolling Stone",
-      "category": "entertainment",
-      "summary": "The exploration firm Ocean Infinity will launch another hunt in the southern Indian Ocean in hopes of recovering the jet that vanished in 2014",
-      "published": "2026-12-07T16:53:02+00:00",
-      "fetched": "2026-12-07T17:40:06.475213+00:00"
-    },
-    {
-      "id": "33cf854d68d03e3e",
-      "title": "Nielsen Restructures, With Divisions Focused on Measurement and AI",
-      "link": "https://variety.com/2026/tv/news/nielsen-restructures-measurement-ai-1236967788/",
-      "source": "Variety",
-      "category": "entertainment",
-      "summary": "Media-measurement giant Nielsen said Monday it would restructure the privately held company into four distinct units, with one focused on its traditional audience tabulation, and others devoted to AI, digital efforts and metadata. Under the new plan, the company will consist of four units, each lead by a different operating executive. Karthik Rao, who has [ ]",
-      "published": "2026-12-07T16:51:28+00:00",
-      "fetched": "2026-12-07T17:40:06.254939+00:00"
-    },
-    {
-      "id": "f3f73f4f1b558108",
-      "title": "Trump Raids Children’s Lawsuit Settlement to Pay for Triumphal Arch",
-      "link": "https://www.rollingstone.com/politics/politics-news/trump-tiktok-lawsuit-settlement-triumphal-arch-1235670975/",
-      "source": "Rolling Stone",
-      "category": "entertainment",
-      "summary": "The administration is dipping into a $300 million dollar child privacy settlement paid by TikTok to fund the presidents vanity project",
-      "published": "2026-12-07T16:34:08+00:00",
-      "fetched": "2026-12-07T17:40:06.475236+00:00"
-    },
-    {
-      "id": "099b0e2cff0ecac0",
-      "title": "‘The Sopranos’ Remastered: HBO Max Now Streaming Iconic Series in 4K Ultra HD",
-      "link": "https://variety.com/2026/tv/news/the-sopranos-remastered-4k-ultra-hd-hbo-max-1236967762/",
-      "source": "Variety",
-      "category": "entertainment",
-      "summary": "The Sopranos is now available to stream in 4K Ultra HD on HBO Max. All six seasons of the seminal series are now available in the display resolution in nearly all global markets on supported devices for select subscription plans. The Sopranos creator David Chase took part in the restoration process to preserve the show s [ ]",
-      "published": "2026-12-07T16:31:55+00:00",
-      "fetched": "2026-12-07T17:40:06.254973+00:00"
-    },
-    {
-      "id": "3063e04a6ddb121e",
-      "title": "Limp Bizkit Honors Fan Who Died at 2001 Show, Brings Father Onstage",
-      "link": "https://www.rollingstone.com/music/music-news/limp-bizkit-honors-fan-2001-show-1235670912/",
-      "source": "Rolling Stone",
-      "category": "entertainment",
-      "summary": "The band brought Jessica Michalik’s father onstage at Good Things Sydney, 25 years after Michalik died during their Big Day Out set",
-      "published": "2026-12-07T16:26:46+00:00",
-      "fetched": "2026-12-07T17:40:06.475257+00:00"
-    },
-    {
-      "id": "cd6ca1943c53f7d8",
-      "title": "Why ‘You Can See Everything’ Only Earned One Golden Globe Nomination",
-      "link": "https://www.rollingstone.com/tv-movies/tv-movie-news/you-can-see-everything-golden-globes-snub-explained-1235670887/",
-      "source": "Rolling Stone",
-      "category": "entertainment",
-      "summary": "The film picked up a lone nod for Cinematic and Box Office Achievement because docs are ineligible to compete in the other film categories",
-      "published": "2026-12-07T16:05:23+00:00",
-      "fetched": "2026-12-07T17:40:06.475278+00:00"
-    },
-    {
-      "id": "708e2b8068fbb024",
-      "title": "The Strangest Pop Culture Scandals of 2026: Ed Sheeran, Sydney Sweeney, Elizabeth Holmes and More",
-      "link": "https://variety.com/lists/pop-culture-scandals-2026-ed-sheeran-sydney-sweeney-elizabeth-holmes-jensen-huang/",
-      "source": "Variety",
-      "category": "entertainment",
-      "summary": "What a long, strange year it’s been. It began with the Beckhams’ very unfortunate (and very public) family rift and a Wall Street Journal op-ed by Kanye West attributing his past several years of virulent antisemitism to a decades-old car accident. Blake Lively and Justin Baldoni reached a settlement in their legal saga over “It [ ]",
-      "published": "2026-12-07T16:00:00+00:00",
-      "fetched": "2026-12-07T17:40:06.255011+00:00"
     }
   ]
 }
