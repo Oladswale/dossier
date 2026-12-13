@@ -1,8 +1,48 @@
 {
   "category": "real-estate",
-  "updated": "2026-12-12T12:36:30.241144+00:00",
+  "updated": "2026-12-13T07:06:31.539630+00:00",
   "count": 150,
   "items": [
+    {
+      "id": "b7e189ebc69fc436",
+      "title": "A $14 Million Lake Tahoe Compound With Its Own Private Skate Park and Nine-Car Garage Hits the Market",
+      "link": "https://www.realtor.com/news/unique-homes/14m-martis-camp-lake-tahoe-compound/",
+      "source": "Realtor.com News",
+      "category": "real-estate",
+      "summary": "Tour a Martis Camp estate near Lake Tahoe featuring a private skate park, glass walkways, guest house, and nine-car garage on 2.88 acres.",
+      "published": "2026-12-12T16:04:00+00:00",
+      "fetched": "2026-12-13T07:06:31.539066+00:00"
+    },
+    {
+      "id": "8f3333429b5ee652",
+      "title": "A Massive 2-Story Barn Anchors This Oasis Built as a Multigenerational Compound",
+      "link": "https://www.realtor.com/news/unique-homes/austin-mn-33-acre-estate-barn-oasis/",
+      "source": "Realtor.com News",
+      "category": "real-estate",
+      "summary": "Explore a $1.295 million Austin, MN, estate featuring 33 wooded acres, a resort-style pool oasis, and a renovated two-story barn.",
+      "published": "2026-12-12T15:30:00+00:00",
+      "fetched": "2026-12-13T07:06:31.539095+00:00"
+    },
+    {
+      "id": "37e8c2dde3b70d9f",
+      "title": "Why This $3.8 Million Lake Tahoe Cabin Could Pay for Itself—And Its 6,000 Hours of Custom Woodwork",
+      "link": "https://www.realtor.com/news/unique-homes/stateline-lake-tahoe-cabin-custom-woodwork-for-sale/",
+      "source": "Realtor.com News",
+      "category": "real-estate",
+      "summary": "Tour a $3.8M Stateline, NV cabin transformed by 6,000 hours of custom woodwork, featuring 7 bedrooms and privacy near Heavenly Resort.",
+      "published": "2026-12-12T14:15:00+00:00",
+      "fetched": "2026-12-13T07:06:31.539123+00:00"
+    },
+    {
+      "id": "a605414d3f73dee3",
+      "title": "‘The Body’ Set Decorator Reveals The Trick to Crafting Nostalgic Millennial Teenage Bedrooms",
+      "link": "https://www.realtor.com/news/celebrity-real-estate/the-body-netflix-set-decorator-nostalgic-teen-bedrooms-interview/",
+      "source": "Realtor.com News",
+      "category": "real-estate",
+      "summary": "Laura Keightley spills the secrets of her layered approach to set decoration in Season 1 of Netflix's psychological drama.",
+      "published": "2026-12-12T13:33:00+00:00",
+      "fetched": "2026-12-13T07:06:31.539147+00:00"
+    },
     {
       "id": "b87f213b96ca92bb",
       "title": "HBO’s ‘The Gilded Age’ Puts Historic Upstate New York in the Spotlight—and Buyers Are Moving In",
@@ -1462,46 +1502,6 @@
       "summary": "The actress took to Instagram on Dec. 2 to reveal that she and the comedian, 44, had embarked on their first Elf on the Shelf adventure.",
       "published": "2026-12-03T20:35:02+00:00",
       "fetched": "2026-12-04T09:19:38.953782+00:00"
-    },
-    {
-      "id": "eb5bfa05b41b3d6a",
-      "title": "Trump Signs Permit Reform Bill To Speed Up Construction of Infrastructure and Housing",
-      "link": "https://www.realtor.com/news/real-estate-news/trump-signs-baaja-permitting-reform-law/",
-      "source": "Realtor.com News",
-      "category": "real-estate",
-      "summary": "President Donald Trump signed into law a sweeping reform of the nation's permit system, paring back environmental and historic protections.",
-      "published": "2026-12-03T20:20:47+00:00",
-      "fetched": "2026-12-04T09:19:38.953807+00:00"
-    },
-    {
-      "id": "bddeedf1ab92b879",
-      "title": "Homebuyers Are Increasingly Staying Closer to Their Old Home as Out-of-State Moves Dip",
-      "link": "https://www.realtor.com/news/trends/homebuyers-moving-distance-nar-survey-2026/",
-      "source": "Realtor.com News",
-      "category": "real-estate",
-      "summary": "A study from the National Association of Realtors found that fewer people are moving out of state when they purchase a new home.",
-      "published": "2026-12-03T20:14:20+00:00",
-      "fetched": "2026-12-04T09:19:38.953832+00:00"
-    },
-    {
-      "id": "c9221d2a8c15379f",
-      "title": "EXCLUSIVE: Kirk Cousins Trims the Asking Price on His Georgia Home After Trade to Minnesota Vikings",
-      "link": "https://www.realtor.com/news/sports/kirk-cousins-slashes-price-of-georgia-home-minnesota-vikings/",
-      "source": "Realtor.com News",
-      "category": "real-estate",
-      "summary": "The trade moved Cousins, 38, his wife, Julie Hampton, and their two kids back to the Land of 10,000 Lakes.",
-      "published": "2026-12-03T19:33:58+00:00",
-      "fetched": "2026-12-04T09:19:38.953855+00:00"
-    },
-    {
-      "id": "17f96389172086d9",
-      "title": "Can a ‘Fake’ Fireplace Slash Your Winter Bills?",
-      "link": "https://www.realtor.com/advice/home-improvement/electric-fireplace-winter-heating-bills/",
-      "source": "Realtor.com News",
-      "category": "real-estate",
-      "summary": "Electric fireplaces skip the wood, ash, and chimney mess. Whether they save money depends on what else in the house they let you turn down.",
-      "published": "2026-12-03T19:16:31+00:00",
-      "fetched": "2026-12-04T09:19:38.953881+00:00"
     }
   ]
 }

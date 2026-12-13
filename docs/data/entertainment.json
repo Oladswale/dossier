@@ -1,8 +1,208 @@
 {
   "category": "entertainment",
-  "updated": "2026-12-12T12:36:28.448984+00:00",
+  "updated": "2026-12-13T07:06:29.905791+00:00",
   "count": 150,
   "items": [
+    {
+      "id": "3a24e7a35eced96a",
+      "title": "‘SNL’ Weekend Update Mocks Jensen Huang’s ‘Parole’ Check-Ins With Congress",
+      "link": "https://www.rollingstone.com/tv-movies/tv-movie-news/snl-weekend-update-mocks-jensen-huang-nvidia-parole-congress-1235675133/",
+      "source": "Rolling Stone",
+      "category": "entertainment",
+      "summary": "\"To quote Nvidia's HR department: We've got to talk about Jensen Huang again,\" Colin Jost jokes",
+      "published": "2026-12-13T06:15:11+00:00",
+      "fetched": "2026-12-13T07:06:29.766691+00:00"
+    },
+    {
+      "id": "9744d9f9ae247226",
+      "title": "‘SNL’ Weekend Update Rips Into Former Israel PM Benjamin Netanyahu",
+      "link": "https://variety.com/2026/tv/news/snl-weekend-update-benjamin-netanyahu-mockery-1236973317/",
+      "source": "Variety",
+      "category": "entertainment",
+      "summary": "Despite a game host in Robert De Niro, this week’s “Saturday Night Live” was a pretty brutal affair, from its uninspired cold open sending up the White House Christmas party and opening monologue-turned-digital short riffing on “Taxi Driver” to, in one of the night’s better sketches, some anticipated Trump-bashing from one of his biggest haters. [ ]",
+      "published": "2026-12-13T06:07:13+00:00",
+      "fetched": "2026-12-13T07:06:29.505511+00:00"
+    },
+    {
+      "id": "6c3ff2f7f4ce66f8",
+      "title": "Mick Jagger Dons Drag in Shock ‘SNL’ Cameo as the Virgin Mary’s Mother",
+      "link": "https://variety.com/2026/tv/news/mick-jagger-virgin-mary-mother-snl-christmas-sketch-1236973313/",
+      "source": "Variety",
+      "category": "entertainment",
+      "summary": "Mick Jagger made a special appearance (in drag) on this week s Saturday Night Live, playing none other than the mother of the Virgin Mary. Jagger and this week s host, Robert De Niro, played Mary s parents, who come to visit Mary (Ashley Padilla) and Joseph (Mikey Day) in the manger after the birth of Jesus. Needless [ ]",
+      "published": "2026-12-13T06:02:44+00:00",
+      "fetched": "2026-12-13T07:06:29.505557+00:00"
+    },
+    {
+      "id": "8a7a99fc8c2a1d95",
+      "title": "‘SNL’ Host Robert De Niro Bashes Trump: ‘Trump Is Destroying This Country!’",
+      "link": "https://variety.com/2026/tv/news/robert-de-niro-snl-bash-trupm-destroying-this-country-1236973308/",
+      "source": "Variety",
+      "category": "entertainment",
+      "summary": "After a laugh-free cold open riffing on the White House Christmas party and an opening monologue that devolved into a digital short sending up “Taxi Driver,” host Robert De Niro sat down for an “SNL” sketch called “You Talkin’ to Me?” that saw the screen icon host a mock talk show where he played a [ ]",
+      "published": "2026-12-13T05:27:26+00:00",
+      "fetched": "2026-12-13T07:06:29.505609+00:00"
+    },
+    {
+      "id": "bd62503d2f5f9f0b",
+      "title": "‘SNL’ Cold Open: Pete Hegseth’s Christmas Party Toast Crumbles",
+      "link": "https://www.rollingstone.com/tv-movies/tv-movie-news/snl-cold-open-pete-hegseth-christmas-party-toast-crumbles-1235675135/",
+      "source": "Rolling Stone",
+      "category": "entertainment",
+      "summary": "The Defense secretary is one of many at the White House gathering whose holiday toast comes up short",
+      "published": "2026-12-13T05:16:05+00:00",
+      "fetched": "2026-12-13T07:06:29.766721+00:00"
+    },
+    {
+      "id": "ee5b643a9519f518",
+      "title": "‘SNL’ Host Robert De Niro Channels ‘Taxi Driver’ in Gonzo Opening Monologue",
+      "link": "https://variety.com/2026/tv/news/snl-robert-de-niro-taxi-driver-violent-opening-monologue-1236973300/",
+      "source": "Variety",
+      "category": "entertainment",
+      "summary": "It’s been 16 years since screen icon Robert De Niro last hosted “Saturday Night Live” — so long ago that the musical guest was Diddy-Dirty Money, whose disgraced frontman is now serving time behind bars for “transportation to engage in prostitution.” Well, live from New York on Saturday Night, the actor who formerly played Robert [ ]",
+      "published": "2026-12-13T04:56:42+00:00",
+      "fetched": "2026-12-13T07:06:29.505651+00:00"
+    },
+    {
+      "id": "5c2c74a36ae6fa41",
+      "title": "‘SNL’ Cold Open Sees Aziz Ansari’s Kash Patel, Colin Jost’s Pete Hegseth Make Fools of Themselves at White House Holiday Party",
+      "link": "https://variety.com/2026/tv/news/snl-cold-open-aziz-ansari-kash-patel-colin-jost-hegseth-1236973296/",
+      "source": "Variety",
+      "category": "entertainment",
+      "summary": "This week s Saturday Night Live cold open took place at the White House but without President Trump. Instead, Trump s administration enjoys a holiday party without him and they couldn t be happier. Secretary of State Marco Rubio (Marcello Hernández) double checks Trump really is gone before slipping into Feliz Navidad.",
+      "published": "2026-12-13T04:55:21+00:00",
+      "fetched": "2026-12-13T07:06:29.505696+00:00"
+    },
+    {
+      "id": "a4d3a17ff856f0fe",
+      "title": "‘Zero A.D.: The Birth of Christ’ Review: A Handsome but Dreary Nativity Story",
+      "link": "https://variety.com/2026/film/reviews/zero-a-d-the-birth-of-christ-review-1236972477/",
+      "source": "Variety",
+      "category": "entertainment",
+      "summary": "For any Christian families who haven t got their fill of the Nativity from this year s round of Sunday school pageants, Zero A.D.: The Birth of Christ offers an extra iteration of the story — beefed up with some adjacent Biblical drama and PG-13 bloodshed, and rather more glossily presented than your average church play, with [ ]",
+      "published": "2026-12-13T01:21:09+00:00",
+      "fetched": "2026-12-13T07:06:29.505736+00:00"
+    },
+    {
+      "id": "bc0974d22faeb3f6",
+      "title": "Quentin Tarantino Says It’s Hard to Find ‘Real Men’ in Hollywood Today: ‘I Could Throw Rocks All Day’ And Not Get One",
+      "link": "https://variety.com/2026/film/news/quentin-tarantino-real-men-hollywood-1236973250/",
+      "source": "Variety",
+      "category": "entertainment",
+      "summary": "Quentin Tarantino is reflecting on the “real men” of 1950s Hollywood — and how different modern leading men are from them. The director spoke with host Conrad Flynn on a recent episode of “The Flynn Effect” podcast about his casting process and a few of his favorite ‘50s actors, including Ralph Meeker and Aldo Ray. [ ]",
+      "published": "2026-12-13T00:05:59+00:00",
+      "fetched": "2026-12-13T07:06:29.505778+00:00"
+    },
+    {
+      "id": "8c867d0a2ea82d83",
+      "title": "Tracy Marander, ‘The Unsung Hero of Nirvana’ Who Photographed ‘Bleach’ Cover, Dead at 61",
+      "link": "https://www.rollingstone.com/music/music-news/tracy-marander-kurt-cobain-girlfriend-bleach-cover-dead-1235662081/",
+      "source": "Rolling Stone",
+      "category": "entertainment",
+      "summary": "Early supporter and Kurt Cobain's ex-girlfriend inspired band's pivotal song \"About a Girl\"",
+      "published": "2026-12-12T23:58:12+00:00",
+      "fetched": "2026-12-13T07:06:29.766744+00:00"
+    },
+    {
+      "id": "fa37b628eeca1ebc",
+      "title": "‘Harry Potter’ Actor Arabella Stanton Says Emma Watson ‘Hasn’t Reached Out’ Yet, but She Hopes to ‘Chat About Hermione’ in the Future: ‘It Would Be Great’",
+      "link": "https://variety.com/2026/tv/news/harry-potter-actor-emma-watson-hasnt-reached-out-hermione-1236973256/",
+      "source": "Variety",
+      "category": "entertainment",
+      "summary": "Arabella Stanton, who will soon hit the screen as Hermione Granger in HBO’s “Harry Potter” series, recently revealed she s yet to hear from her predecessor Emma Watson. “Emma hasn’t reached out to me yet, but I hope I’ll meet her in the future and we can have a chat about Hermione and how she’s played [ ]",
+      "published": "2026-12-12T23:56:12+00:00",
+      "fetched": "2026-12-13T07:06:29.505821+00:00"
+    },
+    {
+      "id": "c271e81999f236fa",
+      "title": "Official ‘Home Alone’ Figurines Back in Stock for the Holidays, Amidst Host of New Movie Merch",
+      "link": "https://www.rollingstone.com/product-recommendations/lifestyle/home-alone-little-people-collectors-set-merch-buy-online-1235675168/",
+      "source": "Rolling Stone",
+      "category": "entertainment",
+      "summary": "Shop official figurines, apparel, and accessories inspired by the 1990 holiday hit",
+      "published": "2026-12-12T22:56:35+00:00",
+      "fetched": "2026-12-13T07:06:29.766766+00:00"
+    },
+    {
+      "id": "d91e034ed6b918e2",
+      "title": "Joe Carnahan Says He Wrote a ‘Bad Boys 5’ Script in Three Weeks Using AI as a ‘Research Assistant’: ‘It’s Extraordinary’",
+      "link": "https://variety.com/2026/film/news/joe-carnahan-wrote-bad-boys-5-script-ai-1236973235/",
+      "source": "Variety",
+      "category": "entertainment",
+      "summary": "“The Rip” writer-director Joe Carnahan recently opened up about his relationship with AI, including how he used the technology to help pen the script for a forthcoming “Bad Boys 5.” On a recent episode of “The Bulwark” podcast, the director discussed what technology he feels has made his work easier, or conversely, more difficult. “They [ ]",
+      "published": "2026-12-12T22:10:45+00:00",
+      "fetched": "2026-12-13T07:06:29.505863+00:00"
+    },
+    {
+      "id": "914516f6b209aac7",
+      "title": "Brian Thompson’s Family Describes Grieving His Death While People Celebrated His Murder",
+      "link": "https://www.rollingstone.com/culture/culture-news/brian-thompson-family-federal-judge-letters-sentencing-1235675182/",
+      "source": "Rolling Stone",
+      "category": "entertainment",
+      "summary": "The United Healthcare CEO’s family and friends speak out in letters to a federal judge, asking her to sentence Luigi Mangione to life in prison without parole",
+      "published": "2026-12-12T21:35:55+00:00",
+      "fetched": "2026-12-13T07:06:29.766794+00:00"
+    },
+    {
+      "id": "4ea6a695792928b1",
+      "title": "Post Malone on His New ‘Nerd’ Video Game, Being Blocked by Etsy and What ‘Star Wars’ Magic: The Gathering Card He Would Buy for $1 Million",
+      "link": "https://variety.com/2026/gaming/news/post-malone-magic-the-gathering-new-game-star-cards-etsy-1236973053/",
+      "source": "Variety",
+      "category": "entertainment",
+      "summary": "Post Malone is a self-proclaimed “giant nerd” who has decided to take his love for tabletop collectible card games to a whole new level by creating his own deck-building strategy video game. On Thursday, Malone (born Austin Post) took the stage at the 2026 Game Awards in Los Angeles to reveal his new project, “Sundown,” [ ]",
+      "published": "2026-12-12T21:27:28+00:00",
+      "fetched": "2026-12-13T07:06:29.505903+00:00"
+    },
+    {
+      "id": "617f5b299a9b6ede",
+      "title": "Azealia Banks Concert ‘Postponed’ After Racist Comments About Man Killed in Subway Attack",
+      "link": "https://www.rollingstone.com/music/music-news/azealia-banks-show-postponed-racist-comments-subway-attack-1235675165/",
+      "source": "Rolling Stone",
+      "category": "entertainment",
+      "summary": "New York politicians called for cancelation of rapper's Sony Hall show on Dec. 14 following Banks' \"dehumanizing comments\" about \"Jacky\" Liang",
+      "published": "2026-12-12T21:09:27+00:00",
+      "fetched": "2026-12-13T07:06:29.766818+00:00"
+    },
+    {
+      "id": "749dbb1346f702e1",
+      "title": "UFC 335 Livestream: How to Watch Oliveira vs. Lopes Online",
+      "link": "https://www.rollingstone.com/tv-movies/tv-movie-news/where-to-livestream-ufc-335-oliveira-vs-lopes-online-1235674390/",
+      "source": "Rolling Stone",
+      "category": "entertainment",
+      "summary": "Diego Lopes moves up to lightweight on Saturday for a shot at Charles Oliveira’s BMF title",
+      "published": "2026-12-12T21:00:00+00:00",
+      "fetched": "2026-12-13T07:06:29.766839+00:00"
+    },
+    {
+      "id": "3a3cc5709c55fd77",
+      "title": "Viral Japanese Macaque Punch Remembered As ‘Happy Little Monkey’ in New Children’s Book",
+      "link": "https://www.rollingstone.com/product-recommendations/books/punch-monkey-death-childrens-picture-story-book-read-online-1235674956/",
+      "source": "Rolling Stone",
+      "category": "entertainment",
+      "summary": "The baby monkey who went viral after being photographed with a stuffed orangutan, died on Dec. 11",
+      "published": "2026-12-12T20:19:46+00:00",
+      "fetched": "2026-12-13T07:06:29.766863+00:00"
+    },
+    {
+      "id": "21fe493eb14c509d",
+      "title": "Al Leong, Actor Who Played Henchman in ‘Die Hard’ and ‘Lethal Weapon,’ Dead at 74",
+      "link": "https://www.rollingstone.com/tv-movies/tv-movie-news/al-leong-actor-henchman-die-hard-lethal-weapon-dead-obit-1235675139/",
+      "source": "Rolling Stone",
+      "category": "entertainment",
+      "summary": "Martial artist and stuntman dubbed \"the Most Killed Man in Hollywood\" also appeared in Bill Ted’s Excellent Adventure and Big Trouble in Little China,",
+      "published": "2026-12-12T17:26:09+00:00",
+      "fetched": "2026-12-13T07:06:29.766891+00:00"
+    },
+    {
+      "id": "a216a3c1a75ea601",
+      "title": "Army–Navy Livestream: How to Watch the College Football Game Free",
+      "link": "https://www.rollingstone.com/tv-movies/tv-movie-news/watch-army-navy-football-game-online-free-livestream-1235674785/",
+      "source": "Rolling Stone",
+      "category": "entertainment",
+      "summary": "The Midshipmen face the Black Knights on Saturday in the 127th edition of the rivalry game",
+      "published": "2026-12-12T16:00:00+00:00",
+      "fetched": "2026-12-13T07:06:29.766911+00:00"
+    },
     {
       "id": "0c55dbfaf747e05e",
       "title": "Emmanuel Marre’s ‘A Man of His Time,’ Marine Atlan’s ‘La Gradiva’ Win Louis Delluc Prizes",
@@ -1302,206 +1502,6 @@
       "summary": "From Karol G to Chuwi to Akriila, Spanish-language artists expanded their vision and pushed the genre into bold directions",
       "published": "2026-12-08T15:00:00+00:00",
       "fetched": "2026-12-08T17:16:48.535676+00:00"
-    },
-    {
-      "id": "2692066b6eb60617",
-      "title": "Jon Stewart Slams Nvidia CEO Jensen Huang and Performs ‘Oppenheimer’-Inspired AI Monologue: It May ‘Destroy the World,’ But We ‘Have Quarterly Earnings Reports to Think About’",
-      "link": "https://variety.com/2026/tv/news/jon-stewart-daily-show-jensen-huang-nvidia-oppenheimer-1236968472/",
-      "source": "Variety",
-      "category": "entertainment",
-      "summary": "On Monday night’s episode of “The Daily Show,” Jon Stewart once again took aim at Nvidia CEO Jensen Huang, this time focusing on the ousted-then-reinstated exec’s recent congressional hearing. “The country still finds itself immersed in the scandal of one video founder Jensen Huang, who runs a trillion-dollar tech company while dressing like his own [ ]",
-      "published": "2026-12-08T05:14:27+00:00",
-      "fetched": "2026-12-08T05:49:53.356001+00:00"
-    },
-    {
-      "id": "7fc61790fe174363",
-      "title": "Mike Love’s Cause of Death Revealed",
-      "link": "https://www.rollingstone.com/music/music-news/mike-love-beach-boys-cause-death-revealed-1235666299/",
-      "source": "Rolling Stone",
-      "category": "entertainment",
-      "summary": "The Beach Boys’ longtime lead singer, who played his last concert in October, was 85",
-      "published": "2026-12-08T04:04:00+00:00",
-      "fetched": "2026-12-08T05:49:53.468779+00:00"
-    },
-    {
-      "id": "0708200c934290bf",
-      "title": "Thor’s ‘Avengers: Doomsday’ Speech Was Written the ‘Day Before’ Filming, Says Chris Hemsworth: ‘It Was Quite Pivotal’ for ‘My Arc in the Film’",
-      "link": "https://variety.com/2026/film/news/thor-avengers-doomsday-chris-hemsworth-1236968450/",
-      "source": "Variety",
-      "category": "entertainment",
-      "summary": "Chris Hemsworth recently revealed that Thor’s “pivotal” “Avengers: Doomsday” speech — partially featured in previous trailers — was written the “day before” filming. “I don’t know what half of you do; I don’t even know who half of you are. Put aside your petty squabbles.",
-      "published": "2026-12-08T03:15:33+00:00",
-      "fetched": "2026-12-08T05:49:53.356049+00:00"
-    },
-    {
-      "id": "ff5e9247e3e5a20f",
-      "title": "Mariah Carey, John Legend, and Lainey Wilson to Perform at Super Bowl LXI Pregame Show",
-      "link": "https://www.rollingstone.com/music/music-news/mariah-carey-john-legend-lainey-wilson-super-bowl-pregame-show-1235671491/",
-      "source": "Rolling Stone",
-      "category": "entertainment",
-      "summary": "The three artists will take the stage at SoFi Stadium in Los Angeles ahead of Jay-Z's headlining halftime gig",
-      "published": "2026-12-08T03:00:29+00:00",
-      "fetched": "2026-12-08T05:49:53.468806+00:00"
-    },
-    {
-      "id": "3e03423e589daa2d",
-      "title": "Mariah Carey to Sing National Anthem at Super Bowl; John Legend and Lainey Wilson Also Set to Perform",
-      "link": "https://variety.com/2026/music/news/mariah-carey-to-perform-national-anthem-super-bowl-lxi-1236968376/",
-      "source": "Variety",
-      "category": "entertainment",
-      "summary": "Mariah Carey will perform the National Anthem at Super Bowl LXI, taking place on February 14, 2027, at SoFi Stadium in Inglewood, California. The announcement was made during Monday Night Football and marks a return to the Super Bowl field for Carey, who sang The Star-Spangled Banner at the Louisiana Superdome in New Orleans back [ ]",
-      "published": "2026-12-08T02:57:50+00:00",
-      "fetched": "2026-12-08T05:49:53.356084+00:00"
-    },
-    {
-      "id": "2a00dcb35604eb76",
-      "title": "Adam McKay Says His Jeffrey Epstein TV Series Was Rejected By ‘Every Single’ Studio, Streamer and Network: ‘There Is a Minefield of Subjects In Hollywood You Have to Avoid’",
-      "link": "https://variety.com/2026/tv/news/adam-mckay-jeffrey-epstein-series-rejected-every-studio-1236968421/",
-      "source": "Variety",
-      "category": "entertainment",
-      "summary": "Director Adam McKay recently recounted how his Jeffrey Epstein miniseries was passed on by “every single” studio, streamer and network the team pitched, despite having Oscar-winning actress Laura Dern attatched to star. The producer attributed the rejection to there being a “minefield of subjects” creatives must avoid when trying to get things financed in Hollywood. [ ]",
-      "published": "2026-12-08T02:33:10+00:00",
-      "fetched": "2026-12-08T05:49:53.356128+00:00"
-    },
-    {
-      "id": "352bf7c2843fe0f7",
-      "title": "How to Pack for a Trip: A Men’s Guide to Travel Clothing",
-      "link": "https://www.rollingstone.com/product-recommendations/style/best-travel-clothing-packing-list-men-1235552975/",
-      "source": "Rolling Stone",
-      "category": "entertainment",
-      "summary": "Here’s how to build a versatile, stylish travel wardrobe with affordable pieces",
-      "published": "2026-12-08T01:47:00+00:00",
-      "fetched": "2026-12-08T05:49:53.468840+00:00"
-    },
-    {
-      "id": "0920aba5749af81c",
-      "title": "The U.S. Produced Steel Pennies During World War II: This Collectible Set Is Bringing the ‘Wartime Cent’ Back",
-      "link": "https://www.rollingstone.com/product-recommendations/lifestyle/steel-penny-wartime-lincoln-cent-us-mint-coin-set-buy-online-1235670643/",
-      "source": "Rolling Stone",
-      "category": "entertainment",
-      "summary": "The demands for copper to support the war effort led the U.S. Mint to begin producing zinc-coated steel coins in 1943",
-      "published": "2026-12-08T01:35:28+00:00",
-      "fetched": "2026-12-08T05:49:53.468865+00:00"
-    },
-    {
-      "id": "72efa788947fa83a",
-      "title": "The 25 Best Travel Gifts, According to An Editor Who Traveled More Than 100 Days This Year",
-      "link": "https://www.rollingstone.com/product-recommendations/lifestyle/best-gifts-for-travelers-2026-top-travel-products-accessories-1235670637/",
-      "source": "Rolling Stone",
-      "category": "entertainment",
-      "summary": "From top travel tech to unique accessories, we've rounded up 20+ gifts to simplify their journeys and elevate their stays",
-      "published": "2026-12-08T01:29:16+00:00",
-      "fetched": "2026-12-08T05:49:53.468886+00:00"
-    },
-    {
-      "id": "ee0caeabaca7e0bf",
-      "title": "Sinclair Promotes Adam Ware to Executive VP of Programming and Content Strategy",
-      "link": "https://variety.com/2026/tv/news/adam-ware-sinclair-promote-executive-vp-content-stategy-1236968355/",
-      "source": "Variety",
-      "category": "entertainment",
-      "summary": "Adam Ware has been promoted to executive VP of programming and content strategy for Sinclair Broadcast Group. Ware, who is based in Los Angeles, oversees programming decisions for the Baltimore-based Sinclair station group that encompasses a vast platform of 181 stations serving 79 markets. Ware also steers Sinclair’s Growth Networks unit that includes themed digital [ ]",
-      "published": "2026-12-08T00:57:50+00:00",
-      "fetched": "2026-12-08T05:49:53.356165+00:00"
-    },
-    {
-      "id": "ec211a594b1397bb",
-      "title": "‘SNL U.K.’ and ‘FIFA World Cup’ Among Royal Television Society Craft and Design Award Winners",
-      "link": "https://variety.com/2026/artisans/news/royal-television-society-craft-and-design-award-winners-1236968358/",
-      "source": "Variety",
-      "category": "entertainment",
-      "summary": "“Saturday Night Live U.K.,” “FIFA World Cup” and “House of the Dragon” are among the Royal Television Society Craft Design Award winners. The BBC led with 15 awards across both the scripted and unscripted categories. Series 23 of “Strictly Come Dancing” received two awards in the multi-camera categories for Director and Lighting, and “Lord [ ]",
-      "published": "2026-12-08T00:55:29+00:00",
-      "fetched": "2026-12-08T05:49:53.356203+00:00"
-    },
-    {
-      "id": "eb7ba0153bb31eac",
-      "title": "‘Culinary Class Wars’ Season 3 Swaps Solo Chefs for Restaurant Teams, Sets January Premiere on Netflix",
-      "link": "https://variety.com/2026/tv/news/culinary-class-wars-season-3-team-based-january-premiere-1236967509/",
-      "source": "Variety",
-      "category": "entertainment",
-      "summary": "Culinary Class Wars will return to Netflix for a third season on Jan. 5, 2027. The new season drops the solo chef battles that made the show a global hit and replaces them with contests between restaurant teams.",
-      "published": "2026-12-08T00:00:00+00:00",
-      "fetched": "2026-12-08T05:49:53.356237+00:00"
-    },
-    {
-      "id": "8b0ab7c408e39da5",
-      "title": "Imax Promotes China CEO Daniel Manwaring to Managing Director, Asia-Pacific (EXCLUSIVE)",
-      "link": "https://variety.com/2026/film/news/imax-china-ceo-daniel-manwaring-asia-pacific-md-1236967733/",
-      "source": "Variety",
-      "category": "entertainment",
-      "summary": "Imax has promoted its China CEO Daniel Manwaring to managing director, Asia-Pacific. He takes charge of the company s business across a broader swath of the region and keeps running its Chinese operation. His new territories are Southeast Asia, South Korea, Australia and New Zealand.",
-      "published": "2026-12-08T00:00:00+00:00",
-      "fetched": "2026-12-08T05:49:53.356267+00:00"
-    },
-    {
-      "id": "ec201e9a7ea8a30a",
-      "title": "Blizzard’s Franchise Chief Holly Longdale on ‘World of Warcraft: Forever’ Launch Success, Allowing Community Demand to Drive ‘Time Bubble’ Updates",
-      "link": "https://variety.com/2026/gaming/news/world-of-warcraft-forever-updates-future-holly-longdale-1236967159/",
-      "source": "Variety",
-      "category": "entertainment",
-      "summary": "Since “World of Warcraft: Forever” launched last month, there have been more than 15 million characters created, more than 1.4 billion quests completed and more than 71 million parties formed within the Blizzard Entertainment-created game, according to the Xbox-owned company. The stats prove that the demand for a rebooted version of “Wow,” which takes place [ ]",
-      "published": "2026-12-08T00:00:00+00:00",
-      "fetched": "2026-12-08T05:49:53.356307+00:00"
-    },
-    {
-      "id": "7420768ab82e213f",
-      "title": "‘The Ring’ Child Actor Became a Lawyer Who Questioned Jensen Huang During 12-Hour Nvidia Congressional Hearing",
-      "link": "https://variety.com/2026/film/news/the-room-child-star-nvidia-ceo-jensen-huang-hearing-1236968281/",
-      "source": "Variety",
-      "category": "entertainment",
-      "summary": "The attorney who questioned Nvidia CEO Jensen Huang during his congressional hearing on Tuesday enjoyed a successful career as a child actor before pursuing the law. David Dorfman, now 33, appeared in films including “Grown-Ups” and “The Texas Chainsaw Massacre” before the age of 10, though his most notable role was as Aidan Keller in [ ]",
-      "published": "2026-12-07T23:17:41+00:00",
-      "fetched": "2026-12-08T05:49:53.356342+00:00"
-    },
-    {
-      "id": "c08237dedce4f072",
-      "title": "Parke’s Pink Holiday Drop Might Be Your Last Chance to Shop Its Viral Mocknecks Before Christmas",
-      "link": "https://www.rollingstone.com/product-recommendations/style/parke-christmas-drop-2026-viral-sweatshirt-buy-online-1235671368/",
-      "source": "Rolling Stone",
-      "category": "entertainment",
-      "summary": "Fresh off its Black Friday sale, the internet-famous brand is gearing up for winter with festive stripes, pretty pinks, and new takes on its signature styles",
-      "published": "2026-12-07T23:00:00+00:00",
-      "fetched": "2026-12-08T05:49:53.468909+00:00"
-    },
-    {
-      "id": "eb38761f183fbe27",
-      "title": "How Jensen Huang Became the Rap Internet’s Patron Saint",
-      "link": "https://www.rollingstone.com/culture/culture-features/jensen-huang-nvidia-rap-internet-memes-1235671415/",
-      "source": "Rolling Stone",
-      "category": "entertainment",
-      "summary": "From airbrushed Pelle Pelle jackets to 50 Cent parodies, the rap world has taken a liking to the reinstated Nvidia CEO",
-      "published": "2026-12-07T22:07:46+00:00",
-      "fetched": "2026-12-08T05:49:53.468929+00:00"
-    },
-    {
-      "id": "9dfa07c415002d01",
-      "title": "Cindy Crawford Remembers Son Presley Gerber in Emotional Tribute: ‘I Feel Shattered’",
-      "link": "https://www.rollingstone.com/culture/culture-news/cindy-crawford-presley-gerber-tribute-shattered-1235671273/",
-      "source": "Rolling Stone",
-      "category": "entertainment",
-      "summary": "Presley Gerber died in September from a suspected drug overdose at age 27",
-      "published": "2026-12-07T21:45:56+00:00",
-      "fetched": "2026-12-08T05:49:53.468948+00:00"
-    },
-    {
-      "id": "a6aff771edb41ce8",
-      "title": "See the Billy Joel Band Play Their First Concert Without Billy Joel",
-      "link": "https://www.rollingstone.com/music/music-news/billy-joel-band-without-billy-joel-1235671207/",
-      "source": "Rolling Stone",
-      "category": "entertainment",
-      "summary": "It’s been nearly two years since they backed the Piano Man himself, but Joel’s longtime band is staying busy by booking gigs with longtime tribute band singer Mike DelGuidice on lead vocals",
-      "published": "2026-12-07T21:20:36+00:00",
-      "fetched": "2026-12-08T05:49:53.468973+00:00"
-    },
-    {
-      "id": "f64a070a1a4822a4",
-      "title": "Michael Jackson’s ‘Thriller’ Jacket Sells for $13.3 Million at Auction",
-      "link": "https://www.rollingstone.com/music/music-news/michael-jackson-thriller-sells-auction-record-price-1235671204/",
-      "source": "Rolling Stone",
-      "category": "entertainment",
-      "summary": "Designed by Deborah Nadoolman Landis, the jacket is one of two the pop icon wore in the celebrated music video for his hit single",
-      "published": "2026-12-07T21:05:04+00:00",
-      "fetched": "2026-12-08T05:49:53.468994+00:00"
     }
   ]
 }
