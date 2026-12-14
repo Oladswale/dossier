@@ -1,8 +1,48 @@
 {
   "category": "education",
-  "updated": "2026-12-14T02:43:51.332401+00:00",
+  "updated": "2026-12-14T23:38:58.947511+00:00",
   "count": 150,
   "items": [
+    {
+      "id": "fd625538e14b28e9",
+      "title": "Professor Emeritus C. Forbes Dewey Jr., remembered for fundamental discoveries in cardiovascular biology, dies at 91",
+      "link": "https://news.mit.edu/2026/professor-emeritus-c-forbes-dewey-jr-fundamental-discoveries-cardiovascular-biology-1214",
+      "source": "MIT News",
+      "category": "education",
+      "summary": "A distinguished faculty member in the departments of Mechanical Engineering and Biological Engineering, Dewey helped bridge traditional engineering disciplines with the field of biological engineering.",
+      "published": "2026-12-14T20:00:00+00:00",
+      "fetched": "2026-12-14T23:38:58.397846+00:00"
+    },
+    {
+      "id": "dcc73afb9893ff90",
+      "title": "Dan Huttenlocher to step down as dean of the MIT Schwarzman College of Computing",
+      "link": "https://news.mit.edu/2026/dan-huttenlocher-steps-down-dean-mit-schwarzman-college-computing-1214",
+      "source": "MIT News",
+      "category": "education",
+      "summary": "As the college’s inaugural dean, Huttenlocher advanced research and educational programs at the forefront of computing and AI, reaching broadly across the Institute.",
+      "published": "2026-12-14T18:00:00+00:00",
+      "fetched": "2026-12-14T23:38:58.397887+00:00"
+    },
+    {
+      "id": "488c61873ade8add",
+      "title": "What The Odyssey’s Awkward Editing Reveals About Christopher Nolan’s Artistic Ambition",
+      "link": "https://www.openculture.com/2026/12/what-the-odysseys-awkward-editing-reveals-about-christopher-nolans-artistic-ambition.html",
+      "source": "Open Culture",
+      "category": "education",
+      "summary": "Everyone’s a critic, especially on the internet. Though it’s never been easier to find opinions on a given movie, the knowledge backing those opinions is never guaranteed. Even in the golden age of the salaried reviewer, pictures were often evaluated as if their creators had unlimited time, money, and inspiration.",
+      "published": "2026-12-14T10:00:43+00:00",
+      "fetched": "2026-12-14T23:38:58.947294+00:00"
+    },
+    {
+      "id": "b5e261239873911e",
+      "title": "Why Scientists Can’t Recreate the Sound of Stradivarius Violins: The Mystery of Their Inimitable Sound",
+      "link": "https://www.openculture.com/2026/12/why-scientists-cant-recreate-the-sound-of-stradivarius-violins-the-mystery-of-their-inimitable-sound.html",
+      "source": "Open Culture",
+      "category": "education",
+      "summary": "In his influential 1936 essay, “The Work of Art in the Age of Mechanical Reproduction,” critic Walter Benjamin used the word “aura” to describe an artwork’s “presence in time and space” — an explanation of the thrill, or chill, we get from standing before a Jackson Pollock, say, or a Michelangelo, rather than a photograph [ ]",
+      "published": "2026-12-14T09:00:20+00:00",
+      "fetched": "2026-12-14T23:38:58.947336+00:00"
+    },
     {
       "id": "6e79ebcc60733dc4",
       "title": "Olivier de Weck named head of the Department of Aeronautics and Astronautics",
@@ -1462,46 +1502,6 @@
       "summary": "A new method picks up where Einstein left off, to predict how particles move through fluid under extreme conditions.",
       "published": "2026-11-05T16:20:00+00:00",
       "fetched": "2026-11-05T22:57:17.032666+00:00"
-    },
-    {
-      "id": "acfd61cfeb882dc8",
-      "title": "The Man Who Risked His Life Mocking the Nazis: Read 96 Issues of His Underground Magazine, Created in Hiding During WWII",
-      "link": "https://www.openculture.com/2026/11/the-man-who-risked-his-life-mocking-the-nazis-read-96-issues-of-his-underground-magazine.html",
-      "source": "Open Culture",
-      "category": "education",
-      "summary": "The word zine, referring to a homemade magazine not distributed through the normal commercial channels, has a longer history than you might expect. Its earliest recorded uses date from 1946 in the world of pulp magazines, most often of the science-fiction variety. But just a year earlier, as it happens, one of the most historically [ ]",
-      "published": "2026-11-05T10:00:27+00:00",
-      "fetched": "2026-11-05T13:34:05.834485+00:00"
-    },
-    {
-      "id": "96216f4569a569d1",
-      "title": "Martin Scorsese Creates a List of 39 Essential Foreign Films for a Young Filmmaker",
-      "link": "https://www.openculture.com/2026/11/martin-scorsese-creates-a-list-of-39-essential-foreign-films-for-a-young-filmmaker.html",
-      "source": "Open Culture",
-      "category": "education",
-      "summary": "As a young man, filmmaker Colin Levy got an opportunity of a lifetime. He got a one-on-one meeting with Martin Scorsese. After spending much of his time in high school making a five-minute short, Levy won the national YoungArts award — and, with it, the chance to chat with the guy who directed Goodfellas, Taxi [ ]",
-      "published": "2026-11-05T09:00:00+00:00",
-      "fetched": "2026-11-05T13:34:05.834523+00:00"
-    },
-    {
-      "id": "82cb6be6924a57ef",
-      "title": "Clearing up a robot’s fuzzy memory",
-      "link": "https://news.mit.edu/2026/clearing-up-robot-fuzzy-memory-1105",
-      "source": "MIT News",
-      "category": "education",
-      "summary": "A new system identifies and corrects unreliable object descriptions stored in a robot’s memory, improving the robot’s ability to interact with its environment.",
-      "published": "2026-11-05T05:00:00+00:00",
-      "fetched": "2026-11-05T13:34:05.064052+00:00"
-    },
-    {
-      "id": "c2c126d7de10a128",
-      "title": "If Fritz Lang’s Iconic Film Metropolis Had a Kraftwerk Soundtrack",
-      "link": "https://www.openculture.com/2026/11/if-fritz-langs-iconic-film-metropolis-had-a-kraftwerk-soundtrack.html",
-      "source": "Open Culture",
-      "category": "education",
-      "summary": "The case of the copyright history of Fritz Lang’s influential sci-fi masterpiece Metropolis is as convoluted as the history of its film print. Lang’s vision and his original almost-three-hour cut were doomed to censorship right from the start. The Nazis took out its more socialist scenes.",
-      "published": "2026-11-04T19:45:39+00:00",
-      "fetched": "2026-11-04T22:56:43.360418+00:00"
     }
   ]
 }
