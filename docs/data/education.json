@@ -1,8 +1,78 @@
 {
   "category": "education",
-  "updated": "2026-12-14T23:38:58.947511+00:00",
+  "updated": "2026-12-15T17:12:10.140902+00:00",
   "count": 150,
   "items": [
+    {
+      "id": "c9290b2b98bf4f59",
+      "title": "Using computational materials science to engineer higher-burnup fuels",
+      "link": "https://news.mit.edu/2026/mack-cleveland-using-computational-materials-science-engineer-higher-burnup-fuels-1215",
+      "source": "MIT News",
+      "category": "education",
+      "summary": "Propelled by a love of math and materials science, PhD student Mack Cleveland models granular chemical reactions in uranium dioxide, work that might lead to less fissile nuclear waste and improved plant performance.",
+      "published": "2026-12-15T16:00:00+00:00",
+      "fetched": "2026-12-15T17:12:09.186963+00:00"
+    },
+    {
+      "id": "cbad15fecfe31b3f",
+      "title": "No application required",
+      "link": "https://news.mit.edu/2026/no-application-required-edgerton-center-1215",
+      "source": "MIT News",
+      "category": "education",
+      "summary": "How open-door outreach at the Edgerton Center helps young people reimagine their futures.",
+      "published": "2026-12-15T16:00:00+00:00",
+      "fetched": "2026-12-15T17:12:09.186988+00:00"
+    },
+    {
+      "id": "73287b0a8d3474fb",
+      "title": "MIT Consulting Group has undergrads solving real business problems for leading companies",
+      "link": "https://news.mit.edu/2026/mit-consulting-group-club-has-undergrads-solving-real-business-problems-leading-companies-1215",
+      "source": "MIT News",
+      "category": "education",
+      "summary": "Students gain valuable hands-on experience and practical knowledge.",
+      "published": "2026-12-15T16:00:00+00:00",
+      "fetched": "2026-12-15T17:12:09.187036+00:00"
+    },
+    {
+      "id": "93f0bf969d312b8c",
+      "title": "The era of action for the energy transition",
+      "link": "https://news.mit.edu/2026/era-action-energy-transition-roger-martella-1215",
+      "source": "MIT News",
+      "category": "education",
+      "summary": "At MITEI’s Fall Colloquium, GE Vernova’s Roger Martella shared his optimism about the future of energy innovation and investments, and highlighted MIT’s role in that transition.",
+      "published": "2026-12-15T16:00:00+00:00",
+      "fetched": "2026-12-15T17:12:09.187066+00:00"
+    },
+    {
+      "id": "6b8abf91b11e6502",
+      "title": "The Complete Sherlock Holmes Audiobook Collection: Listen to All the Novels & Stories in a 65-Hour Recording",
+      "link": "https://www.openculture.com/2026/12/the-complete-sherlock-holmes-audiobook-collection.html",
+      "source": "Open Culture",
+      "category": "education",
+      "summary": "Sir Arthur Conan Doyle seemed to kill off Sherlock Holmes in 1893, contriving to have the consulting detective and his arch-nemesis Professor Moriarty plunge off a Swiss waterfall. But Doyle’s growing distaste for his own famous creation proved to be no match for readerly demand, and he ultimately consented to revive him ten years later. These new [ ]",
+      "published": "2026-12-15T14:48:03+00:00",
+      "fetched": "2026-12-15T17:12:10.140657+00:00"
+    },
+    {
+      "id": "8474e309b12eabb0",
+      "title": "The Glossary Universal Studios Gave Out to the First Audiences of David Lynch’s Dune (1984)",
+      "link": "https://www.openculture.com/2026/12/dune-glossary-1984.html",
+      "source": "Open Culture",
+      "category": "education",
+      "summary": "Next to Star Wars, David Lynch’s Dune was one of my very first introductions to great science fiction filmmaking, and my first introduction to David Lynch. My sci-fi-loving father and I watched it over and over, along with Nicolas Roeg’s The Man Who Fell to Earth, Kubrick’s 2001, and popcornier fare like the Planet of [ ]",
+      "published": "2026-12-15T09:00:21+00:00",
+      "fetched": "2026-12-15T17:12:10.140705+00:00"
+    },
+    {
+      "id": "5c91900cbfea7866",
+      "title": "Q&A: Coping with the end of life",
+      "link": "https://news.mit.edu/2026/qa-coping-with-end-of-life-alan-lightman-book-1215",
+      "source": "MIT News",
+      "category": "education",
+      "summary": "In his new novel of ideas, writer and physicist Alan Lightman considers different perspectives on how to live a good life and face mortality.",
+      "published": "2026-12-15T05:00:00+00:00",
+      "fetched": "2026-12-15T17:12:09.187088+00:00"
+    },
     {
       "id": "fd625538e14b28e9",
       "title": "Professor Emeritus C. Forbes Dewey Jr., remembered for fundamental discoveries in cardiovascular biology, dies at 91",
@@ -1432,76 +1502,6 @@
       "summary": "The new approach, known as FLEX, could lead to more intuitive, interactive household and assistive robots.",
       "published": "2026-11-09T05:00:00+00:00",
       "fetched": "2026-11-09T14:28:43.798244+00:00"
-    },
-    {
-      "id": "d3b80d9eba4da6e3",
-      "title": "Fabric molds could bring material-saving concrete beams within reach",
-      "link": "https://news.mit.edu/2026/fabric-molds-could-bring-material-saving-concrete-beams-within-reach-1106",
-      "source": "MIT News",
-      "category": "education",
-      "summary": "MIT engineers cast a concrete beam using a sewn fabric mold with one-third the amount of concrete and half as much steel as a conventional beam.",
-      "published": "2026-11-06T19:35:00+00:00",
-      "fetched": "2026-11-06T22:27:28.876516+00:00"
-    },
-    {
-      "id": "fc6e47010ae51c33",
-      "title": "How to predict the behavior of molecules from scant data",
-      "link": "https://news.mit.edu/2026/how-to-predict-molecule-behavior-with-scant-data-1106",
-      "source": "MIT News",
-      "category": "education",
-      "summary": "A machine-learning approach called CheMeleon provides a practical way to develop new drugs or other molecules with much less detailed, expensive experimentation.",
-      "published": "2026-11-06T19:00:00+00:00",
-      "fetched": "2026-11-06T22:27:28.876546+00:00"
-    },
-    {
-      "id": "b1d2366f266d55ab",
-      "title": "MIT affiliates elected 2026 American Geophysical Union Fellows",
-      "link": "https://news.mit.edu/2026/mit-affiliates-elected-agu-fellows-1106",
-      "source": "MIT News",
-      "category": "education",
-      "summary": "Anthea Coster, Carolyn Ruppel, César Terrer, and eight additional alumni are honored for their work in the geosciences.",
-      "published": "2026-11-06T16:15:00+00:00",
-      "fetched": "2026-11-06T22:27:28.876570+00:00"
-    },
-    {
-      "id": "de48351296d89d9b",
-      "title": "Scene at MIT: Beautiful, intricate, creative quilts",
-      "link": "https://news.mit.edu/2026/scene-mit-beautiful-intricate-creative-quilts-1106",
-      "source": "MIT News",
-      "category": "education",
-      "summary": "The MIT Quilt Show, featuring more than 40 quilted projects from 20 members of the MIT community, drew almost 1,000 visitors over three days.",
-      "published": "2026-11-06T15:35:00+00:00",
-      "fetched": "2026-11-06T22:27:28.876592+00:00"
-    },
-    {
-      "id": "5398aa25e709833b",
-      "title": "Was Homer’s Ithaca Really an Island?: New Research Challenges a 2,000-Year-Old Assumption",
-      "link": "https://www.openculture.com/2026/11/was-homers-ithaca-really-an-island.html",
-      "source": "Open Culture",
-      "category": "education",
-      "summary": "Even if we didn’t make it to a screening of Christopher Nolan’s big-screen adaptation this past summer — and indeed, even if we’ve never read Homer’s original epic at all — we know that the Odyssey tells the story of a ten-year-long journey back to Ithaca. The narrative’s urgency doesn’t arise from the fact that its protagonist, the [ ]",
-      "published": "2026-11-06T09:00:21+00:00",
-      "fetched": "2026-11-06T13:17:56.264146+00:00"
-    },
-    {
-      "id": "ad97e22d520cfcb2",
-      "title": "Studying bacteria and the cells they infect",
-      "link": "https://news.mit.edu/2026/studying-bacteria-and-cells-they-infect-rebecca-lamason-1106",
-      "source": "MIT News",
-      "category": "education",
-      "summary": "By exploring how bacteria hijack cell functions, Associate Professor Rebecca Lamason hopes to learn more about how host cells carry out those functions.",
-      "published": "2026-11-06T05:00:00+00:00",
-      "fetched": "2026-11-06T13:17:55.313881+00:00"
-    },
-    {
-      "id": "421f2f85eefbcbad",
-      "title": "Pinning down the structure of quark-gluon plasma, the universe’s first fluid",
-      "link": "https://news.mit.edu/2026/pinning-down-quark-gluon-plasma-structure-1105",
-      "source": "MIT News",
-      "category": "education",
-      "summary": "A new method picks up where Einstein left off, to predict how particles move through fluid under extreme conditions.",
-      "published": "2026-11-05T16:20:00+00:00",
-      "fetched": "2026-11-05T22:57:17.032666+00:00"
     }
   ]
 }

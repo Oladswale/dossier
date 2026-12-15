@@ -1,8 +1,208 @@
 {
   "category": "entertainment",
-  "updated": "2026-12-14T23:38:58.242026+00:00",
+  "updated": "2026-12-15T17:12:08.960517+00:00",
   "count": 150,
   "items": [
+    {
+      "id": "c3fc301aab742190",
+      "title": "‘Wonka’s The Golden Ticket’ Renewed for Season 2 at Netflix",
+      "link": "https://variety.com/2026/tv/news/wonkas-the-golden-ticket-renewed-season-2-netflix-1236975126/",
+      "source": "Variety",
+      "category": "entertainment",
+      "summary": "Netflix has renewed the competition series Wonka s The Golden Ticket for Season 2. The series originally debuted on the streamer in September. Casting for the second season is now open.",
+      "published": "2026-12-15T17:00:00+00:00",
+      "fetched": "2026-12-15T17:12:08.693672+00:00"
+    },
+    {
+      "id": "49ca9766b014d517",
+      "title": "‘UFOs Undisclosed: A Vice News Investigation’ to Tackle Debate Over Unidentified Aerial Phenomena in 6-Part Series (EXCLUSIVE)",
+      "link": "https://variety.com/2026/tv/news/ufos-undisclosed-vice-news-unidentified-aerial-phenomena-1236975132/",
+      "source": "Variety",
+      "category": "entertainment",
+      "summary": "Vice Media is tackling the questions of unidentified aerial phenomena (UAP) and UFOs via the new six-episode docuseries “UFOs Undisclosed: A Vice News Investigation.” The program, which is led by Vice News editor-in-chief Shane Smith and produced by Vice Studios, premieres Jan. 13, 2027, at 9 p.m. ET on Vice TV.",
+      "published": "2026-12-15T17:00:00+00:00",
+      "fetched": "2026-12-15T17:12:08.693719+00:00"
+    },
+    {
+      "id": "14b92703fde69bb0",
+      "title": "L.A. Lakers Accuse Charter of ‘Theft’ in Dispute Over Spectrum SportsNet TV Deal",
+      "link": "https://variety.com/2026/tv/news/lakers-charter-spectrum-sportsnet-theft-dispute-tv-deal-1236975177/",
+      "source": "Variety",
+      "category": "entertainment",
+      "summary": "The Los Angeles Lakers are coming out swinging against Charter Communications after the media company told the team that it planned to fold its Spectrum SportsNet and not pay its license fee to carry Lakers games — but still broadcast those games through the season. In a strongly worded letter to Charter, which Variety has [ ]",
+      "published": "2026-12-15T16:57:05+00:00",
+      "fetched": "2026-12-15T17:12:08.693758+00:00"
+    },
+    {
+      "id": "6c89eb3a396c8e3d",
+      "title": "The Best Music Books of 2026: David Bowie, Alice Cooper, John Coltrane and More",
+      "link": "https://variety.com/2026/music/news/best-music-books-2026-david-bowie-alice-cooper-john-coltrane-1236974884/",
+      "source": "Variety",
+      "category": "entertainment",
+      "summary": "As we say every year, there are far too many fine music books published every year for any human — or even three — to read, absorb and highlight. With apologies to the many we missed, these are the best of the ones we managed to finish… “Lazarus: The Second Coming of David Bowie” Alexander [ ]",
+      "published": "2026-12-15T16:44:33+00:00",
+      "fetched": "2026-12-15T17:12:08.693793+00:00"
+    },
+    {
+      "id": "be356db5680a0906",
+      "title": "Former Liberty Media CEO’s F1-Style Horse Racing League Teams With Carbone Restaurant Owner for Inaugural Season (EXCLUSIVE)",
+      "link": "https://variety.com/2026/tv/news/horse-racing-league-carbone-major-food-group-1236975146/",
+      "source": "Variety",
+      "category": "entertainment",
+      "summary": "The soon-to-be-launched Formula 1-inspired Horse Racing League (HRL) is teaming up with Carbone and Torrisi restaurant owner Major Food Group ahead of the new sports league s inaugural 2027 season. MFG, the company behind Carbone, Torrisi, ZZ’s Club, and Sadelle’s, is set as the official luxury hospitality partner for the Greg Maffei (former CEO of Liberty [ ]",
+      "published": "2026-12-15T16:30:42+00:00",
+      "fetched": "2026-12-15T17:12:08.693832+00:00"
+    },
+    {
+      "id": "096066b4edd77c53",
+      "title": "Trump Holding G20 at His Resort Is an Ethical Nightmare. No One Cares",
+      "link": "https://www.rollingstone.com/politics/politics-features/trump-g20-doral-ethical-nightmare-1235676294/",
+      "source": "Rolling Stone",
+      "category": "entertainment",
+      "summary": "The president wanted to hold the event at Doral during his first term, but backed down amid bipartisan backlash",
+      "published": "2026-12-15T16:24:53+00:00",
+      "fetched": "2026-12-15T17:12:08.838754+00:00"
+    },
+    {
+      "id": "a9f6e209c681a60e",
+      "title": "Variety’s Directors on Directors Returns With Olivia Wilde, Denis Villeneuve, Greta Gerwig, Curry Barker and More",
+      "link": "https://variety.com/2026/biz/news/directors-on-directors-olivia-wilde-denis-villenueve-1236974567/",
+      "source": "Variety",
+      "category": "entertainment",
+      "summary": "Variety’s Directors on Directors returns on Dec. 16 with the visionaries behind this year’s biggest awards contenders. The conversations will be released one episode per day from Dec.",
+      "published": "2026-12-15T16:00:00+00:00",
+      "fetched": "2026-12-15T17:12:08.693873+00:00"
+    },
+    {
+      "id": "684b4cadb05bcf49",
+      "title": "‘Harry Potter’ Flies Again: Inside HBO’s Biggest Gamble Yet on a 10-Year Series Starring J.K. Rowling’s Boy Wizard as Controversy Swirls",
+      "link": "https://variety.com/2026/tv/features/harry-potter-series-hbo-10-year-plan-jk-rowling-controversy-1236974336/",
+      "source": "Variety",
+      "category": "entertainment",
+      "summary": "With its colossal oak doors and medieval tapestries, Hogwarts School of Witchcraft and Wizardry looks as though it’s stood for at least a millennium. But the entire set — one of 207 created at the U.K.’s Leavesden Studios for the first season of HBO’s new “Harry Potter” series — was constructed less than two years [ ]",
+      "published": "2026-12-15T16:00:00+00:00",
+      "fetched": "2026-12-15T17:12:08.693913+00:00"
+    },
+    {
+      "id": "968528cb6fdadeee",
+      "title": "‘Mayor of Kingstown’ Final Season Trailer: Jeremy Renner Goes to War",
+      "link": "https://variety.com/2026/tv/news/mayor-of-kingstown-final-season-5-trailer-jeremy-renner-1236975104/",
+      "source": "Variety",
+      "category": "entertainment",
+      "summary": "Paramount+ has released the trailer for the fifth and final season of Mayor of Kingstown. It was announced in January that the drama series would end with Season 5. It will premiere on Jan.",
+      "published": "2026-12-15T16:00:00+00:00",
+      "fetched": "2026-12-15T17:12:08.693947+00:00"
+    },
+    {
+      "id": "d6d72785b0beea18",
+      "title": "Carly Rae Jepsen to Perform at ‘Dick Clark’s New Year’s Rockin’ Eve’",
+      "link": "https://www.rollingstone.com/music/music-news/carly-rae-jepsen-new-years-rockin-eve-2027-1235674625/",
+      "source": "Rolling Stone",
+      "category": "entertainment",
+      "summary": "The singer’s track “Run Away With Me” recently experienced a major streaming bump due to its inclusion in GTA VI",
+      "published": "2026-12-15T16:00:00+00:00",
+      "fetched": "2026-12-15T17:12:08.838790+00:00"
+    },
+    {
+      "id": "c550e8da742c4cfc",
+      "title": "Hafsia Herzi and Sara Giraudeau Star in the Larrieu Brothers’ Psychological Drama ‘The Lightning’ (EXCLUSIVE)",
+      "link": "https://variety.com/2026/film/global/hafsia-herzi-sara-giraudeau-larrieu-the-lightning-1236973721/",
+      "source": "Variety",
+      "category": "entertainment",
+      "summary": "French directing duo Arnaud and Jean-Marie Larrieu are set to follow up their acclaimed 2024 Cannes title Jim s Story with The Lightning, a psychological drama unfolding in the French Pyrenees. The film stars César-winning actress and filmmaker Hafsia Herzi ( Borgo ) alongside Sara Giraudeau ( The Bureau ), Arieh Worthalter ( The Goldman Case ) and Spanish actor Francesco Carril [ ]",
+      "published": "2026-12-15T15:39:34+00:00",
+      "fetched": "2026-12-15T17:12:08.693987+00:00"
+    },
+    {
+      "id": "d0627a8ac2d79da2",
+      "title": "Skydance Beat YouTube in Total TV Viewing Time in October in the U.S.",
+      "link": "https://variety.com/2026/tv/news/skydance-beat-youtube-tv-viewing-time-october-2026-nielsen-1236975103/",
+      "source": "Variety",
+      "category": "entertainment",
+      "summary": "Is David Ellison s Skydance now bigger than YouTube? Well, not exactly. But by one specific measure, at least, Skydance having fused together Paramount and Warner Bros.",
+      "published": "2026-12-15T15:35:57+00:00",
+      "fetched": "2026-12-15T17:12:08.694032+00:00"
+    },
+    {
+      "id": "7de8035c87b9844e",
+      "title": "Here’s How DIRECTV Can Solve Streaming for the Whole Family This Holiday",
+      "link": "https://www.rollingstone.com/product-recommendations/streaming/best-tv-streaming-plan-for-families-kids-directv-1235673413/",
+      "source": "Rolling Stone",
+      "category": "entertainment",
+      "summary": "Streaming all your family’s favorite content is easier with DIRECTV",
+      "published": "2026-12-15T15:26:51+00:00",
+      "fetched": "2026-12-15T17:12:08.838811+00:00"
+    },
+    {
+      "id": "ba904a5a418b9bc0",
+      "title": "Tinashe: ‘I Took a Risk and It Paid Off’",
+      "link": "https://www.rollingstone.com/music/music-features/tinashe-popstar-melatonin-grammy-nominations-1235674188/",
+      "source": "Rolling Stone",
+      "category": "entertainment",
+      "summary": "She’s long been one of pop’s most innovative stars. Now, after the triumph of her latest album, she looks back at her journey and celebrates doing it her way",
+      "published": "2026-12-15T15:00:00+00:00",
+      "fetched": "2026-12-15T17:12:08.838838+00:00"
+    },
+    {
+      "id": "bbbba4e540a94589",
+      "title": "Rod Stewart to Headline Songs of Freedom Benefit Concert for Ukraine",
+      "link": "https://www.rollingstone.com/music/music-news/rod-stewart-the-darkness-ukraine-benefit-songs-of-freedom-1235676252/",
+      "source": "Rolling Stone",
+      "category": "entertainment",
+      "summary": "The Darkness have also joined the lineup for the show, which will take place in Manchester, England next year",
+      "published": "2026-12-15T14:49:23+00:00",
+      "fetched": "2026-12-15T17:12:08.838860+00:00"
+    },
+    {
+      "id": "bf1c4ad9a55c223d",
+      "title": "The Best Extremely Online Songs of 2026",
+      "link": "https://www.rollingstone.com/music/music-lists/best-viral-songs-2026-1235671804/",
+      "source": "Rolling Stone",
+      "category": "entertainment",
+      "summary": "From Ice Spice’s “Big Guy” to the Jackson 5 remix that had TikTok changing outfits, these are the songs we couldn’t scroll past in 2026",
+      "published": "2026-12-15T14:30:00+00:00",
+      "fetched": "2026-12-15T17:12:08.838882+00:00"
+    },
+    {
+      "id": "219ab02adfa938f9",
+      "title": "Billionaire Amy Griffin Said Psychedelics Brought Back Abuse Memories. What Really Happened?",
+      "link": "https://www.rollingstone.com/culture/culture-features/amy-griffin-the-tell-new-york-times-1235673469/",
+      "source": "Rolling Stone",
+      "category": "entertainment",
+      "summary": "The New York Times tracked down a woman who said Griffin stole her story. Allegations and lawsuits followed",
+      "published": "2026-12-15T14:00:00+00:00",
+      "fetched": "2026-12-15T17:12:08.838904+00:00"
+    },
+    {
+      "id": "8aa41d778fa105c1",
+      "title": "Cover Songs and a New ‘Tangled Up in Blue’: 10 Best Moments From Bob Dylan’s 2026 Tour",
+      "link": "https://www.rollingstone.com/music/music-features/bob-dylan-2026-tour-best-moments-1235675670/",
+      "source": "Rolling Stone",
+      "category": "entertainment",
+      "summary": "He covered Randy Newman and Eddie Cochran, dug deep into The Basement Tapes , Love and Theft , and Time Out of Mind , and unveiled an entirely new verse to a 1975 classic",
+      "published": "2026-12-15T14:00:00+00:00",
+      "fetched": "2026-12-15T17:12:08.838933+00:00"
+    },
+    {
+      "id": "41d6dec4bf51e45a",
+      "title": "‘The Sopranos’ Gets a 4K Blu-ray Release Just in Time for the Holidays",
+      "link": "https://www.rollingstone.com/product-recommendations/lifestyle/the-sopranos-4k-blu-ray-buy-online-1235675905/",
+      "source": "Rolling Stone",
+      "category": "entertainment",
+      "summary": "The 28-disc set was announced earlier this year and features a remastered version of the entire series",
+      "published": "2026-12-15T13:00:00+00:00",
+      "fetched": "2026-12-15T17:12:08.838953+00:00"
+    },
+    {
+      "id": "bf7bc626ecb39f23",
+      "title": "Jimmy Kimmel Highlights Trump’s Marital Tension: ‘That Woman Has Had Enough’",
+      "link": "https://www.rollingstone.com/tv-movies/tv-movie-news/jimmy-kimmel-donald-trump-marital-tension-melania-1235676183/",
+      "source": "Rolling Stone",
+      "category": "entertainment",
+      "summary": "The president took a few digs at his wife at the White House Congressional Ball over the weekend",
+      "published": "2026-12-15T08:48:23+00:00",
+      "fetched": "2026-12-15T17:12:08.838973+00:00"
+    },
     {
       "id": "c685901aecb5b1b8",
       "title": "Yes Rocker Steve Howe Settles ‘Dare to Know’ Copyright Infringement Lawsuit",
@@ -1302,206 +1502,6 @@
       "summary": "Projectors can create a more immersive home theater experience than your phone, tablet, or TV",
       "published": "2026-12-09T23:09:00+00:00",
       "fetched": "2026-12-10T11:42:29.223877+00:00"
-    },
-    {
-      "id": "6eb91c10ed02a0da",
-      "title": "Daisy Jelley Joins Madison Bailey in Neo-Noir Thriller ‘SoCal’ (EXCLUSIVE)",
-      "link": "https://variety.com/2026/film/news/daisy-jelley-madison-bailey-neo-noir-thriller-socal-1236969750/",
-      "source": "Variety",
-      "category": "entertainment",
-      "summary": "Daisy Jelley (“Icebreaker,” “Poser”) has joined the cast of “SoCal,” a neo-noir thriller from writer-director Cameron Van Hoy. “Outer Banks” alum Madison Bailey stars in the film, set in San Diego in the summer of 1999. Bailey plays Ramona, a sharp, resourceful high schooler who deals on the side.",
-      "published": "2026-12-09T19:28:17+00:00",
-      "fetched": "2026-12-09T19:30:42.981969+00:00"
-    },
-    {
-      "id": "0e8d8afb0949ecf6",
-      "title": "Ben Affleck, Matt Damon, Food Network Team for Dunkin’ Donuts Series",
-      "link": "https://www.rollingstone.com/tv-movies/tv-movie-news/ben-affleck-matt-damon-dunkin-donuts-series-food-network-1235672908/",
-      "source": "Rolling Stone",
-      "category": "entertainment",
-      "summary": "The series follows Dan Cole, a.k.a. “Dan the Donut Man,” who travels for new donut inspirations",
-      "published": "2026-12-09T19:25:12+00:00",
-      "fetched": "2026-12-09T19:30:43.120423+00:00"
-    },
-    {
-      "id": "d7f3835b0b448905",
-      "title": "BTS’s Suga Releases Special-Edition Loop Earplugs",
-      "link": "https://variety.com/2026/shopping/news/bts-suga-loop-switch-earplugs-shop-online-1236970322/",
-      "source": "Variety",
-      "category": "entertainment",
-      "summary": "As BTS continues its “Arirang” world tour, Suga is teaming up with Loop Earplugs to give concertgoers more control over how they experience the group s music live. The K-pop star has collaborated with the Belgian earwear brand on a limited-edition version of its signature Switch earplugs, which feature three adjustable levels of noise reduction. Retailing [ ]",
-      "published": "2026-12-09T19:23:25+00:00",
-      "fetched": "2026-12-09T19:30:42.982026+00:00"
-    },
-    {
-      "id": "522c6af2e0b51b41",
-      "title": "UFC CEO Dana White Called Barack Obama and Got a ‘Presidential Slapping’ After Fighter Said ‘Michelle Obama Is a Man’",
-      "link": "https://variety.com/2026/digital/news/ufc-dana-white-president-obama-reaction-michelle-obama-man-1236970308/",
-      "source": "Variety",
-      "category": "entertainment",
-      "summary": "UFC CEO Dana White made a personal mea culpa to former President Barack Obama the day after a UFC fighter insulted former first lady Michelle Obama as “a man” during the Freedom 250 match at the White House, White revealed during a podcast interview. “I called the president, and I said, ‘I’d like to apologize [ ]",
-      "published": "2026-12-09T19:19:43+00:00",
-      "fetched": "2026-12-09T19:30:42.982078+00:00"
-    },
-    {
-      "id": "c781804d6dd2ed5e",
-      "title": "Melissa McCarthy to Be Honored With Golden Globes’ Carol Burnett Award",
-      "link": "https://www.rollingstone.com/tv-movies/tv-movie-news/melissa-mccarthy-golden-globes-carol-burnett-award-1235672920/",
-      "source": "Rolling Stone",
-      "category": "entertainment",
-      "summary": "The award recognizes the Bridesmaids and Can You Ever Forgive Me? star's contributions to television and comedy",
-      "published": "2026-12-09T19:16:51+00:00",
-      "fetched": "2026-12-09T19:30:43.120460+00:00"
-    },
-    {
-      "id": "77ab13fc14ed51b7",
-      "title": "Princess Diana’s ‘Revenge Dress’ Fetches $5.8 Million at Auction",
-      "link": "https://www.rollingstone.com/culture/culture-news/princess-diana-revenge-dress-auction-1235672872/",
-      "source": "Rolling Stone",
-      "category": "entertainment",
-      "summary": "Buyer is an institution that will \"preserve the legacy of the dress\"",
-      "published": "2026-12-09T19:11:33+00:00",
-      "fetched": "2026-12-09T19:30:43.120487+00:00"
-    },
-    {
-      "id": "174e04a89d3757d8",
-      "title": "They Bought Fyre Fest as a Joke. Now It’s a Real Festival Again",
-      "link": "https://www.rollingstone.com/music/music-news/fyre-festival-returns-new-owners-fiji-2027-1235672773/",
-      "source": "Rolling Stone",
-      "category": "entertainment",
-      "summary": "Two Austrian tech entrepreneurs, a concert promoter from New Zealand, and original Fyre legend Andy King believe they can do a luxe island getaway right — will bands, brands, and fans trust them?",
-      "published": "2026-12-09T19:00:46+00:00",
-      "fetched": "2026-12-09T19:30:43.120522+00:00"
-    },
-    {
-      "id": "9a19b2e7bdb2bbe4",
-      "title": "‘General Hospital’: Scott Clifton to Return as Dillon Quartermaine After 17 Years on ‘The Bold and the Beautiful’",
-      "link": "https://variety.com/2026/tv/news/general-hospital-scott-clifton-returns-leaving-bold-and-beautiful-1236970289/",
-      "source": "Variety",
-      "category": "entertainment",
-      "summary": "Scott Clifton is returning to General Hospital, reprising the role of Dillon Quartermaine nearly two decades after he last played it. Dillon became Clifton s breakout role when he joined the cast of General Hospital in 2003. He went on to become a prolific soap opera actor, staying on General Hospital until 2007 before appearing in [ ]",
-      "published": "2026-12-09T18:58:44+00:00",
-      "fetched": "2026-12-09T19:30:42.982126+00:00"
-    },
-    {
-      "id": "8396f10f3d9aab0e",
-      "title": "Nickelodeon Sets New ‘Cozy’ Life-Sim Game Featuring SpongeBob, Garfield, Katara and More (Gaming News Roundup)",
-      "link": "https://variety.com/2026/gaming/news/gaming-news-roundup-december-7-1236968958/",
-      "source": "Variety",
-      "category": "entertainment",
-      "summary": "Trailmark Games and Nickelodeon announced a new life-simulation game, “Nickelodeon Cozy Adventures.” Featuring beloved characters like SpongeBob, Katara and Garfield, players are tasked with rebuilding campgrounds after “Rugrats’” Reptar destroys the grand opening. The game invites players to explore islands, complete quests and play mini-games. “Nickelodeon Cozy Adventures” is set to launch on consoles and [ ]",
-      "published": "2026-12-09T18:48:33+00:00",
-      "fetched": "2026-12-09T19:30:42.982180+00:00"
-    },
-    {
-      "id": "407910680f620bef",
-      "title": "‘Star Wars’ Celebrates ‘Rogue One’ 10th Anniversary With New ‘Andor’-Inspired Columbia Collection",
-      "link": "https://variety.com/2026/shopping/news/star-wars-columbia-rogue-one-andor-collection-shop-online-1236970236/",
-      "source": "Variety",
-      "category": "entertainment",
-      "summary": "Cassian Andor’s wardrobe is the inspiration for a new apparel collection ahead of the 10th anniversary of “Rogue One: A Star Wars Story.” Columbia Sportswear and Lucasfilm on Wednesday unveiled a limited-edition, 14-piece apparel collection inspired by Diego Luna’s Rebel intelligence officer, pulling directly from the character’s onscreen wardrobe in both the 2016 film and [ ]",
-      "published": "2026-12-09T18:45:32+00:00",
-      "fetched": "2026-12-09T19:30:42.982231+00:00"
-    },
-    {
-      "id": "fd61efda1ee74907",
-      "title": "Theja Rio and Nancy Beso Built a Village Just to Burn It Down for Their Devastating Indie Drama ‘Angh’: ‘It’s Crazy, and We Were Crazy to Do It’",
-      "link": "https://variety.com/2026/film/news/theja-rio-nancy-beso-angh-1236969682/",
-      "source": "Variety",
-      "category": "entertainment",
-      "summary": "Director Theja Rio and producer Nancy Beso recently joined the Variety Screening Series, presented by Laika’s “Wildwood,” to discuss “Angh,” their drama about a Konyak chief whose family and tribe are ripped apart by the arrival of Baptist missionaries in the 60s. Rio, who is from Nagaland, a region of northeastern India where the film [ ]",
-      "published": "2026-12-09T18:44:58+00:00",
-      "fetched": "2026-12-09T19:30:42.982299+00:00"
-    },
-    {
-      "id": "c39e54f6e37c4bda",
-      "title": "Andrew Tate Hit With New Charges by British Prosecutors",
-      "link": "https://www.rollingstone.com/culture/culture-news/andrew-tate-new-charges-manosphere-influencer-uk-courts-1235672893/",
-      "source": "Rolling Stone",
-      "category": "entertainment",
-      "summary": "The manosphere influencer’s legal battles now include four new charges of sexual activity with a 15-year-old girl",
-      "published": "2026-12-09T18:38:42+00:00",
-      "fetched": "2026-12-09T19:30:43.120549+00:00"
-    },
-    {
-      "id": "a0edef57dbe144cb",
-      "title": "‘Spaceballs: The New One’ Trailer Parodies ‘Dune 3,’ ‘Star Wars’ and ‘Avatar’ With a Peeing Na’vi in Sci-Fi Spoof",
-      "link": "https://variety.com/2026/film/news/spaceballs-2-trailer-dune-3-star-wars-avatar-1236799582/",
-      "source": "Variety",
-      "category": "entertainment",
-      "summary": "Spaceballs the T-shirt, Spaceballs the coloring book, Spaceballs the lunch box, Spaceballs the breakfast cereal, Spaceballs the flame thrower,” Mel Brooks original 1987 comedy famously teased about its merchandise possibilities. And now, Spaceballs the sequel is finally getting its first trailer. Amazon MGM Studios has released the trailer for “Spaceballs: The New One,” which will [ ]",
-      "published": "2026-12-09T18:37:12+00:00",
-      "fetched": "2026-12-09T19:30:42.982358+00:00"
-    },
-    {
-      "id": "8588add311476291",
-      "title": "Amazon TV Boss Peter Friedlander Reveals His Plans: More Shows, Quicker Decisions and How a James Bond Series Is ‘Not Out of the Question’ (EXCLUSIVE)",
-      "link": "https://variety.com/2026/tv/news/amazon-tv-peter-friedlander-more-shows-quick-decisions-1236970126/",
-      "source": "Variety",
-      "category": "entertainment",
-      "summary": "Pablo the pit bull jumps up on Peter Friedlander’s office couch and starts to snooze. Amazon has a liberal bring-your-pets-to-work policy, so Pablo is here at Amazon’s Culver Studios building a lot — and he’s probably heard his owner’s pitch plenty of times before. But for the rest of us, a year into his job [ ]",
-      "published": "2026-12-09T18:30:00+00:00",
-      "fetched": "2026-12-09T19:30:42.982410+00:00"
-    },
-    {
-      "id": "b5638982357410e1",
-      "title": "China’s Tencent to Invest Nearly $500 Million More Into Ubisoft, Upping Ownership Stake in Studio Behind ‘Assassin’s Creed,’ ‘Rainbow Six’ and ‘Far Cry’",
-      "link": "https://variety.com/2026/gaming/news/tencent-investment-ubisoft-ownership-vantage-studios-1236970150/",
-      "source": "Variety",
-      "category": "entertainment",
-      "summary": "Ubisoft, as it continues to try to right its financial ship, signed a binding agreement with Tencent for an additional investment of €448 million (about $487 million). The investment comes after Chinese gaming giant Tencent made a $1.25 billion investment (€1.16 billion) into France-based Ubisoft s new Vantage Studios subsidiary in 2025. The Vantage Studios portfolio [ ]",
-      "published": "2026-12-09T18:18:29+00:00",
-      "fetched": "2026-12-09T19:30:42.982463+00:00"
-    },
-    {
-      "id": "bdd1914121dffe4f",
-      "title": "Journey Drummer Deen Castronovo Leaves Band: ‘Music Will Always Be a Part of My Life’",
-      "link": "https://www.rollingstone.com/music/music-news/journey-drummer-deen-castronovo-leaves-band-1235672824/",
-      "source": "Rolling Stone",
-      "category": "entertainment",
-      "summary": "The drummer recently had to abandon two concerts for unexplained medical emergencies",
-      "published": "2026-12-09T17:48:33+00:00",
-      "fetched": "2026-12-09T19:30:43.120575+00:00"
-    },
-    {
-      "id": "0ce9beca47f0d274",
-      "title": "New Doc Exposes Goal of Andrew Tate’s War Room: ‘Penetrating the Elite’",
-      "link": "https://www.rollingstone.com/culture/culture-features/andrew-tate-toxic-empire-documentary-1235664410/",
-      "source": "Rolling Stone",
-      "category": "entertainment",
-      "summary": "Andrew Tate: Toxic Empire uses interview with former friends, associates, and even acquaintances of his father to chart the manosphere influencer's rise to fame",
-      "published": "2026-12-09T17:35:40+00:00",
-      "fetched": "2026-12-09T19:30:43.120605+00:00"
-    },
-    {
-      "id": "ed1f25fce7083061",
-      "title": "Celeste Rivas Hernandez’s Parents Dismiss Lawsuit Against D4vd to ‘Focus Solely’ on Criminal Trial",
-      "link": "https://www.rollingstone.com/music/music-news/d4vd-celeste-rivas-hernandez-parents-dismiss-lawsuit-murder-1235672738/",
-      "source": "Rolling Stone",
-      "category": "entertainment",
-      "summary": "But they left the door open to refile",
-      "published": "2026-12-09T16:30:24+00:00",
-      "fetched": "2026-12-09T19:30:43.120629+00:00"
-    },
-    {
-      "id": "89aae8325af2fb2b",
-      "title": "Remember Beatle Boots? Paul McCartney Toasts the Footwear Phenomenon in ‘Chelsea Boots’ Video",
-      "link": "https://www.rollingstone.com/music/music-news/paul-mccartney-chelsea-boots-music-video-1235672716/",
-      "source": "Rolling Stone",
-      "category": "entertainment",
-      "summary": "Song features on special edition of Fab One's recent The Boys of Dungeon Lane album",
-      "published": "2026-12-09T15:48:26+00:00",
-      "fetched": "2026-12-09T19:30:43.120656+00:00"
-    },
-    {
-      "id": "d36cadd38133d6cd",
-      "title": "Library of Congress Adds ‘Avengers,’ ‘Moulin Rouge,’ ‘9 to 5’ to National Film Registry",
-      "link": "https://www.rollingstone.com/tv-movies/tv-movie-news/national-film-registry-avengers-stand-by-me-9-to-5-1235672714/",
-      "source": "Rolling Stone",
-      "category": "entertainment",
-      "summary": "Other new additions include Stand By Me, Coming to America , and Finding Nemo",
-      "published": "2026-12-09T15:37:25+00:00",
-      "fetched": "2026-12-09T19:30:43.120683+00:00"
     }
   ]
 }
