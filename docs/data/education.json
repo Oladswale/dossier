@@ -1,8 +1,28 @@
 {
   "category": "education",
-  "updated": "2026-12-16T08:11:26.698291+00:00",
+  "updated": "2026-12-16T20:28:06.723087+00:00",
   "count": 150,
   "items": [
+    {
+      "id": "71be1e72149bff90",
+      "title": "The World’s Oldest Known Book on Recreational Origami: Discover a Remarkable 1797 Japanese Guide to Folding Paper Cranes",
+      "link": "https://www.openculture.com/2026/12/the-worlds-oldest-known-book-on-recreational-origami.html",
+      "source": "Open Culture",
+      "category": "education",
+      "summary": "Several generations of children around the world have now grown up hearing the story of Sadako Sasaki. Just two years old when the American atomic bomb detonated a mile from her home in Hiroshima in 1945, she at first seemed miraculously uninjured; only in early adolescence did she develop the symptoms of the leukemia locally [ ]",
+      "published": "2026-12-16T10:00:43+00:00",
+      "fetched": "2026-12-16T20:28:06.722905+00:00"
+    },
+    {
+      "id": "f514c8ecb5f1b57a",
+      "title": "Jorge Luis Borges Draws a Self-Portrait After Going Blind",
+      "link": "https://www.openculture.com/2026/12/borges-draws-a-self-portrait-after-going-blind.html",
+      "source": "Open Culture",
+      "category": "education",
+      "summary": "Jorge Luis Borges (1899–1986), one of the great writers to come out of Argentina, went blind when he was only 55 years old. As unsettling as it must have been, it wasn’t particularly a surprise. He once told The New York Times, “I knew I would go blind, because my father, my paternal grandmother, my great-grandfather, [ ]",
+      "published": "2026-12-16T09:00:53+00:00",
+      "fetched": "2026-12-16T20:28:06.722941+00:00"
+    },
     {
       "id": "b8fe60ab619c5ffb",
       "title": "From coding to choreography, Chase Vanias turns imagination into purpose",
@@ -1482,26 +1502,6 @@
       "summary": "There are plenty of good reasons a student might want to go to Harvard. One is its long history, at least by American standards; another is the formidable accomplishments of the professors hired to teach there. But on some level, a teenager looking to come up in the world — or, in many cases, parents [ ]",
       "published": "2026-11-09T10:00:07+00:00",
       "fetched": "2026-11-09T14:28:44.655005+00:00"
-    },
-    {
-      "id": "c5627480b885bd30",
-      "title": "“Don’t Try”: Charles Bukowski’s Concise Philosophy of Art and Life",
-      "link": "https://www.openculture.com/2026/11/dont-try-charles-bukowskis-concise-philosophy-of-art-and-life.html",
-      "source": "Open Culture",
-      "category": "education",
-      "summary": "In 1994, Charles Bukowski was buried in a Los Angeles cemetery, beneath a simple gravestone. The stone memorializes the poet’s name. It recites his dates of birth and death, but adds the symbol of a boxer between the two, suggesting his life was a struggle.",
-      "published": "2026-11-09T09:03:39+00:00",
-      "fetched": "2026-11-09T14:28:44.655051+00:00"
-    },
-    {
-      "id": "f5cf087497873d8a",
-      "title": "A single AI model simulates the behavior of many substances, from sliding sand to folding proteins",
-      "link": "https://news.mit.edu/2026/single-ai-model-simulates-many-substances-behavior-1109",
-      "source": "MIT News",
-      "category": "education",
-      "summary": "By learning how matter moves, the WorldParticle system could assist with developing soft robots, medicines, and more.",
-      "published": "2026-11-09T05:00:00+00:00",
-      "fetched": "2026-11-09T14:28:43.798218+00:00"
     }
   ]
 }
