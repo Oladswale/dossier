@@ -1,8 +1,18 @@
 {
   "category": "education",
-  "updated": "2026-12-15T17:12:10.140902+00:00",
+  "updated": "2026-12-16T08:11:26.698291+00:00",
   "count": 150,
   "items": [
+    {
+      "id": "b8fe60ab619c5ffb",
+      "title": "From coding to choreography, Chase Vanias turns imagination into purpose",
+      "link": "https://news.mit.edu/2026/chase-vanias-turns-imagination-into-purpose-1216",
+      "source": "MIT News",
+      "category": "education",
+      "summary": "“It’s the creative aspect of solving a problem that guides me,” says the senior, who has packed his time at MIT with research, fashion, dance, and developing tech for social impact.",
+      "published": "2026-12-16T05:00:00+00:00",
+      "fetched": "2026-12-16T08:11:25.961610+00:00"
+    },
     {
       "id": "c9290b2b98bf4f59",
       "title": "Using computational materials science to engineer higher-burnup fuels",
@@ -1492,16 +1502,6 @@
       "summary": "By learning how matter moves, the WorldParticle system could assist with developing soft robots, medicines, and more.",
       "published": "2026-11-09T05:00:00+00:00",
       "fetched": "2026-11-09T14:28:43.798218+00:00"
-    },
-    {
-      "id": "ac43b5060a01953c",
-      "title": "AI-assisted learning platform helps robots reason beyond literal commands",
-      "link": "https://news.mit.edu/2026/ai-assisted-learning-platform-helps-robots-reason-beyond-literal-commands-1109",
-      "source": "MIT News",
-      "category": "education",
-      "summary": "The new approach, known as FLEX, could lead to more intuitive, interactive household and assistive robots.",
-      "published": "2026-11-09T05:00:00+00:00",
-      "fetched": "2026-11-09T14:28:43.798244+00:00"
     }
   ]
 }
