@@ -1,8 +1,58 @@
 {
   "category": "real-estate",
-  "updated": "2026-12-16T20:28:07.527864+00:00",
+  "updated": "2026-12-17T03:38:50.115961+00:00",
   "count": 150,
   "items": [
+    {
+      "id": "84fa5f75dbaeb106",
+      "title": "Housing Market Isn’t in ‘Recession’ Says NAR—Despite Predicting Zero Growth in 2027",
+      "link": "https://www.realtor.com/news/trends/2027-housing-market-forecast-nar/",
+      "source": "Realtor.com News",
+      "category": "real-estate",
+      "summary": "Citing 6.8% mortgage rates and low buyer confidence, the National Association of Realtors forecasts 0% growth for home sales and prices.",
+      "published": "2026-12-16T23:04:06+00:00",
+      "fetched": "2026-12-17T03:38:50.115421+00:00"
+    },
+    {
+      "id": "ce93e5a12ab3ea15",
+      "title": "Timothée Chalamet and Paul Rudd Once Lived in the Same NYC Building—and There’s a Hilarious Keepsake to Prove It",
+      "link": "https://www.realtor.com/news/celebrity-real-estate/timothee-chalamet-paul-rudd-new-york-city-neighbors/",
+      "source": "Realtor.com News",
+      "category": "real-estate",
+      "summary": "The A-list actors had an unlikely connection after living in the same New York City apartment building, and Chalamet's kept the proof.",
+      "published": "2026-12-16T22:26:34+00:00",
+      "fetched": "2026-12-17T03:38:50.115452+00:00"
+    },
+    {
+      "id": "3597d79ca6b3980d",
+      "title": "He’s Issued Over $100 Million in Crypto-Backed Mortgages—and Says They’re Built To Withstand Bitcoin’s Crash",
+      "link": "https://www.realtor.com/advice/finance/bitcoin-crash-crypto-backed-mortgages/",
+      "source": "Realtor.com News",
+      "category": "real-estate",
+      "summary": "Bitcoin has lost nearly two-thirds of its value since October 2025, testing crypto mortgages and their protections for homeowners.",
+      "published": "2026-12-16T22:07:14+00:00",
+      "fetched": "2026-12-17T03:38:50.115477+00:00"
+    },
+    {
+      "id": "4c3f2c282f24f2e0",
+      "title": "Beach Erosion Threatens Dozens of Long Island Homes on Exclusive North Fork",
+      "link": "https://www.realtor.com/news/trends/long-island-beaches-erosion-mattituck-homes-threatened/",
+      "source": "Realtor.com News",
+      "category": "real-estate",
+      "summary": "The situation is particularly dire on the island’s north fork, where a Mattituck beach is shrinking due to man-made barriers.",
+      "published": "2026-12-16T21:35:56+00:00",
+      "fetched": "2026-12-17T03:38:50.115500+00:00"
+    },
+    {
+      "id": "8dfad676d2cc24ba",
+      "title": "Jason and Kylie Kelce Reveal They Have a No-Screen Household—As Uncle Travis Kelce Recommends an Alternative for Concerned Parents",
+      "link": "https://www.realtor.com/news/sports/jason-kylie-kelce-no-screen-household-travis-kelce-parenting-recommendation/",
+      "source": "Realtor.com News",
+      "category": "real-estate",
+      "summary": "Kylie Kelce joined the NFL brothers on an episode of their podcast where they weighed in on the effects screen time has on children.",
+      "published": "2026-12-16T20:55:13+00:00",
+      "fetched": "2026-12-17T03:38:50.115524+00:00"
+    },
     {
       "id": "4ba6005d30712a06",
       "title": "‘Shark Tank’ Star Barbara Corcoran Reveals She Took Control of Her Household Finances Because Her Husband Is ‘Bad at Making Money’",
@@ -1452,56 +1502,6 @@
       "summary": "Economists agree that the U.S. is short on houses. But how it counts that shortage will have a big impact on how that shortage is solved.",
       "published": "2026-12-08T18:24:12+00:00",
       "fetched": "2026-12-09T02:56:58.003840+00:00"
-    },
-    {
-      "id": "243a5348244636c6",
-      "title": "Pink Files for Divorce From Carey Hart After the Two Bought Separate NYC Homes Just Blocks Apart",
-      "link": "https://www.realtor.com/news/celebrity-real-estate/pink-carey-hart-buy-separate-new-york-city-homes-blocks-away-split/",
-      "source": "Realtor.com News",
-      "category": "real-estate",
-      "summary": "The 47-year-old singer, whose real name is Alecia Moore, purchased a historic Greenwich Village townhouse for $21.5 million in April.",
-      "published": "2026-12-08T17:17:00+00:00",
-      "fetched": "2026-12-09T02:56:58.003860+00:00"
-    },
-    {
-      "id": "bb61c3a09b9b6bce",
-      "title": "Music Icon James Taylor Loses His $3.7 Million Massachusetts Home in Devastating Fire",
-      "link": "https://www.realtor.com/news/celebrity-real-estate/james-taylor-massachusetts-home-destroyed-by-fire/",
-      "source": "Realtor.com News",
-      "category": "real-estate",
-      "summary": "Taylor's $3.7 million Massachusetts home went up in flames after a \"catastrophic\" fire devastated the property on Monday evening.",
-      "published": "2026-12-08T17:13:39+00:00",
-      "fetched": "2026-12-08T17:16:50.006758+00:00"
-    },
-    {
-      "id": "1e54f5c2dd08326b",
-      "title": "Steve Martin and His Wife ‘Fantasized’ About Leaving Their Bicoastal Life To Relocate to London",
-      "link": "https://www.realtor.com/news/celebrity-real-estate/steve-martin-wife-fantasized-moving-london/",
-      "source": "Realtor.com News",
-      "category": "real-estate",
-      "summary": "The \"Only Murders in the Building\" star loved filming the series abroad and even considered moving across the pond full time.",
-      "published": "2026-12-08T16:19:33+00:00",
-      "fetched": "2026-12-08T17:16:50.006785+00:00"
-    },
-    {
-      "id": "c09f42e1c1d97fa2",
-      "title": "AOC Will Run for Senate in 2028 After Calling for Sweeping Housing Reforms",
-      "link": "https://www.realtor.com/news/real-estate-news/aoc-run-senate-2028-new-federal-housing-authority/",
-      "source": "Realtor.com News",
-      "category": "real-estate",
-      "summary": "Rep. Ocasio-Cortez has decided to forgo a presidential bid in favor of trying to succeed Sen. Chuck Schumer.",
-      "published": "2026-12-08T15:28:37+00:00",
-      "fetched": "2026-12-09T02:56:58.003890+00:00"
-    },
-    {
-      "id": "611cbe40d8cf4a2a",
-      "title": "AOC Announces 2028 Senate Bid After Calling for Creation of New Federal Housing Development Authority",
-      "link": "https://www.realtor.com/news/real-estate-news/aoc-run-senate-2028-new-federal-housing-authority/",
-      "source": "Realtor.com News",
-      "category": "real-estate",
-      "summary": "Rep. Ocasio-Cortez has decided to forgo a presidential bid in favor of trying to succeed Sen. Chuck Schumer.",
-      "published": "2026-12-08T15:28:37+00:00",
-      "fetched": "2026-12-08T17:16:50.006803+00:00"
     }
   ]
 }

@@ -1,8 +1,108 @@
 {
   "category": "finance",
-  "updated": "2026-12-16T20:27:51.788214+00:00",
+  "updated": "2026-12-17T03:38:33.691307+00:00",
   "count": 150,
   "items": [
+    {
+      "id": "a7949dbb98d81761",
+      "title": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
+      "link": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
+      "source": "MarketWatch Top Stories",
+      "category": "finance",
+      "summary": "“I cannot get my head around spending.”",
+      "published": "2026-12-17T01:30:00+00:00",
+      "fetched": "2026-12-17T03:38:33.044297+00:00"
+    },
+    {
+      "id": "e04cb7d654ac58ff",
+      "title": "My wife and I bought a beach house in Orange County 15 years ago. Here’s why I regret it.",
+      "link": "https://www.marketwatch.com/story/my-wife-and-i-bought-a-beach-house-in-orange-county-15-years-ago-heres-why-i-regret-it-71f6c4c1?mod=mw_rss_topstories",
+      "source": "MarketWatch Top Stories",
+      "category": "finance",
+      "summary": "“My wife loves it and calls it her happy place.”",
+      "published": "2026-12-17T01:16:00+00:00",
+      "fetched": "2026-12-17T03:38:33.044332+00:00"
+    },
+    {
+      "id": "9e95e3ab30b112c3",
+      "title": "My son will receive a $300,000 settlement from a lawsuit. How do we protect it from the IRS?",
+      "link": "https://www.marketwatch.com/story/we-want-to-avoid-any-costly-mistakes-my-son-will-receive-300-000-from-a-lawsuit-how-can-he-minimize-his-taxes-13852aef?mod=mw_rss_topstories",
+      "source": "MarketWatch Top Stories",
+      "category": "finance",
+      "summary": "“He currently rents and has $30,000 in debt, which isn’t unusual for someone his age.”",
+      "published": "2026-12-17T01:15:00+00:00",
+      "fetched": "2026-12-17T03:38:33.044357+00:00"
+    },
+    {
+      "id": "140135a6c3f2ed96",
+      "title": "‘We were basically flying blind’ — Schwab customers bristle as popular Thinkorswim desktop platform hit with outage",
+      "link": "https://www.marketwatch.com/story/we-were-basically-flying-blind-schwab-customers-bristle-as-popular-thinkorswim-desktop-platform-hit-with-outage-ee7b726a?mod=mw_rss_topstories",
+      "source": "MarketWatch Top Stories",
+      "category": "finance",
+      "summary": "Options traders who favor the platform said the outage made it difficult to manage their positions",
+      "published": "2026-12-16T23:27:00+00:00",
+      "fetched": "2026-12-17T03:38:33.044382+00:00"
+    },
+    {
+      "id": "b2c64c1c32aecbdd",
+      "title": "Salesforce’s stock could trail its rivals as AI worries turn into financial reality, analyst warns",
+      "link": "https://www.marketwatch.com/story/salesforces-stock-could-trail-its-rivals-as-ai-worries-turn-into-financial-reality-analyst-warns-f7a1cb55?mod=mw_rss_topstories",
+      "source": "MarketWatch Top Stories",
+      "category": "finance",
+      "summary": "An analyst worries that IT teams could shift budget dollars away from Salesforce as they look to fund AI investments and meet growing cybersecurity needs.",
+      "published": "2026-12-16T22:48:00+00:00",
+      "fetched": "2026-12-17T03:38:33.044405+00:00"
+    },
+    {
+      "id": "040fb659d43789d6",
+      "title": "Nvidia’s stock edges higher, but the company’s challenges are mounting",
+      "link": "https://www.marketwatch.com/story/nvidias-stock-rallies-but-the-companys-challenges-are-mounting-872c87f7?mod=mw_rss_topstories",
+      "source": "MarketWatch Top Stories",
+      "category": "finance",
+      "summary": "Reports of a new investigation by the New York attorney general and of additional extramarital relationships involving Jensen Huang add to an “already heavy” backdrop for Nvidia investors.",
+      "published": "2026-12-16T22:46:00+00:00",
+      "fetched": "2026-12-17T03:38:33.044431+00:00"
+    },
+    {
+      "id": "6a96e7c4df127910",
+      "title": "Charles Schwab's Thinkorswim trading platform experiencing outage",
+      "link": "https://www.cnbc.com/2026/12/16/charles-schwab-thinkorswim-trading-platform-issue.html",
+      "source": "CNBC Finance",
+      "category": "finance",
+      "summary": "Users of the online trading platform's desktop version reported issues Wednesday morning. The company confirmed it was aware of the issues in the afternoon.",
+      "published": "2026-12-16T22:11:21+00:00",
+      "fetched": "2026-12-17T03:38:33.123702+00:00"
+    },
+    {
+      "id": "7d9e41d7f217db15",
+      "title": "Micron’s earnings report is expected to show major growth — but Wall Street is jittery",
+      "link": "https://www.marketwatch.com/story/microns-earnings-report-is-expected-to-show-major-growth-but-wall-street-is-jittery-beea1707?mod=mw_rss_topstories",
+      "source": "MarketWatch Top Stories",
+      "category": "finance",
+      "summary": "Micron investors will be looking past this quarter for signs of durability extending beyond the near term.",
+      "published": "2026-12-16T21:54:00+00:00",
+      "fetched": "2026-12-17T03:38:33.044451+00:00"
+    },
+    {
+      "id": "5b212838c4bdb968",
+      "title": "For the first time since 1941, the S&P 500 is on pace to book losses in each of the final four months of a year",
+      "link": "https://www.marketwatch.com/story/for-the-first-time-since-1941-the-s-p-500-is-on-pace-to-book-losses-in-each-of-the-final-four-months-of-a-year-55e93c38?mod=mw_rss_topstories",
+      "source": "MarketWatch Top Stories",
+      "category": "finance",
+      "summary": "The S P 500 is down around 5% so far this month",
+      "published": "2026-12-16T21:41:00+00:00",
+      "fetched": "2026-12-17T03:38:33.044470+00:00"
+    },
+    {
+      "id": "37b31806167ef5db",
+      "title": "These hardware stocks look like the safest bets in an ‘AI doomsday’ scenario, analyst says",
+      "link": "https://www.marketwatch.com/story/these-hardware-stocks-look-like-the-safest-bets-in-an-ai-doomsday-scenario-analyst-says-2f9760a1?mod=mw_rss_topstories",
+      "source": "MarketWatch Top Stories",
+      "category": "finance",
+      "summary": "Apple’s stock could stand out in the event of an extreme AI downturn, according to Bernstein, but Seagate shares could also prove resilient.",
+      "published": "2026-12-16T21:13:00+00:00",
+      "fetched": "2026-12-17T03:38:33.044493+00:00"
+    },
     {
       "id": "fe196fcc7a4d8f16",
       "title": "I’m an ER doctor. Here’s what to do if your doctor is distracted and your symptoms get brushed off.",
@@ -1402,106 +1502,6 @@
       "summary": "SARS wants your crypto receipts, Amazon finds another way into South Africa, and Soweto’s children dream of space.",
       "published": "2026-12-14T13:26:22+00:00",
       "fetched": "2026-12-14T23:38:54.397563+00:00"
-    },
-    {
-      "id": "efebaf28f209a468",
-      "title": "Lagos ranks Nigeria’s best state for ease of doing business in 2026, South East leads zones",
-      "link": "https://nairametrics.com/2026/12/14/lagos-ranks-nigerias-best-state-for-ease-of-doing-business-in-2026-south-east-leads-zones/",
-      "source": "Nairametrics",
-      "category": "finance",
-      "summary": "Lagos State has emerged as Nigeria’s best-performing state for ease of doing business in 2026, scoring 81.1% in the latest subnational assessment released by the Presidential Enabling Business Environment Council (PEBEC). The post Lagos ranks Nigeria’s best state for ease of doing business in 2026, South East leads zones appeared first on Nairametrics .",
-      "published": "2026-12-14T13:25:09+00:00",
-      "fetched": "2026-12-14T23:38:52.159847+00:00"
-    },
-    {
-      "id": "72ff532f0e8f28be",
-      "title": "NRS says only 16% of 8,141 large taxpayers onboarded e-invoicing platform by September",
-      "link": "https://nairametrics.com/2026/12/14/nrs-says-only-16-of-8141-large-taxpayers-onboarded-e-invoicing-platform-by-september/",
-      "source": "Nairametrics",
-      "category": "finance",
-      "summary": "The Nigeria Revenue Service (NRS) has disclosed that, as of September 2026, only 1,343, representing 16.5% of the 8,141 large taxpayers in Nigeria had onboarded the national e-invoicing programme, the Merchant Buyer Solution (MBS), as compliance enforcement approaches. The post NRS says only 16% of 8,141 large taxpayers onboarded e-invoicing platform by September appeared first on Nairametrics .",
-      "published": "2026-12-14T13:07:54+00:00",
-      "fetched": "2026-12-14T23:38:52.159873+00:00"
-    },
-    {
-      "id": "30f7de5a552b0842",
-      "title": "Nigeria’s new tax reliefs: Experts, businesses raise implementation concerns over expected price cuts",
-      "link": "https://nairametrics.com/2026/12/14/nigerias-new-tax-reliefs-experts-businesses-raise-implementation-concerns-over-expected-price-cuts/",
-      "source": "Nairametrics",
-      "category": "finance",
-      "summary": "The Federal Government’s new tax measures will take effect on January 1, 2027, introducing expanded Value Added Tax (VAT) reliefs, adjustments to withholding tax obligations and new provisions for taxing foreign digital businesses operating in Nigeria. The post Nigeria’s new tax reliefs: Experts, businesses raise implementation concerns over expected price cuts appeared first on Nairametrics .",
-      "published": "2026-12-14T12:58:13+00:00",
-      "fetched": "2026-12-14T23:38:52.159920+00:00"
-    },
-    {
-      "id": "e838a4003c6d26c6",
-      "title": "NMDPRA, FCCPC launch joint crackdown on fuel market abuses ahead of Christmas",
-      "link": "https://nairametrics.com/2026/12/14/nmdpra-fccpc-launch-joint-crackdown-on-fuel-market-abuses-ahead-of-christmas/",
-      "source": "Nairametrics",
-      "category": "finance",
-      "summary": "The Nigerian Midstream and Downstream Petroleum Regulatory Authority (NMDPRA) and the Federal Competition and Consumer Protection Commission (FCCPC) have launched a joint regulatory initiative to tackle sharp practices by petroleum marketers, including fuel under-dispensing, product quality violations and pricing abuses. The post NMDPRA, FCCPC launch joint crackdown on fuel market abuses ahead of Christmas appeared first on Nairametrics .",
-      "published": "2026-12-14T12:34:26+00:00",
-      "fetched": "2026-12-14T23:38:52.159948+00:00"
-    },
-    {
-      "id": "0d3185d5cd5b5b29",
-      "title": "Nigeria’s National Theatre, where the Internet stops",
-      "link": "https://techcabal.com/2026/12/14/the-national-theatre-without-internet/",
-      "source": "TechCabal",
-      "category": "finance",
-      "summary": "Despite a ₦68 billion restoration, Lagos’s iconic National Theatre remains an indoor connectivity dead zone—forcing visitors and conference attendees to step outside just to get online. Telecom engineers and industry leaders explain why Nigeria’s thick concrete structures, outdoor-first mobile networks, and outdated building codes leave major landmarks offline, and how digital infrastructure can be built into future renovations from day one.",
-      "published": "2026-12-14T10:19:19+00:00",
-      "fetched": "2026-12-14T23:38:54.397598+00:00"
-    },
-    {
-      "id": "02f40325104b307e",
-      "title": "Every ₦19 these Nigerian banks earn comes with a ₦100 salary bill",
-      "link": "https://techcabal.com/2026/12/14/nigerian-banks-salary-costs-2026/",
-      "source": "TechCabal",
-      "category": "finance",
-      "summary": "Nigerian banks are spending more on staff than a year ago, even as income growth slows, putting pressure on operating margins.",
-      "published": "2026-12-14T09:16:09+00:00",
-      "fetched": "2026-12-14T23:38:54.397616+00:00"
-    },
-    {
-      "id": "0e5c489011fb4df2",
-      "title": "Kenya puts ABC Bank into receivership after weeks of cash shortages",
-      "link": "https://techcabal.com/2026/12/14/kenya-abc-bank-two-weeks-cash-turmoil/",
-      "source": "TechCabal",
-      "category": "finance",
-      "summary": "Kenya’s central bank has placed African Banking Corporation (ABC Bank) into receivership after a wave of deposit withdrawals and mounting bad loans",
-      "published": "2026-12-14T07:56:51+00:00",
-      "fetched": "2026-12-14T23:38:54.397636+00:00"
-    },
-    {
-      "id": "dfd47531300f48dd",
-      "title": "Former Channels Television top executive, Ladi Akeredolu-Ale, is dead",
-      "link": "https://nairametrics.com/2026/12/13/former-channels-television-top-executive-ladi-akeredolu-ale-is-dead/",
-      "source": "Nairametrics",
-      "category": "finance",
-      "summary": "Dr Ladi Akeredolu-Ale, a Nigerian broadcaster and former Director-General of the Ondo State Radiovision Corporation (OSRC), has died. The post Former Channels Television top executive, Ladi Akeredolu-Ale, is dead appeared first on Nairametrics .",
-      "published": "2026-12-13T19:02:49+00:00",
-      "fetched": "2026-12-14T02:43:29.664929+00:00"
-    },
-    {
-      "id": "9f6e9d292f08f66c",
-      "title": "Nigeria’s crude oil production hits 1.52mbpd in November, meets OPEC quota for seventh month",
-      "link": "https://nairametrics.com/2026/12/13/nigerias-crude-oil-production-hits-1-52mbpd-in-november-meets-opec-quota-for-seventh-month/",
-      "source": "Nairametrics",
-      "category": "finance",
-      "summary": "Nigeria recorded average daily crude oil and condensate production of 1.716 million barrels per day (mbpd) in November 2026. The post Nigeria’s crude oil production hits 1.52mbpd in November, meets OPEC quota for seventh month appeared first on Nairametrics .",
-      "published": "2026-12-13T18:49:08+00:00",
-      "fetched": "2026-12-14T02:43:29.664983+00:00"
-    },
-    {
-      "id": "7ca7fdcc84a14df4",
-      "title": "ANC warns ambassadors over South Africa’s $31bn US minerals and LNG proposal",
-      "link": "https://nairametrics.com/2026/12/13/anc-warns-ambassadors-over-south-africas-31bn-us-minerals-and-lng-proposal/",
-      "source": "Nairametrics",
-      "category": "finance",
-      "summary": "The African National Congress (ANC) has warned South African ambassadors against making international commitments outside government The post ANC warns ambassadors over South Africa’s $31bn US minerals and LNG proposal appeared first on Nairametrics .",
-      "published": "2026-12-13T18:23:22+00:00",
-      "fetched": "2026-12-14T02:43:29.665020+00:00"
     }
   ]
 }
