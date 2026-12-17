@@ -1,8 +1,268 @@
 {
   "category": "finance",
-  "updated": "2026-12-17T11:58:19.022334+00:00",
+  "updated": "2026-12-17T17:34:18.725773+00:00",
   "count": 150,
   "items": [
+    {
+      "id": "e5000266dac91dcb",
+      "title": "Lutnick hit with bipartisan backlash as he defends his handling of Nvidia’s advanced chips at Senate hearing",
+      "link": "https://www.marketwatch.com/story/lutnick-defends-his-handling-of-nvidias-advanced-chips-at-senate-hearing-touting-his-much-much-stronger-rules-dfeff4d5?mod=mw_rss_topstories",
+      "source": "MarketWatch Top Stories",
+      "category": "finance",
+      "summary": "Commerce secretary says an indictment is coming “very soon” for former Megaspeed executive Alice Huang.",
+      "published": "2026-12-17T17:24:00+00:00",
+      "fetched": "2026-12-17T17:34:17.937573+00:00"
+    },
+    {
+      "id": "c72475c717ffb1cc",
+      "title": "IsDB approves $100.55 million for Nigeria housing project targeting Abuja",
+      "link": "https://nairametrics.com/2026/12/17/isdb-approves-100-55-million-for-nigeria-housing-project-targeting-abuja/",
+      "source": "Nairametrics",
+      "category": "finance",
+      "summary": "The Islamic Development Bank (IsDB) has approved $100.55 million in financing for an affordable housing project in Nigeria, targeting the country's housing shortage, particularly in Abuja. The post IsDB approves $100.55 million for Nigeria housing project targeting Abuja appeared first on Nairametrics .",
+      "published": "2026-12-17T16:50:24+00:00",
+      "fetched": "2026-12-17T17:34:18.443301+00:00"
+    },
+    {
+      "id": "3b9fae07f13ca6ec",
+      "title": "Why AMD and Broadcom are among Wells Fargo’s top chip stocks for next year — but Micron isn’t",
+      "link": "https://www.marketwatch.com/story/why-amd-and-broadcom-are-among-wells-fargos-top-chip-stocks-for-next-year-but-micron-isnt-d9cadfe7?mod=mw_rss_topstories",
+      "source": "MarketWatch Top Stories",
+      "category": "finance",
+      "summary": "Broadcom has an opportunity to reverse its severe underperformance, according to an analyst.",
+      "published": "2026-12-17T16:28:00+00:00",
+      "fetched": "2026-12-17T17:34:17.937613+00:00"
+    },
+    {
+      "id": "20b1bf9cf14b76ca",
+      "title": "Chicago Fed's Goolsbee warns AI is posing 'dangerous' inflation threat",
+      "link": "https://www.cnbc.com/2026/12/17/ai-inflation-goolsbee-fed.html",
+      "source": "CNBC Finance",
+      "category": "finance",
+      "summary": "The policymaker noted there are growing signs that price increases from energy and tariffs are beginning to wane.",
+      "published": "2026-12-17T16:27:31+00:00",
+      "fetched": "2026-12-17T17:34:18.055302+00:00"
+    },
+    {
+      "id": "76a6db38837710f0",
+      "title": "Vivo V80 FE: What to know about Vivo’s new smartphone",
+      "link": "https://techcabal.com/2026/12/17/vivo-v80-fe-price-release-date-specs/",
+      "source": "TechCabal",
+      "category": "finance",
+      "summary": "Table of contents Is the Vivo V80 FE coming to Nigeria? Vivo V80 FE release date Vivo V80 FE price Detailed specs Vivo V80 FE vs Vivo V70 FE Where you can buy the Vivo V80 FE Vivo launched the Vivo V80 FE in India on Thursday, December 17, 2026, with prices starting at Rs [ ]",
+      "published": "2026-12-17T16:27:06+00:00",
+      "fetched": "2026-12-17T17:34:18.725402+00:00"
+    },
+    {
+      "id": "ee196ec5ad569122",
+      "title": "Why the E.U. just fined TikTok $2 billion for acting like a ‘slot machine’ — and ordered it to kill infinite scroll",
+      "link": "https://www.marketwatch.com/story/why-the-e-u-just-fined-tiktok-2-billion-for-acting-like-a-slot-machine-and-ordered-it-to-kill-infinite-scroll-a0166743?mod=mw_rss_topstories",
+      "source": "MarketWatch Top Stories",
+      "category": "finance",
+      "summary": "The social-media platform has been ordered to pay the largest fine ever given under the European Union’s Digital Services Act.",
+      "published": "2026-12-17T16:11:00+00:00",
+      "fetched": "2026-12-17T17:34:17.937647+00:00"
+    },
+    {
+      "id": "dcc5d057da78fde0",
+      "title": "Gen Z and millennials are saving in their 401(k)s earlier than any generation before them. So why are they raiding them?",
+      "link": "https://www.marketwatch.com/story/gen-z-and-millennials-are-saving-in-their-401-k-s-earlier-than-any-generation-before-them-so-why-are-they-raiding-them-ab4a207e?mod=mw_rss_topstories",
+      "source": "MarketWatch Top Stories",
+      "category": "finance",
+      "summary": "Everyday costs and shorter-term goals make saving for the future difficult for Gen Z and millennials",
+      "published": "2026-12-17T16:00:00+00:00",
+      "fetched": "2026-12-17T17:34:17.937673+00:00"
+    },
+    {
+      "id": "aa2343214e25be11",
+      "title": "AI boom is driving up the cost of critical U.S. imports at the fastest pace on record",
+      "link": "https://www.marketwatch.com/story/ai-boom-is-driving-up-the-cost-of-critical-u-s-imports-at-the-fastest-pace-on-record-fc3c0416?mod=mw_rss_topstories",
+      "source": "MarketWatch Top Stories",
+      "category": "finance",
+      "summary": "The roots of the current inflation surge trace back to the Trump administration tariffs in 2025 and a spike in oil prices last spring after the start of the war with Iran. Now a historic investment boom in artificial intelligence is making inflation worse.",
+      "published": "2026-12-17T15:57:00+00:00",
+      "fetched": "2026-12-17T17:34:17.937705+00:00"
+    },
+    {
+      "id": "fe39a2ee3d398543",
+      "title": "Nvidia’s stock heads for its biggest gain since the day of Jensen Huang’s return",
+      "link": "https://www.marketwatch.com/story/nvidias-stock-is-on-track-for-its-biggest-gain-since-the-day-of-jensen-huangs-return-759828c6?mod=mw_rss_topstories",
+      "source": "MarketWatch Top Stories",
+      "category": "finance",
+      "summary": "Shares of Nvidia climbed on reports of a new Anthropic chip deal along with general semiconductor enthusiasm.",
+      "published": "2026-12-17T15:35:00+00:00",
+      "fetched": "2026-12-17T17:34:17.937735+00:00"
+    },
+    {
+      "id": "366d13673688c0cd",
+      "title": "We planned a trip to Italy on our Social Security budget — and saved hundreds of dollars by using AI",
+      "link": "https://www.marketwatch.com/story/how-ai-helped-us-plan-a-trip-to-italy-on-our-social-security-budget-and-save-hundreds-of-dollars-e9d73e0d?mod=mw_rss_topstories",
+      "source": "MarketWatch Top Stories",
+      "category": "finance",
+      "summary": "Artificial intelligence helped us hammer out accommodations, transportation, activities, tours and restaurants",
+      "published": "2026-12-17T15:30:00+00:00",
+      "fetched": "2026-12-17T17:34:17.937760+00:00"
+    },
+    {
+      "id": "e470d7460d8ab20a",
+      "title": "‘We’ll never run out of money’: My husband and I are retired with $3 million. Why do I feel guilty about our good fortune?",
+      "link": "https://www.marketwatch.com/story/well-never-run-out-of-money-my-husband-and-i-are-retired-with-3-million-why-do-i-feel-guilty-about-our-success-80faf790?mod=mw_rss_topstories",
+      "source": "MarketWatch Top Stories",
+      "category": "finance",
+      "summary": "“My career was in finance, so I am savvier than many about money.”",
+      "published": "2026-12-17T15:15:00+00:00",
+      "fetched": "2026-12-17T17:34:17.937786+00:00"
+    },
+    {
+      "id": "57db26d31ae20719",
+      "title": "Moderna’s stock rallies as vaccine developed with Merck shows ‘encouraging’ results in bladder cancer",
+      "link": "https://www.marketwatch.com/story/modernas-stock-soars-25-as-cancer-vaccine-developde-with-merck-shows-encouraging-results-in-bladder-cancer-092db6b4?mod=mw_rss_topstories",
+      "source": "MarketWatch Top Stories",
+      "category": "finance",
+      "summary": "It’s an early signal that the personalized vaccine may work in other types of cancer besides melanoma.",
+      "published": "2026-12-17T15:08:00+00:00",
+      "fetched": "2026-12-17T17:34:17.937821+00:00"
+    },
+    {
+      "id": "26488d3054df710b",
+      "title": "EU fines TikTok €1.91 billion over addictive design targeting children",
+      "link": "https://nairametrics.com/2026/12/17/eu-fines-tiktok-e1-91-billion-over-addictive-design-targeting-children/",
+      "source": "Nairametrics",
+      "category": "finance",
+      "summary": "The European Union has fined TikTok €1.91 billion ($2 billion) over addictive design features on its platform, following an investigation that found the short-form video app encourages excessive usage among children and vulnerable users. The post EU fines TikTok €1.91 billion over addictive design targeting children appeared first on Nairametrics .",
+      "published": "2026-12-17T15:05:48+00:00",
+      "fetched": "2026-12-17T17:34:18.443360+00:00"
+    },
+    {
+      "id": "45c923ddcdc8c6b4",
+      "title": "At Moonshot, MTN CEO says home fibre could become 30% of revenue",
+      "link": "https://techcabal.com/2026/12/17/moonshot-future-of-commerce-stage/",
+      "source": "TechCabal",
+      "category": "finance",
+      "summary": "Home fibre could one day bring in 30% of MTN Nigeria's revenue, the company's CEO, Karl Toriola, said at Moonshot.",
+      "published": "2026-12-17T14:46:01+00:00",
+      "fetched": "2026-12-17T17:34:18.725437+00:00"
+    },
+    {
+      "id": "64ee857198c5a9b0",
+      "title": "JPMorgan's bankers for the ultra rich are getting a small army of AI agents",
+      "link": "https://www.cnbc.com/2026/12/17/jpmorgan-wealth-management-ai-agents.html",
+      "source": "CNBC Finance",
+      "category": "finance",
+      "summary": "JPMorgan is giving each of its nearly 11,000 wealth advisors more than 25 AI agents from a system designed to mimic the behaviors of top bankers.",
+      "published": "2026-12-17T14:30:01+00:00",
+      "fetched": "2026-12-17T17:34:18.055272+00:00"
+    },
+    {
+      "id": "8f75d8a8f9600114",
+      "title": "FG converts Yabatech, Kaduna Polytechnic to universities, unveils amended Polytechnic Act",
+      "link": "https://nairametrics.com/2026/12/17/fg-converts-yabatech-kaduna-polytechnic-to-universities-unveils-amended-polytechnic-act/",
+      "source": "Nairametrics",
+      "category": "finance",
+      "summary": "The Federal Government has unveiled the Federal Polytechnics (Amendment) Act, 2026, empowering federal polytechnics to award Bachelor of Technology degrees and formally converting Yaba College of Technology and Kaduna Polytechnic into specialised universities of technology and vocational studies. The post FG converts Yabatech, Kaduna Polytechnic to universities, unveils amended Polytechnic Act appeared first on Nairametrics .",
+      "published": "2026-12-17T14:28:36+00:00",
+      "fetched": "2026-12-17T17:34:18.443404+00:00"
+    },
+    {
+      "id": "c8a12a04fc58b0ba",
+      "title": "Appeal Court slams NERC, orders republication of 2019 consultancy tender for registered valuers",
+      "link": "https://nairametrics.com/2026/12/17/appeal-court-slams-nerc-orders-republication-of-2019-consultancy-tender-for-registered-valuers/",
+      "source": "Nairametrics",
+      "category": "finance",
+      "summary": "The Court of Appeal sitting in Abuja has ordered the Nigerian Electricity Regulatory Commission (NERC) to republish its 2019 Invitation for Pre-Qualification for Consultancies, Goods and Works in respect of the Valuation of Regulatory Assets in the Electricity Sector (Lot 3), limiting participation to professional valuers registered under the Estate Surveyors and Valuers (Registration, etc.) Act. The post Appeal Court slams NERC, orders republication of 2019 consultancy tender for registered valuers appeared first on Nairametrics .",
+      "published": "2026-12-17T14:20:49+00:00",
+      "fetched": "2026-12-17T17:34:18.443452+00:00"
+    },
+    {
+      "id": "ac2e1cdb7daf6d4b",
+      "title": "AXIAN Energy secures $50 million EAAIF facility for 430MW African solar projects",
+      "link": "https://nairametrics.com/2026/12/17/axian-energy-secures-50-million-eaaif-facility-for-430mw-african-solar-projects/",
+      "source": "Nairametrics",
+      "category": "finance",
+      "summary": "AXIAN Energy has secured an additional $50 million financing facility from the Emerging Africa Asia Infrastructure Fund (EAAIF) to develop and acquire renewable energy assets across Africa, including six projects with a planned solar capacity of 430MW. The post AXIAN Energy secures $50 million EAAIF facility for 430MW African solar projects appeared first on Nairametrics .",
+      "published": "2026-12-17T14:15:41+00:00",
+      "fetched": "2026-12-17T17:34:18.443506+00:00"
+    },
+    {
+      "id": "cf69c6785d1fc189",
+      "title": "How CBN’s new FX rules impact Nigerian businesses, fintechs and stablecoins — Fincra CCO",
+      "link": "https://nairametrics.com/2026/12/17/how-cbns-new-fx-rules-impact-nigerian-businesses-fintechs-and-stablecoins-fincra-cco/",
+      "source": "Nairametrics",
+      "category": "finance",
+      "summary": "In this interview with Nairametrics, Emmanuel Babalola, Chief Commercial Officer of Fincra, dissected the possible impacts of the new policy. The post How CBN’s new FX rules impact Nigerian businesses, fintechs and stablecoins — Fincra CCO appeared first on Nairametrics .",
+      "published": "2026-12-17T13:58:52+00:00",
+      "fetched": "2026-12-17T17:34:18.443550+00:00"
+    },
+    {
+      "id": "2d2302aade6f120c",
+      "title": "Up-and-coming cybersecurity companies may get edge in battle against AI-driven cyberattacks. Here's why",
+      "link": "https://www.cnbc.com/2026/12/17/ai-cyberattacks-up-and-coming-cybersecurity-firms-may-help-win-fight.html",
+      "source": "CNBC Finance",
+      "category": "finance",
+      "summary": "Smaller firms are developing solutions to prevent breaches that target business software instead of just infrastructure, says Threat Point's Zulfikar Ramzan.",
+      "published": "2026-12-17T13:51:23+00:00",
+      "fetched": "2026-12-17T17:34:18.055329+00:00"
+    },
+    {
+      "id": "f1cb4f7a6c45ce68",
+      "title": "Nigeria’s telecom operators face a new accountability test as Airtel opens up network data",
+      "link": "https://nairametrics.com/2026/12/17/nigerias-telecom-operators-face-a-new-accountability-test-as-airtel-opens-up-network-data/",
+      "source": "Nairametrics",
+      "category": "finance",
+      "summary": "For Nigeria’s telecommunications industry, the challenge is no longer simply expanding network coverage. It is ensuring that billions of naira committed to infrastructure translate into reliable connectivity for the businesses and individuals depending on mobile services. Yet, when subscribers experience dropped calls, slow internet speeds or persistent buffering, identifying the cause is often difficult.",
+      "published": "2026-12-17T13:26:51+00:00",
+      "fetched": "2026-12-17T17:34:18.443614+00:00"
+    },
+    {
+      "id": "baee621a567731ee",
+      "title": "2026 in focus: What can we learn from the 120 acquisitions in Africa’s tech ecosystem?",
+      "link": "https://techcabal.com/2026/12/17/africa-tech-acquistions-double/",
+      "source": "TechCabal",
+      "category": "finance",
+      "summary": "So far this year, 2025’s acquisition count has doubled, with TechCabal Insights tracking 128 deals in the first 11 months of 2026.",
+      "published": "2026-12-17T13:19:38+00:00",
+      "fetched": "2026-12-17T17:34:18.725470+00:00"
+    },
+    {
+      "id": "bbaca1f83e399597",
+      "title": "Where the money went in African tech in 2026",
+      "link": "https://techcabal.com/2026/12/17/african-tech-funding-2026/",
+      "source": "TechCabal",
+      "category": "finance",
+      "summary": "African tech startups raised more money in the first eleven months of 2026 than in the same period last year, but fewer companies raised it.",
+      "published": "2026-12-17T13:17:16+00:00",
+      "fetched": "2026-12-17T17:34:18.725520+00:00"
+    },
+    {
+      "id": "6a5b8a135ec69df7",
+      "title": "MTN hands US investigators evidence of unauthorised Irancell tech purchases",
+      "link": "https://techcabal.com/2026/12/17/mtn-irancell-us-technology-investigation/",
+      "source": "TechCabal",
+      "category": "finance",
+      "summary": "MTN Group has handed the US Department of Justice historical documents showing that its Iranian associate, Irancell, procured US-controlled technology through third parties without authorisation, with MTN's involvement. The disclosure adds a new dimension to the group's ongoing US investigation and terrorism-related lawsuits.",
+      "published": "2026-12-17T12:05:33+00:00",
+      "fetched": "2026-12-17T17:34:18.725556+00:00"
+    },
+    {
+      "id": "8d37a8cb45dbb0d2",
+      "title": "Lagos, Edo lead Nigeria’s state electricity market as $29 billion opportunity emerges – Report",
+      "link": "https://nairametrics.com/2026/12/17/lagos-edo-lead-nigerias-state-electricity-market-as-29-billion-opportunity-emerges-report/",
+      "source": "Nairametrics",
+      "category": "finance",
+      "summary": "Lagos and Edo have emerged as Nigeria’s leading states in electricity market development, with a new report estimating the annual commercial opportunity in the sector at more than $29 billion. The post Lagos, Edo lead Nigeria’s state electricity market as $29 billion opportunity emerges Report appeared first on Nairametrics .",
+      "published": "2026-12-17T12:02:03+00:00",
+      "fetched": "2026-12-17T17:34:18.443659+00:00"
+    },
+    {
+      "id": "f3fde8c995e72ccb",
+      "title": "Safaricom taps MTN, Vodacom networks to expand M-PESA payments",
+      "link": "https://techcabal.com/2026/12/17/safaricom-m-pesa-cross-border-terrapay/",
+      "source": "TechCabal",
+      "category": "finance",
+      "summary": "Safaricom has extended M-PESA merchant payments into Uganda, Rwanda and Tanzania, allowing Kenyan customers to pay participating businesses in those markets directly from their wallets.",
+      "published": "2026-12-17T12:00:23+00:00",
+      "fetched": "2026-12-17T17:34:18.725581+00:00"
+    },
     {
       "id": "7e3cdd791884ddf9",
       "title": "Moderna’s stock soars as cancer vaccine developed with Merck shows ‘encouraging’ results in bladder cancer",
@@ -82,6 +342,16 @@
       "summary": "Imagine calling your bank about a failed transaction and having the person answering your call already see the relevant transaction history, previous complaints and customer records before the conversation begins. For many customers, that experience remains uncommon. Information is often scattered across different systems, leaving service agents searching for answers while customers wait, repeat information [ ] The post How a Nigerian Technology Company Is Redefining Call Centres Experience with AI appeared first on Nairametrics .",
       "published": "2026-12-17T11:11:02+00:00",
       "fetched": "2026-12-17T11:58:18.682161+00:00"
+    },
+    {
+      "id": "f06ca3dc9612154f",
+      "title": "At Moonshot, founders ask who owns Africa’s creative work",
+      "link": "https://techcabal.com/2026/12/17/moonshot-creative-economy-stage/",
+      "source": "TechCabal",
+      "category": "finance",
+      "summary": "Dye Lab, the fashion brand known for its dyed agbadas, has made over $6 million in revenue since 2020, its founder, Rukky Ladoja, said at Moonshot.",
+      "published": "2026-12-17T10:47:51+00:00",
+      "fetched": "2026-12-17T17:34:18.725607+00:00"
     },
     {
       "id": "09c0ab3e781cd433",
@@ -1232,276 +1502,6 @@
       "summary": "Flutterwave launches in Hong Kong through a partnership with Nuvion to help Chinese companies collect payments from customers and pay commercial partners across Africa.",
       "published": "2026-12-15T13:22:21+00:00",
       "fetched": "2026-12-15T17:11:51.411757+00:00"
-    },
-    {
-      "id": "dd6b1fb0ba2da016",
-      "title": "In memoriam: The African startups that couldn’t make it to 2027",
-      "link": "https://techcabal.com/2026/12/15/startups-that-shut-down-in-2026/",
-      "source": "TechCabal",
-      "category": "finance",
-      "summary": "In 2026, the Startups desk at TechCabal tracked the ecosystem through its funding rounds, M As, among others. Alongside these milestones, startups suspended services or closed their doors in the markets they once aimed to transform.",
-      "published": "2026-12-15T13:09:44+00:00",
-      "fetched": "2026-12-15T17:11:51.411792+00:00"
-    },
-    {
-      "id": "0763a419767d24fd",
-      "title": "Jensen Huang’s Nvidia gives Bezos’ Amazon 1 year to pay for AI chips",
-      "link": "https://nairametrics.com/2026/12/15/jensen-huangs-nvidia-gives-bezos-amazon-1-year-to-pay-for-ai-chips/",
-      "source": "Nairametrics",
-      "category": "finance",
-      "summary": "Nvidia, the artificial intelligence (AI) chipmaker led by billionaire Jensen Huang, has reportedly given Amazon up to 364 days to pay for deliveries of its most advanced processors, offering the company founded by Jeff Bezos nearly a year to settle its bills. The arrangement, reported by Bloomberg on December 15, 2026, gives Amazon additional financial [ ] The post Jensen Huang’s Nvidia gives Bezos’ Amazon 1 year to pay for AI chips appeared first on Nairametrics .",
-      "published": "2026-12-15T13:00:31+00:00",
-      "fetched": "2026-12-15T17:11:51.168679+00:00"
-    },
-    {
-      "id": "210adce0ba01ec7a",
-      "title": "Nigeria’s headline inflation eases to 13.92% in November 2026",
-      "link": "https://nairametrics.com/2026/12/15/nigerias-headline-inflation-eases-to-13-92-in-november-2026/",
-      "source": "Nairametrics",
-      "category": "finance",
-      "summary": "Nigeria’s headline inflation rate declined to 13.92% in November 2026 from 14.06% recorded in October, according to the latest Consumer Price Index report released by the National Bureau of Statistics (NBS). The post Nigeria’s headline inflation eases to 13.92% in November 2026 appeared first on Nairametrics .",
-      "published": "2026-12-15T12:52:00+00:00",
-      "fetched": "2026-12-15T17:11:51.168715+00:00"
-    },
-    {
-      "id": "b0f94996e296f775",
-      "title": "Eight major stocks struggle to find buyers as Dangote Cement offered at N1,071.70 in mid-day trading",
-      "link": "https://nairametrics.com/2026/12/15/eight-major-stocks-struggle-to-find-buyers-as-dangote-cement-offered-at-n1071-70-in-mid-day-trading/",
-      "source": "Nairametrics",
-      "category": "finance",
-      "summary": "Selling pressure persisted on the Nigerian Exchange (NGX) during midday trading on Tuesday, December 15, 2026, as eight major stocks struggled to find buyers despite being offered at approximately 10% below their opening prices. The post Eight major stocks struggle to find buyers as Dangote Cement offered at N1,071.70 in mid-day trading appeared first on Nairametrics .",
-      "published": "2026-12-15T12:48:17+00:00",
-      "fetched": "2026-12-15T17:11:51.168751+00:00"
-    },
-    {
-      "id": "ed9759f4373f254c",
-      "title": "Warren Buffett’s will leaves $100 million to wife, $20 million each to children",
-      "link": "https://nairametrics.com/2026/12/15/warren-buffetts-will-leaves-100-million-to-wife-20-million-each-to-children/",
-      "source": "Nairametrics",
-      "category": "finance",
-      "summary": "Billionaire investor Warren Buffett has left $100 million to his wife, Astrid Menks Buffett, and $20 million each to his three children, while making provisions for longtime employees and close associates in his estate plan. The post Warren Buffett’s will leaves $100 million to wife, $20 million each to children appeared first on Nairametrics .",
-      "published": "2026-12-15T12:44:28+00:00",
-      "fetched": "2026-12-15T17:11:51.168789+00:00"
-    },
-    {
-      "id": "2bcc096a70bba462",
-      "title": "NUC withdraws licences of Duke Medical University, AMAJ University",
-      "link": "https://nairametrics.com/2026/12/15/nuc-withdraws-licences-of-duke-medical-university-amaj-university/",
-      "source": "Nairametrics",
-      "category": "finance",
-      "summary": "The National Universities Commission (NUC) has withdrawn the provisional licences of The Duke Medical University, Calabar, Cross River State, and AMAJ University, Kwali, Abuja, after the institutions failed to undergo mandatory regulatory reviews before their licences expired. The post NUC withdraws licences of Duke Medical University, AMAJ University appeared first on Nairametrics .",
-      "published": "2026-12-15T12:40:34+00:00",
-      "fetched": "2026-12-15T17:11:51.168823+00:00"
-    },
-    {
-      "id": "420e6cef07d3cf10",
-      "title": "Airtel Africa buys 2.4 million shares under new Barclays deal, total hits 5.9 million",
-      "link": "https://nairametrics.com/2026/12/15/airtel-africa-buys-2-4-million-shares-under-new-barclays-deal-total-hits-5-9-million/",
-      "source": "Nairametrics",
-      "category": "finance",
-      "summary": "Airtel Africa Plc has repurchased an additional 2.4 million ordinary shares through its ongoing share buyback arrangement with Barclays Capital Securities Limited, bringing cumulative purchases under the programme to 5.93 million shares. The post Airtel Africa buys 2.4 million shares under new Barclays deal, total hits 5.9 million appeared first on Nairametrics .",
-      "published": "2026-12-15T12:26:19+00:00",
-      "fetched": "2026-12-15T17:11:51.168856+00:00"
-    },
-    {
-      "id": "5a690838b697e951",
-      "title": "The Economics of Nigeria’s Methamphetamine Trade: when the forest becomes a factory",
-      "link": "https://nairametrics.com/2026/12/15/the-economics-of-nigerias-methamphetamine-trade-when-the-forest-becomes-a-factory/",
-      "source": "Nairametrics",
-      "category": "finance",
-      "summary": "If you drive northeast out of Ijebu Ode on the road that eventually reaches Ife, you pass the usual roadside parliament of Nigerian commerce: women selling bread and boiled groundnuts, sacks of charcoal stacked like sandbags, and every few minutes a timber lorry groaning past under logs so enormous that the chains holding them look like an apology. The post The Economics of Nigeria s Methamphetamine Trade: when the forest becomes a factory appeared first on Nairametrics .",
-      "published": "2026-12-15T12:16:23+00:00",
-      "fetched": "2026-12-15T17:11:51.168896+00:00"
-    },
-    {
-      "id": "071862943db090cd",
-      "title": "Eauxwell and Greencells Deliver 14.2MWp of Solar Power to UniPort, UPTH and FUNAAB",
-      "link": "https://nairametrics.com/2026/12/15/eauxwell-and-greencells-deliver-14-2mwp-of-solar-power-to-uniport-upth-and-funaab/",
-      "source": "Nairametrics",
-      "category": "finance",
-      "summary": "Eauxwell Nigeria Limited and its partner, Greencells, have delivered two solar hybrid power plants with a combined capacity of more than 14MWp. One serves the University of Port Harcourt (UniPort) and its Teaching Hospital (UPTH) in Rivers State. The other serves the Federal University of Agriculture, Abeokuta (FUNAAB) in Ogun State.",
-      "published": "2026-12-15T12:14:14+00:00",
-      "fetched": "2026-12-15T17:11:51.168940+00:00"
-    },
-    {
-      "id": "c7fb487396dc4b84",
-      "title": "Joint Revenue Board disowns fraudulent demand notice on RFID tags",
-      "link": "https://nairametrics.com/2026/12/15/joint-revenue-board-disowns-fraudulent-demand-notice-on-rfid-tags/",
-      "source": "Nairametrics",
-      "category": "finance",
-      "summary": "The Joint Revenue Board (JRB) has disowned what it described as a fraudulent demand notice on “RFID Tags”. The post Joint Revenue Board disowns fraudulent demand notice on RFID tags appeared first on Nairametrics .",
-      "published": "2026-12-15T11:52:32+00:00",
-      "fetched": "2026-12-15T17:11:51.168970+00:00"
-    },
-    {
-      "id": "54cfa191589d5044",
-      "title": "FG Hails International Breweries’ ₦229bn Investment, 5,000 Jobs And ₦100bn Tax Contribution",
-      "link": "https://nairametrics.com/2026/12/15/fg-hails-international-breweries-%e2%82%a6229bn-investment-5000-jobs-and-%e2%82%a6100bn-tax-contribution/",
-      "source": "Nairametrics",
-      "category": "finance",
-      "summary": "The Federal Government has commended International Breweries Plc (IBPLC), a proud part of Anheuser-Busch InBev (AB InBev), for its contribution to Nigeria’s industrial development, citing ₦229 billion in capital investment, more than 5,000 jobs created and over ₦100 billion in taxes paid to government in the last three years. The Honourable Minister of State for [ ] The post FG Hails International Breweries’ ₦229bn Investment, 5,000 Jobs And ₦100bn Tax Contribution appeared first on Nairametrics .",
-      "published": "2026-12-15T11:39:47+00:00",
-      "fetched": "2026-12-15T17:11:51.169027+00:00"
-    },
-    {
-      "id": "41531d1a24312555",
-      "title": "Francophone Africa has an exit market. What it lacks is buyers at home.",
-      "link": "https://techcabal.com/2026/12/15/francophone-africa-startup-acquisitions-2026/",
-      "source": "TechCabal",
-      "category": "finance",
-      "summary": "Paystack, Flutterwave and Moniepoint joined Africa’s growing ranks of tech buyers in 2026. In Francophone Africa, two of the year’s most significant acquisitions came from Cairo and Paris.",
-      "published": "2026-12-15T11:34:20+00:00",
-      "fetched": "2026-12-15T17:11:51.411822+00:00"
-    },
-    {
-      "id": "ecffbf68913345b0",
-      "title": "Naira falls against British pound despite weak UK jobs data",
-      "link": "https://nairametrics.com/2026/12/15/naira-falls-against-british-pound-despite-weak-uk-jobs-data/",
-      "source": "Nairametrics",
-      "category": "finance",
-      "summary": "The Nigerian naira remains under sustained pressure against the British pound in mid-December 2026, weighed down by seasonal year-end foreign exchange demand, softer crude oil prices, and a slowdown in official dollar liquidity following heavy interventions by the Central Bank of Nigeria (CBN). The post Naira falls against British pound despite weak UK jobs data appeared first on Nairametrics .",
-      "published": "2026-12-15T11:23:16+00:00",
-      "fetched": "2026-12-15T17:11:51.169060+00:00"
-    },
-    {
-      "id": "2e8627005fb1c73d",
-      "title": "Africa’s tech dealmaking had a messy 2026",
-      "link": "https://techcabal.com/2026/12/15/africas-tech-dealmaking-had-a-messy-2026/",
-      "source": "TechCabal",
-      "category": "finance",
-      "summary": "African technology dealmaking picked up pace in the first half of 2026, with mergers and acquisitions up 91% year-on-year to 62 transactions totalling $7.8 billion.",
-      "published": "2026-12-15T11:20:55+00:00",
-      "fetched": "2026-12-15T17:11:51.411846+00:00"
-    },
-    {
-      "id": "cdd4f170dd828460",
-      "title": "JAMB to onboard HND admissions on pre-registration platform",
-      "link": "https://nairametrics.com/2026/12/15/jamb-to-onboard-hnd-admissions-on-pre-registration-platform/",
-      "source": "Nairametrics",
-      "category": "finance",
-      "summary": "The Joint Admissions and Matriculation Board (JAMB) is preparing to integrate Higher National Diploma (HND) admissions into its pre-registration application, following a Federal Government directive transferring responsibility for the process to the examination body. The post JAMB to onboard HND admissions on pre-registration platform appeared first on Nairametrics .",
-      "published": "2026-12-15T11:15:59+00:00",
-      "fetched": "2026-12-15T17:11:51.169090+00:00"
-    },
-    {
-      "id": "daafa9642f4ac5eb",
-      "title": "32 days to the polls: Is Nigeria’s election tech ready for 2027?",
-      "link": "https://techcabal.com/2026/12/15/is-nigerias-election-tech-ready-for/",
-      "source": "TechCabal",
-      "category": "finance",
-      "summary": "Mundux says one face appears against 17 entries in a voters' register INEC published ahead of 2027. Analysts argue the bigger problem is the gap between what Nigerians expect from BVAS and IReV and what the tools were built to do.",
-      "published": "2026-12-15T11:15:01+00:00",
-      "fetched": "2026-12-15T17:11:51.411875+00:00"
-    },
-    {
-      "id": "ee30c2e1a3249847",
-      "title": "South Africa’s AI policy ambitions face a funding question",
-      "link": "https://techcabal.com/2026/12/15/sa-ai-policy-march-2027-cabinet-deadline/",
-      "source": "TechCabal",
-      "category": "finance",
-      "summary": "South Africa’s revised National AI Policy is heading to Cabinet in March 2027, with funding, implementation costs and institutional responsibilities still to be spelled out. The government wants to back local AI startups and build the country’s AI capacity, but how much will it cost to turn that ambition into reality?",
-      "published": "2026-12-15T08:20:21+00:00",
-      "fetched": "2026-12-15T17:11:51.411911+00:00"
-    },
-    {
-      "id": "1bc0b5c682d702f7",
-      "title": "Southern Africa’s digital expansion collides with high mobile data costs",
-      "link": "https://techcabal.com/2026/12/15/zimbabwe-data-price-africa-internet-gap/",
-      "source": "TechCabal",
-      "category": "finance",
-      "summary": "Zimbabwe’s mobile data costs $5.10 per GB, compared with $0.99 in Africa’s 10 cheapest markets. As governments and telecoms operators pour money into network infrastructure, the region faces a bigger test: making internet access affordable for households and businesses.",
-      "published": "2026-12-15T08:16:46+00:00",
-      "fetched": "2026-12-15T17:11:51.411943+00:00"
-    },
-    {
-      "id": "df054c202d341046",
-      "title": "Africa is building data centres faster than it can staff them",
-      "link": "https://techcabal.com/2026/12/15/african-data-centres-talent-gap/",
-      "source": "TechCabal",
-      "category": "finance",
-      "summary": "Billions of dollars in AI and cloud data centre projects are sweeping across Nigeria, South Africa, Kenya, and Egypt—but building facilities is only half the battle. Industry leaders from Rack Centre, Africa Data Centres, and IBTC unpack the operational talent bottleneck threatening Africa’s infrastructure boom ahead of Nigeria’s January 2027 data localisation deadline.",
-      "published": "2026-12-15T08:15:33+00:00",
-      "fetched": "2026-12-15T17:11:51.411980+00:00"
-    },
-    {
-      "id": "a6ed1d401d67827e",
-      "title": "👨🏿‍🚀TechCabal Daily – A second opinion on Builders’ List",
-      "link": "https://techcabal.com/2026/12/15/%f0%9f%91%a8%f0%9f%8f%bf%f0%9f%9a%80techcabal-daily-a-second-opinion-on-builders-list/",
-      "source": "TechCabal",
-      "category": "finance",
-      "summary": "In today's edition: Uber launches hotel bookings in South Africa Egypt unveils quantum technology strategy Kenya places ABC Bank under receivership Nigeria’s Central Bank opens crypto regulatory office",
-      "published": "2026-12-15T06:19:02+00:00",
-      "fetched": "2026-12-15T17:11:51.412024+00:00"
-    },
-    {
-      "id": "69562530520c4d4e",
-      "title": "China's economy shows continued weakness in November as key economic indicators disappoint",
-      "link": "https://www.cnbc.com/2026/12/15/china-economy-retail-sales-november.html",
-      "source": "CNBC Finance",
-      "category": "finance",
-      "summary": "China's investment slump continued in November, with key economic indicators faring worse than expected in the world's second largest economy.",
-      "published": "2026-12-15T03:30:00+00:00",
-      "fetched": "2026-12-15T17:11:50.782614+00:00"
-    },
-    {
-      "id": "3c60c8fa91123c5b",
-      "title": "Coalition of 24 states seek to halt federal regulator’s prediction market rule",
-      "link": "https://www.cnbc.com/2026/12/14/24-states-challenge-cftcs-prediction-market-rule.html",
-      "source": "CNBC Finance",
-      "category": "finance",
-      "summary": "It comes after the Commodity Futures Trading Commission finalized a rule related to prediction markets earlier this month.",
-      "published": "2026-12-15T00:06:26+00:00",
-      "fetched": "2026-12-15T17:11:50.782644+00:00"
-    },
-    {
-      "id": "577404edb309459c",
-      "title": "‘I’m so stressed’: My wife wants to buy a $450,000 home, but we have three children and only $80,000 in cash. Who’s right?",
-      "link": "https://www.marketwatch.com/story/im-so-stressed-my-wife-wants-to-buy-a-450-000-home-but-we-have-three-children-and-only-80-000-in-cash-whos-right-1efa0ef6?mod=mw_rss_topstories",
-      "source": "MarketWatch Top Stories",
-      "category": "finance",
-      "summary": "“She makes $40,000 a year, and I make close to $150,000.”",
-      "published": "2026-12-14T23:30:00+00:00",
-      "fetched": "2026-12-14T23:38:51.572433+00:00"
-    },
-    {
-      "id": "fb13942624d89238",
-      "title": "Warren Buffett left 99% of his estate to charity, but that’s not the most surprising part",
-      "link": "https://www.marketwatch.com/story/warren-buffett-left-99-of-his-estate-to-charity-but-thats-not-the-most-surprising-part-2a0eff6b?mod=mw_rss_topstories",
-      "source": "MarketWatch Top Stories",
-      "category": "finance",
-      "summary": "The final tally of his estate reads much like his investment decisions.",
-      "published": "2026-12-14T23:12:00+00:00",
-      "fetched": "2026-12-14T23:38:51.572463+00:00"
-    },
-    {
-      "id": "8911eaec7bad3a98",
-      "title": "Tinubu tells G20 leaders Nigeria wants investments that add value, not charity",
-      "link": "https://nairametrics.com/2026/12/14/tinubu-tells-g20-leaders-nigeria-wants-investments-that-add-value-not-charity/",
-      "source": "Nairametrics",
-      "category": "finance",
-      "summary": "President Bola Tinubu has urged world leaders and international investors to support investment opportunities in Nigeria, stressing that the country is seeking partnerships capable of generating economic value and improving the welfare of its citizens. The post Tinubu tells G20 leaders Nigeria wants investments that add value, not charity appeared first on Nairametrics .",
-      "published": "2026-12-14T22:45:13+00:00",
-      "fetched": "2026-12-14T23:38:52.159375+00:00"
-    },
-    {
-      "id": "d86d1428a8eaa6df",
-      "title": "A new Social Security proposal would raise taxes — but also benefits for the ‘most vulnerable’",
-      "link": "https://www.marketwatch.com/story/a-new-social-security-proposal-would-raise-taxes-but-also-benefits-for-the-most-vulnerable-ce97e2b9?mod=mw_rss_topstories",
-      "source": "MarketWatch Top Stories",
-      "category": "finance",
-      "summary": "Sen. Jeff Merkley’s proposal could extend program’s solvency another 50 years, one analysis says",
-      "published": "2026-12-14T22:12:00+00:00",
-      "fetched": "2026-12-14T23:38:51.572486+00:00"
-    },
-    {
-      "id": "2737d0fda6d1966f",
-      "title": "Why this stock-market correction still hasn’t hit bottom",
-      "link": "https://www.marketwatch.com/story/why-this-stock-market-correction-still-hasnt-hit-bottom-98cd453f?mod=mw_rss_topstories",
-      "source": "MarketWatch Top Stories",
-      "category": "finance",
-      "summary": "A contrarian analysis of stock-market timers’ sentiment indicates things need to get worse before they’ll get better",
-      "published": "2026-12-14T21:59:00+00:00",
-      "fetched": "2026-12-14T23:38:51.572504+00:00"
     }
   ]
 }
