@@ -1,8 +1,28 @@
 {
   "category": "education",
-  "updated": "2026-12-17T17:34:32.453811+00:00",
+  "updated": "2026-12-17T21:33:27.535133+00:00",
   "count": 150,
   "items": [
+    {
+      "id": "30546976bad39814",
+      "title": "To adapt an AI model to a small device, keep its training notes concise",
+      "link": "https://news.mit.edu/2026/to-adapt-ai-model-to-small-device-keep-training-notes-concise-1217",
+      "source": "MIT News",
+      "category": "education",
+      "summary": "AI models tend to write out all their calculations during training, but a new method helps them summarize those calculations, saving memory on hardware with limited computing power.",
+      "published": "2026-12-17T21:00:00+00:00",
+      "fetched": "2026-12-17T21:33:27.009295+00:00"
+    },
+    {
+      "id": "76871169aa61f8ff",
+      "title": "A day in the life of MBA student Deanna Gutierrez",
+      "link": "https://news.mit.edu/2026/day-life-mba-student-deanna-gutierrez-1217",
+      "source": "MIT News",
+      "category": "education",
+      "summary": "Her time as an 8th-grade history teacher inspired her to pursue an MBA so she can work to expand access to education and health care.",
+      "published": "2026-12-17T20:25:00+00:00",
+      "fetched": "2026-12-17T21:33:27.009321+00:00"
+    },
     {
       "id": "792ebda5868cb504",
       "title": "A Charlie Brown Christmas Performed Live: A Wonderful Jazz Rendition of Vince Guaraldi’s Beloved Soundtrack",
@@ -1482,26 +1502,6 @@
       "summary": "With up to $53 million from ARPA-H, the researchers will use AI to generate safer herbicides that reduce dependence on imports and improve the security of the U.S. food supply.",
       "published": "2026-11-10T05:00:00+00:00",
       "fetched": "2026-11-10T13:50:27.360921+00:00"
-    },
-    {
-      "id": "5214c2ca81073950",
-      "title": "Streamlining metal parts production to revitalize American industry",
-      "link": "https://news.mit.edu/2026/streamlining-metal-parts-production-revitalize-american-industry-fabri-1110",
-      "source": "MIT News",
-      "category": "education",
-      "summary": "Founded by MIT alumni, Fabri uses 3D printing and software to eliminate many of the steps that slow down traditional metal casting.",
-      "published": "2026-11-10T05:00:00+00:00",
-      "fetched": "2026-11-10T13:50:27.360958+00:00"
-    },
-    {
-      "id": "dfca01293149db67",
-      "title": "“Somebody’s got to do it. Why not me?”",
-      "link": "https://news.mit.edu/2026/somebodys-got-to-do-it-why-not-me-andrew-voelsing-1110",
-      "source": "MIT News",
-      "category": "education",
-      "summary": "Through leadership roles in ROTC and Camp Kesem, plus navigating an academic pivot, senior Andrew Voelsing has learned to face new challenges with enthusiasm.",
-      "published": "2026-11-10T05:00:00+00:00",
-      "fetched": "2026-11-10T13:50:27.360993+00:00"
     }
   ]
 }
