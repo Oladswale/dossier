@@ -1,8 +1,28 @@
 {
   "category": "real-estate",
-  "updated": "2026-12-17T03:38:50.115961+00:00",
+  "updated": "2026-12-17T11:58:34.001065+00:00",
   "count": 150,
   "items": [
+    {
+      "id": "8e33ec498daeeb4e",
+      "title": "Where $1M+ Stretches Furthest: These 10 Metros Give Luxury Buyers the Most Space",
+      "link": "https://www.realtor.com/news/trends/luxury-homebuying-budget-space-2026/",
+      "source": "Realtor.com News",
+      "category": "real-estate",
+      "summary": "Atlanta tops the list of major markets where luxury homebuyers can get the most bang for their buck.",
+      "published": "2026-12-17T09:47:00+00:00",
+      "fetched": "2026-12-17T11:58:34.000554+00:00"
+    },
+    {
+      "id": "739afc2103261a95",
+      "title": "‘Southern Charm’ Star Rodrigo Reyes Reveals Why He’ll Never Give Up His 1940s Charleston Bungalow—and Shows Off Its Bold Makeover",
+      "link": "https://www.realtor.com/news/celebrity-real-estate/southern-charm-star-rodrigo-reyes-opens-doors-to-charleston-home/",
+      "source": "Realtor.com News",
+      "category": "real-estate",
+      "summary": "Reyes and his fiancé purchased their three-bedroom, two-bathroom residence in 2020.",
+      "published": "2026-12-17T09:32:00+00:00",
+      "fetched": "2026-12-17T11:58:34.000583+00:00"
+    },
     {
       "id": "84fa5f75dbaeb106",
       "title": "Housing Market Isn’t in ‘Recession’ Says NAR—Despite Predicting Zero Growth in 2027",
@@ -1482,26 +1502,6 @@
       "summary": "A contemporary estate in Purchase, NY, has hit the market for nearly $10 million after appearing in the movie \"Focker-in-Law.\"",
       "published": "2026-12-08T19:13:13+00:00",
       "fetched": "2026-12-09T02:56:58.003798+00:00"
-    },
-    {
-      "id": "a9cccc6f5e63c2cc",
-      "title": "Mamdani Unveils $8 Billion Plan To Tax New York City’s Wealthiest Residents and Businesses",
-      "link": "https://www.realtor.com/news/trends/mamdani-new-york-city-tax-rich-proposal/",
-      "source": "Realtor.com News",
-      "category": "real-estate",
-      "summary": "The mayor's proposal follows a similar push by Gov. Kathy Hochul to raise taxes on high earners and businesses to fund affordability.",
-      "published": "2026-12-08T19:12:17+00:00",
-      "fetched": "2026-12-09T02:56:58.003820+00:00"
-    },
-    {
-      "id": "76dc4d0bd398c0eb",
-      "title": "Why It’s So Hard To Measure the U.S. Housing Shortage",
-      "link": "https://www.realtor.com/news/trends/us-housing-shortage-measure-economists-experts-boston-fed/",
-      "source": "Realtor.com News",
-      "category": "real-estate",
-      "summary": "Economists agree that the U.S. is short on houses. But how it counts that shortage will have a big impact on how that shortage is solved.",
-      "published": "2026-12-08T18:24:12+00:00",
-      "fetched": "2026-12-09T02:56:58.003840+00:00"
     }
   ]
 }

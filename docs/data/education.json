@@ -1,8 +1,28 @@
 {
   "category": "education",
-  "updated": "2026-12-17T03:38:49.483742+00:00",
+  "updated": "2026-12-17T11:58:33.291308+00:00",
   "count": 150,
   "items": [
+    {
+      "id": "792ebda5868cb504",
+      "title": "A Charlie Brown Christmas Performed Live: A Wonderful Jazz Rendition of Vince Guaraldi’s Beloved Soundtrack",
+      "link": "https://www.openculture.com/2026/12/a-charlie-brown-christmas-performed-live.html",
+      "source": "Open Culture",
+      "category": "education",
+      "summary": "Each year, between late November and early December, a wave of Christmas music rolls inexorably over much of the world. This large-scale cultural phenomenon is not to everyone’s taste, and even those who most look forward to the holidays have a seasonal song or two they could do without hearing again. Yet it would take a [ ]",
+      "published": "2026-12-17T09:00:30+00:00",
+      "fetched": "2026-12-17T11:58:33.291121+00:00"
+    },
+    {
+      "id": "cf0f23725be88d90",
+      "title": "From waste to walls: Growing buildings out of seaweed",
+      "link": "https://news.mit.edu/2026/waste-walls-growing-buildings-out-seaweed-1217",
+      "source": "MIT News",
+      "category": "education",
+      "summary": "MIT Media Lab researchers use robotic electrospinning to turn algae-derived nanofibers into ultralight building membranes.",
+      "published": "2026-12-17T05:00:00+00:00",
+      "fetched": "2026-12-17T11:58:32.600963+00:00"
+    },
     {
       "id": "71be1e72149bff90",
       "title": "The World’s Oldest Known Book on Recreational Origami: Discover a Remarkable 1797 Japanese Guide to Folding Paper Cranes",
@@ -1482,26 +1502,6 @@
       "summary": "Through leadership roles in ROTC and Camp Kesem, plus navigating an academic pivot, senior Andrew Voelsing has learned to face new challenges with enthusiasm.",
       "published": "2026-11-10T05:00:00+00:00",
       "fetched": "2026-11-10T13:50:27.360993+00:00"
-    },
-    {
-      "id": "60f442b51f59f7d7",
-      "title": "In postcolonial Ghana, a fresh start but not a blank slate",
-      "link": "https://news.mit.edu/2026/postcolonial-ghana-fresh-start-not-blank-slate-1110",
-      "source": "MIT News",
-      "category": "education",
-      "summary": "A new study of the country’s bureaucracy shows the challenges of state-building at the moment of independence.",
-      "published": "2026-11-10T05:00:00+00:00",
-      "fetched": "2026-11-10T13:50:27.361024+00:00"
-    },
-    {
-      "id": "de7ad59e245a6b14",
-      "title": "Explore the Reading List for Harvard’s Humanities 10: The “Brutal” Humanities Class That’s Suddenly in High Demand",
-      "link": "https://www.openculture.com/2026/11/explore-the-reading-list-for-harvards-humanities-10.html",
-      "source": "Open Culture",
-      "category": "education",
-      "summary": "There are plenty of good reasons a student might want to go to Harvard. One is its long history, at least by American standards; another is the formidable accomplishments of the professors hired to teach there. But on some level, a teenager looking to come up in the world — or, in many cases, parents [ ]",
-      "published": "2026-11-09T10:00:07+00:00",
-      "fetched": "2026-11-09T14:28:44.655005+00:00"
     }
   ]
 }
