@@ -1,8 +1,18 @@
 {
   "category": "education",
-  "updated": "2026-12-18T11:40:45.997844+00:00",
+  "updated": "2026-12-18T16:58:36.537231+00:00",
   "count": 150,
   "items": [
+    {
+      "id": "61d1f0006767b6cb",
+      "title": "Concerto Biosciences is tapping into the power of microbial communities",
+      "link": "https://news.mit.edu/2026/concerto-biosciences-tapping-into-power-microbial-communities-1218",
+      "source": "MIT News",
+      "category": "education",
+      "summary": "The alumni-founded startup’s phone-sized chip has analyzed 75 million distinct combinations of microbes to help develop treatments and other products.",
+      "published": "2026-12-18T16:00:00+00:00",
+      "fetched": "2026-12-18T16:58:36.181549+00:00"
+    },
     {
       "id": "9019d14592dfa903",
       "title": "How Stanley Kubrick Used Revolutionary Camera Technology to Make Barry Lyndon Look Like an Eighteenth-Century Painting",
@@ -1492,16 +1502,6 @@
       "summary": "An Academic All-American defensive back and co-captain for the Engineers, Dominic Hess says football keeps him grounded — and inspired.",
       "published": "2026-11-10T20:45:00+00:00",
       "fetched": "2026-11-10T22:35:56.587122+00:00"
-    },
-    {
-      "id": "f9c55cb98cba7803",
-      "title": "Professor Emeritus Jeffrey Goldstone, highly influential theoretical physicist, dies at 93",
-      "link": "https://news.mit.edu/2026/physicist-jeffrey-goldstone-dies-1110",
-      "source": "MIT News",
-      "category": "education",
-      "summary": "An MIT faculty member for nearly half a century, Goldstone was a “theoretical physicist of rare talent and impact” who made fundamental contributions to multiple disciplines.",
-      "published": "2026-11-10T16:10:00+00:00",
-      "fetched": "2026-11-10T22:35:56.587143+00:00"
     }
   ]
 }
