@@ -1,8 +1,18 @@
 {
   "category": "education",
-  "updated": "2026-12-18T02:52:58.155208+00:00",
+  "updated": "2026-12-18T11:40:45.997844+00:00",
   "count": 150,
   "items": [
+    {
+      "id": "9019d14592dfa903",
+      "title": "How Stanley Kubrick Used Revolutionary Camera Technology to Make Barry Lyndon Look Like an Eighteenth-Century Painting",
+      "link": "https://www.openculture.com/2026/12/kubrick-revolutionary-camera-technology-barry-lyndon-painting.html",
+      "source": "Open Culture",
+      "category": "education",
+      "summary": "Stanley Kubrick knew how to make a divisive film. Many of his works have been received differently not just from audience to audience, but also from era to era. In that regard, few stand out as much as Barry Lyndon, which, upon its release in 1975, received demerits from certain critics — not least Pauline Kael [ ]",
+      "published": "2026-12-18T09:00:35+00:00",
+      "fetched": "2026-12-18T11:40:45.997606+00:00"
+    },
     {
       "id": "2c498e1f1424c75d",
       "title": "Gene therapy developed by MIT neuroscientists shows promise for rare neurodevelopment disorder",
@@ -1492,16 +1502,6 @@
       "summary": "An MIT faculty member for nearly half a century, Goldstone was a “theoretical physicist of rare talent and impact” who made fundamental contributions to multiple disciplines.",
       "published": "2026-11-10T16:10:00+00:00",
       "fetched": "2026-11-10T22:35:56.587143+00:00"
-    },
-    {
-      "id": "e7cf083be56190e7",
-      "title": "The Painting Nobody Wanted: How Matisse’s The Red Studio Went from a London Nightclub to a Masterpiece of Modern Art",
-      "link": "https://www.openculture.com/2026/11/how-matisses-the-red-studio-went-from-a-london-nightclub-to-a-masterpiece-of-modern-art.html",
-      "source": "Open Culture",
-      "category": "education",
-      "summary": "A journalist paid Henri Matisse a visit not long after he’d painted The Red Studio in 1911. “I like it, but I don’t completely understand it,” the artist is quoted as admitting of that latest work. “I like it, but I don’t know why I precisely painted it this way.” The painting was a rendition [ ]",
-      "published": "2026-11-10T10:00:18+00:00",
-      "fetched": "2026-11-10T13:50:27.996993+00:00"
     }
   ]
 }

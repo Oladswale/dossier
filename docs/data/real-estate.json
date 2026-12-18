@@ -1,8 +1,28 @@
 {
   "category": "real-estate",
-  "updated": "2026-12-18T02:52:58.614720+00:00",
+  "updated": "2026-12-18T11:40:46.745548+00:00",
   "count": 150,
   "items": [
+    {
+      "id": "50402a3c725c2321",
+      "title": "Beyond Silicon Valley: The Surprising Luxury Markets Courting Newly Minted AI Millionaires",
+      "link": "https://www.realtor.com/news/trends/surprising-luxury-markets-courting-new-ai-millionaires/",
+      "source": "Realtor.com News",
+      "category": "real-estate",
+      "summary": "These tech millionaires and billionaires are expanding their real estate portfolios into luxury markets beyond California.",
+      "published": "2026-12-18T10:00:00+00:00",
+      "fetched": "2026-12-18T11:40:46.744878+00:00"
+    },
+    {
+      "id": "03a4a3c0f5f6cb22",
+      "title": "I Quit Corporate Law To Build a 30-Lot Tiny-Home Village for $350K—Here’s How I Replaced My Paycheck",
+      "link": "https://www.realtor.com/news/first-person/quit-job-to-build-poplar-creek-tiny-home-village/",
+      "source": "Realtor.com News",
+      "category": "real-estate",
+      "summary": "Burned out as a corporate lawyer, Dedria Kolb bought land for $359K to build a 30-lot tiny-home village and replace her corporate paycheck.",
+      "published": "2026-12-18T09:47:00+00:00",
+      "fetched": "2026-12-18T11:40:46.744922+00:00"
+    },
     {
       "id": "2cdd38941cccdc3d",
       "title": "EXCLUSIVE: Singer Børns Sells His Los Angeles Bungalow for $1.3 Million—Just 2 Years After Snapping It Up",
@@ -472,6 +492,16 @@
       "summary": "You’ve set aside your down payment. What do you invest in: Single-family or multifamily? Single-family properties have more stable tenants, less maintenance, and more inventory on the market.",
       "published": "2026-12-16T12:00:44+00:00",
       "fetched": "2026-12-16T20:28:07.063188+00:00"
+    },
+    {
+      "id": "37ff54f30a0c4d52",
+      "title": "6 Steps to Get Your First Rental Renovation Done and Ready for Tenants",
+      "link": "https://www.biggerpockets.com/blog/rookie-810",
+      "source": "BiggerPockets Blog",
+      "category": "real-estate",
+      "summary": "Got your first rental renovation coming up? A contractor quote is a great start, but the investors who finish on budget have a plan before renovation day begins! Welcome back [ ]",
+      "published": "2026-12-16T12:00:11+00:00",
+      "fetched": "2026-12-18T11:40:46.273694+00:00"
     },
     {
       "id": "dc482d384bd77859",
@@ -1472,36 +1502,6 @@
       "summary": "The reality TV personality explained what it was really like to live with the late rocker, and how he's raising his own five girls.",
       "published": "2026-12-09T22:45:38+00:00",
       "fetched": "2026-12-10T11:42:30.955509+00:00"
-    },
-    {
-      "id": "d4142b9202684e5e",
-      "title": "YouTube Star David Dobrik Snaps Up Glen Campbell’s Former Hollywood Hills Estate for $9.8 Million in Off-Market Deal",
-      "link": "https://www.realtor.com/news/celebrity-real-estate/youtube-star-david-dobrik-buys-hollywood-home/",
-      "source": "Realtor.com News",
-      "category": "real-estate",
-      "summary": "The 30-year-old social media star secured the Los Angeles property in an off-market transaction.",
-      "published": "2026-12-09T21:56:32+00:00",
-      "fetched": "2026-12-10T11:42:30.955530+00:00"
-    },
-    {
-      "id": "5a12b7337c16cc40",
-      "title": "Staging a House on a Budget: 12 Ideas That’ll Wow Buyers Without Using AI",
-      "link": "https://www.realtor.com/advice/sell/budget-friendly-staging-tips/",
-      "source": "Realtor.com News",
-      "category": "real-estate",
-      "summary": "Sellers, staging a house on a budget is entirely possible. To make your home look great without breaking the bank, try these DIY staging tips.",
-      "published": "2026-12-09T21:07:00+00:00",
-      "fetched": "2026-12-10T11:42:30.955551+00:00"
-    },
-    {
-      "id": "9746209c4f085681",
-      "title": "Jason Kelce Breaks Down in Tears as He Recalls His Father’s Heartbreaking Sacrifices To Give His Family a Magical Christmas at Home",
-      "link": "https://www.realtor.com/news/sports/jason-kelce-breaks-down-his-father-sacrifices-family-christmas-at-home/",
-      "source": "Realtor.com News",
-      "category": "real-estate",
-      "summary": "The former Philadelphia Eagles star became visibly emotional as he reflected on the sacrifices his parents made behind closed doors.",
-      "published": "2026-12-09T20:47:03+00:00",
-      "fetched": "2026-12-10T11:42:30.955574+00:00"
     }
   ]
 }
