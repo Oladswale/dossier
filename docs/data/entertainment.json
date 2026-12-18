@@ -1,8 +1,208 @@
 {
   "category": "entertainment",
-  "updated": "2026-12-17T21:33:26.755679+00:00",
+  "updated": "2026-12-18T02:52:57.319548+00:00",
   "count": 150,
   "items": [
+    {
+      "id": "632c280f11aacd9b",
+      "title": "Lizzo Sued by Big Freedia for Allegedly Using Her Music and Voice Without Permission",
+      "link": "https://www.rollingstone.com/music/music-news/lizzo-sued-big-freedia-gin-in-my-system-1235678854/",
+      "source": "Rolling Stone",
+      "category": "entertainment",
+      "summary": "Lizzo is being accused of using the hook from Freedia's 2003 song \"Gin in My System\" and the New Orleans artist's voice without permission",
+      "published": "2026-12-18T02:43:55+00:00",
+      "fetched": "2026-12-18T02:52:57.243344+00:00"
+    },
+    {
+      "id": "bd4459b74f3350ee",
+      "title": "Justin Timberlake Reveals He Was Sexually Abused as a Child: ‘I Didn’t Know How to Process What Had Happened to Me’",
+      "link": "https://variety.com/2026/music/news/justin-timberlake-child-abuse-documentary-1236978217/",
+      "source": "Variety",
+      "category": "entertainment",
+      "summary": "SPOILER ALERT: The following story contains details from Episode 3 of &#x201c;Timberlake,&#x201d; now streaming on Apple TV. Justin Timberlake has opened up about being abused when he was a child, recounting his experience in an emotional moment during the third episode of Apple TV&#x2019;s &#x201c;Timberlake.&#x201d; The four-part documentary series, directed by Fisher Stevens, explores the [ ]",
+      "published": "2026-12-18T02:00:00+00:00",
+      "fetched": "2026-12-18T02:52:57.208344+00:00"
+    },
+    {
+      "id": "83b3b7f66a322109",
+      "title": "Justin Timberlake Reveals He Was Abused as a Child: ‘I Didn’t Know How to Process [It]’",
+      "link": "https://www.rollingstone.com/music/music-news/justin-timberlake-child-abuse-victim-allegations-1235676772/",
+      "source": "Rolling Stone",
+      "category": "entertainment",
+      "summary": "In the latest episode of Apple TV+ docuseries Timberlake, the musician alleges that he was the victim of abuse when he was three",
+      "published": "2026-12-18T02:00:00+00:00",
+      "fetched": "2026-12-18T02:52:57.243372+00:00"
+    },
+    {
+      "id": "44f598053c84bbf0",
+      "title": "Justin Timberlake Felt Britney Spears’ Abortion Story Was ‘Weaponized Against’ Him",
+      "link": "https://www.rollingstone.com/music/music-news/justin-timberlake-britney-spears-abortion-memoir-hurt-him-1235676764/",
+      "source": "Rolling Stone",
+      "category": "entertainment",
+      "summary": "\"This is something that we both agreed we'd never talk about,\" the musician said in the latest episode of Apple TV+ docuseries Timberlake",
+      "published": "2026-12-18T02:00:00+00:00",
+      "fetched": "2026-12-18T02:52:57.243393+00:00"
+    },
+    {
+      "id": "ee2b0721d5568311",
+      "title": "Robert Pattinson and Matt Reeves to Produce Remake of ‘The Hidden’ at New Line",
+      "link": "https://variety.com/2026/film/news/robert-pattinson-matt-reeves-the-hidden-remake-new-line-1236978610/",
+      "source": "Variety",
+      "category": "entertainment",
+      "summary": "Robert Pattinson and Matt Reeves, the star and director behind The Batman, are teaming up once again to produce a remake of the 1987 sci-fi horror film The Hidden for New Line, Variety has confirmed. A director, writer and stars have yet to be attached. The Hidden reunites Pattinson with his Primetime scribe Ajon Singh, [ ]",
+      "published": "2026-12-18T01:59:44+00:00",
+      "fetched": "2026-12-18T02:52:57.208381+00:00"
+    },
+    {
+      "id": "840021451e1f82b5",
+      "title": "‘Avengers: Doomsday’ Ending Explained: [SPOILER] Returns and What That Credits Scene Means for ‘Secret Wars’",
+      "link": "https://variety.com/lists/avengers-doomsday-ending-tony-stark-red-hulk-credits-scene-explained/",
+      "source": "Variety",
+      "category": "entertainment",
+      "summary": "SPOILER ALERT: This article contains major spoilers for Avengers: Doomsday, now playing in theaters. The ending of Avengers: Doomsday has a high bar to pass after Infinity War wiped out half the universe and Endgame brought together every MCU hero in an epic battle. Just like Josh Brolin s purple, Infinity Gauntlet-wearing villain Thanos, Robert Downey [ ]",
+      "published": "2026-12-18T01:30:00+00:00",
+      "fetched": "2026-12-18T02:52:57.208414+00:00"
+    },
+    {
+      "id": "dc7b434db1330d99",
+      "title": "Matt Damon Jokes He’s a Better Actor Than Ben Affleck Because His ‘The Rip’ Character Scored Higher With Netflix Data Team",
+      "link": "https://variety.com/2026/film/news/matt-damon-better-actor-ben-affleck-1236978598/",
+      "source": "Variety",
+      "category": "entertainment",
+      "summary": "Is Matt Damon or Ben Affleck a better actor? According to Damon, the answer is Matt Damon. When David Letterman asked him that question on his Netflix talk show My Next Guest Needs No Introduction, Damon had the perfect anecdote.",
+      "published": "2026-12-18T01:19:09+00:00",
+      "fetched": "2026-12-18T02:52:57.208446+00:00"
+    },
+    {
+      "id": "2c922866bd01a608",
+      "title": "‘Drag Race Philippines All Stars’ Edition to Premiere on WOW Presents Plus in 2027 (EXCLUSIVE)",
+      "link": "https://variety.com/2026/artisans/news/drag-race-philippines-all-stars-edition-2027-1236978356/",
+      "source": "Variety",
+      "category": "entertainment",
+      "summary": "Mabuhay! Drag Race Philippines is getting its first All Stars edition. The series will premiere on WOW Presents Plus in 2027 and is set to feature a cast of returning queens.",
+      "published": "2026-12-18T01:00:00+00:00",
+      "fetched": "2026-12-18T02:52:57.208476+00:00"
+    },
+    {
+      "id": "bcae1314b768fec7",
+      "title": "Oscar Predictions: ‘You Can See Everything,’ Christopher Nolan, John Malkovich and Julianne Moore Lead as Precursors Head Into Holiday Break",
+      "link": "https://variety.com/lists/2027-oscars-predictions/",
+      "source": "Variety",
+      "category": "entertainment",
+      "summary": "Variety Awards Circuit section is the home for all awards news and related content throughout the year, featuring the following: the official predictions for the upcoming Oscars, Emmys, Grammys and Tony Awards ceremonies, curated by Variety chief awards editor Clayton Davis. The prediction pages reflect the current standings in the race and do not reflect personal preferences for any individual [ ]",
+      "published": "2026-12-18T00:05:00+00:00",
+      "fetched": "2026-12-18T02:52:57.208508+00:00"
+    },
+    {
+      "id": "10d99417df084137",
+      "title": "Watch Elton John Bring Out Lola Young for Surprise ‘Don’t Go Breaking My Heart’ Duet in London",
+      "link": "https://www.rollingstone.com/music/music-news/elton-john-lola-young-perform-dont-go-breaking-my-heart-1235678715/",
+      "source": "Rolling Stone",
+      "category": "entertainment",
+      "summary": "The Rocket Man, an early champion of the “Messy” singer, welcomed Young onstage during his Spotify Billion Club concert",
+      "published": "2026-12-17T23:47:11+00:00",
+      "fetched": "2026-12-18T02:52:57.243414+00:00"
+    },
+    {
+      "id": "f81a630e3e4da793",
+      "title": "Is ‘Digger’ Back From the Dead? Five Oscar Shortlists Have Tom Cruise’s Box Office Bomb in the Best Picture Conversation",
+      "link": "https://variety.com/2026/film/awards/digger-oscars-best-picture-tom-cruise-inarritu-shortlists-1236978442/",
+      "source": "Variety",
+      "category": "entertainment",
+      "summary": "The obituaries for “Digger” ran before the movie even opened. The Academy s craft branches have proved once again that they don t care. The shortlists for the 99th Academy Awards landed earlier this week in 12 categories, and Alejandro G.",
+      "published": "2026-12-17T23:46:58+00:00",
+      "fetched": "2026-12-18T02:52:57.208545+00:00"
+    },
+    {
+      "id": "b8136cbc20db36a3",
+      "title": "‘Dune 3’ Cast Guide: All the New and Returning Characters on Arrakis",
+      "link": "https://variety.com/lists/dune-3-cast-part-three/",
+      "source": "Variety",
+      "category": "entertainment",
+      "summary": "It s time to visit Arrakis one last time. After much anticipation, Denis Villeneuve s Dune: Part Three has finally arrived in theaters, capping off the epic space trilogy based on Frank Herbert s sci-fi novels. It ends the story that began back in 2022 with Villeneuve s original Dune movie and continued in 2024 s sequel.",
+      "published": "2026-12-17T23:45:00+00:00",
+      "fetched": "2026-12-18T02:52:57.208576+00:00"
+    },
+    {
+      "id": "815afffa7e41cbeb",
+      "title": "‘Avengers: Doomsday’ Cameos: 14 Surprise Heroes From ‘X-Men,’ the MCU and Beyond",
+      "link": "https://variety.com/lists/avengers-doomsday-cameos-wolverine-tobey-maguire/",
+      "source": "Variety",
+      "category": "entertainment",
+      "summary": "SPOILER ALERT: This article contains major spoilers for Avengers: Doomsday, now playing in theaters. The MCU s Multiverse Saga has been bringing heroes in from different dimensions, and Avengers: Doomsday is no different. The major characters brought into the mainline MCU world are from Fox s X-Men movies, but there are a few big surprises.",
+      "published": "2026-12-17T23:30:00+00:00",
+      "fetched": "2026-12-18T02:52:57.208607+00:00"
+    },
+    {
+      "id": "eb5f2857e26f89b5",
+      "title": "20+ Stocking Stuffers So Good, They Might Outshine the Gifts Under the Tree",
+      "link": "https://www.rollingstone.com/product-recommendations/gift-guide/best-stocking-stuffers-to-buy-online-2026-get-fast-delivery-1235678051/",
+      "source": "Rolling Stone",
+      "category": "entertainment",
+      "summary": "All of these products are available with expedited shipping, so you can make sure their stockings are hung (and filled) by the chimney with care this Christmas",
+      "published": "2026-12-17T23:30:00+00:00",
+      "fetched": "2026-12-18T02:52:57.243432+00:00"
+    },
+    {
+      "id": "9026de0dc4d7315a",
+      "title": "Rihanna Recounts Harrowing Shooting in Grand Jury Testimony: ‘My Spirit Just Fell Out of My Body’",
+      "link": "https://www.rollingstone.com/music/music-news/rihanna-testimony-shooting-grand-jury-1235678612/",
+      "source": "Rolling Stone",
+      "category": "entertainment",
+      "summary": "The newly unsealed testimony gives the singer's most detailed account yet of the terrifying shooting at her house last March",
+      "published": "2026-12-17T23:26:21+00:00",
+      "fetched": "2026-12-18T02:52:57.243451+00:00"
+    },
+    {
+      "id": "0c544a45e8aa0fb3",
+      "title": "Man Pleads Guilty After Using Morgan Wallen Concert as a Bathroom",
+      "link": "https://www.rollingstone.com/music/music-country/morgan-wallen-man-pleads-guilty-public-urination-concert-1235678740/",
+      "source": "Rolling Stone",
+      "category": "entertainment",
+      "summary": "Jayson Reed of North Carolina was charged with urinating on people during the singer's Baltimore show",
+      "published": "2026-12-17T23:09:28+00:00",
+      "fetched": "2026-12-18T02:52:57.243467+00:00"
+    },
+    {
+      "id": "2f25d5a1d37a9aab",
+      "title": "‘Gilded Age’ Hits New Viewership High With Season 4 Penultimate Episode",
+      "link": "https://variety.com/2026/tv/news/gilded-age-viewership-high-season-4-episode-7-1236978487/",
+      "source": "Variety",
+      "category": "entertainment",
+      "summary": "In what is almost becoming a cliche at this point, The Gilded Age has once again hit a new series high in viewership. Season 4 Episode 7 of the hit HBO period drama pulled in 5.4 million U.S. viewers across all platforms in its first three days of availability.",
+      "published": "2026-12-17T22:44:23+00:00",
+      "fetched": "2026-12-18T02:52:57.208641+00:00"
+    },
+    {
+      "id": "afcee9305acc7728",
+      "title": "‘People Can Relate to the Truth’: Mississippi Blues Trail Marks 20 Years",
+      "link": "https://www.rollingstone.com/music/music-features/mississippi-blues-trail-bucket-list-tourism-1235677568/",
+      "source": "Rolling Stone",
+      "category": "entertainment",
+      "summary": "At a two-day event in the Mississippi Delta, generations of blues musicians and aficionados celebrated the 224-site trail that documents American musical history",
+      "published": "2026-12-17T22:24:59+00:00",
+      "fetched": "2026-12-18T02:52:57.243485+00:00"
+    },
+    {
+      "id": "60cb0298c0d90d6c",
+      "title": "Olivia Rodrigo Announces Third Man Records Live Album",
+      "link": "https://www.rollingstone.com/music/music-news/olivia-rodrigo-third-man-records-live-album-book-of-love-1235678644/",
+      "source": "Rolling Stone",
+      "category": "entertainment",
+      "summary": "Singer also shares moving \"The Book of Love\" video with footage shot by children living in war zones across Gaza, Sudan, Ukraine, and Yemen",
+      "published": "2026-12-17T22:04:01+00:00",
+      "fetched": "2026-12-18T02:52:57.243501+00:00"
+    },
+    {
+      "id": "7989998d541aa256",
+      "title": "50 Years of Gilberto Santa Rosa: Salsa Legend Announces Tour, New EPs, and a Musical",
+      "link": "https://www.rollingstone.com/music/music-latin/gilberto-santa-rosa-tour-new-music-interview-1235678472/",
+      "source": "Rolling Stone",
+      "category": "entertainment",
+      "summary": "The beloved artist looks back at his five-decade career with massive projects planned for 2027",
+      "published": "2026-12-17T22:03:00+00:00",
+      "fetched": "2026-12-18T02:52:57.243515+00:00"
+    },
     {
       "id": "c101e348bfb13399",
       "title": "Elton John’s New Non-Alcoholic Sparkling Wine Is Light, Bright, and Merry",
@@ -1302,206 +1502,6 @@
       "summary": "The New York Times tracked down a woman who said Griffin stole her story. Allegations and lawsuits followed",
       "published": "2026-12-15T14:00:00+00:00",
       "fetched": "2026-12-15T17:12:08.838904+00:00"
-    },
-    {
-      "id": "8aa41d778fa105c1",
-      "title": "Cover Songs and a New ‘Tangled Up in Blue’: 10 Best Moments From Bob Dylan’s 2026 Tour",
-      "link": "https://www.rollingstone.com/music/music-features/bob-dylan-2026-tour-best-moments-1235675670/",
-      "source": "Rolling Stone",
-      "category": "entertainment",
-      "summary": "He covered Randy Newman and Eddie Cochran, dug deep into The Basement Tapes , Love and Theft , and Time Out of Mind , and unveiled an entirely new verse to a 1975 classic",
-      "published": "2026-12-15T14:00:00+00:00",
-      "fetched": "2026-12-15T17:12:08.838933+00:00"
-    },
-    {
-      "id": "41d6dec4bf51e45a",
-      "title": "‘The Sopranos’ Gets a 4K Blu-ray Release Just in Time for the Holidays",
-      "link": "https://www.rollingstone.com/product-recommendations/lifestyle/the-sopranos-4k-blu-ray-buy-online-1235675905/",
-      "source": "Rolling Stone",
-      "category": "entertainment",
-      "summary": "The 28-disc set was announced earlier this year and features a remastered version of the entire series",
-      "published": "2026-12-15T13:00:00+00:00",
-      "fetched": "2026-12-15T17:12:08.838953+00:00"
-    },
-    {
-      "id": "bf7bc626ecb39f23",
-      "title": "Jimmy Kimmel Highlights Trump’s Marital Tension: ‘That Woman Has Had Enough’",
-      "link": "https://www.rollingstone.com/tv-movies/tv-movie-news/jimmy-kimmel-donald-trump-marital-tension-melania-1235676183/",
-      "source": "Rolling Stone",
-      "category": "entertainment",
-      "summary": "The president took a few digs at his wife at the White House Congressional Ball over the weekend",
-      "published": "2026-12-15T08:48:23+00:00",
-      "fetched": "2026-12-15T17:12:08.838973+00:00"
-    },
-    {
-      "id": "c685901aecb5b1b8",
-      "title": "Yes Rocker Steve Howe Settles ‘Dare to Know’ Copyright Infringement Lawsuit",
-      "link": "https://www.rollingstone.com/music/music-news/yes-steve-howe-sony-settle-dare-to-know-copyright-lawsuit-1235676046/",
-      "source": "Rolling Stone",
-      "category": "entertainment",
-      "summary": "The complaint alleged that Yes used a composition by fellow prog-rock musician Riz Story without permission for their 2021 single “Dare to Know”",
-      "published": "2026-12-14T23:33:20+00:00",
-      "fetched": "2026-12-14T23:38:58.192647+00:00"
-    },
-    {
-      "id": "e198188e069a7bf7",
-      "title": "‘Avengers’ Director Joe Russo Says Trolling Martin Scorsese Over Marvel Movie Criticisms Was a ‘Bad Joke’ but His Attacks ‘Seemed Curious and Also Tragic’",
-      "link": "https://variety.com/2026/film/news/avengers-director-joe-russo-martin-scorsese-marvel-movie-criticisms-1236974404/",
-      "source": "Variety",
-      "category": "entertainment",
-      "summary": "Avengers director Joe Russo trolled Martin Scorsese in a viral social media video posted in 2023, one the filmmaker now admits to Vanity Fair was a bad joke. Scorsese pointedly criticized Marvel movies in 2019, comparing them to theme park rides and noting how their stronghold on film exhibition had forced mid-budget movies and more [ ]",
-      "published": "2026-12-14T23:26:38+00:00",
-      "fetched": "2026-12-14T23:38:56.973809+00:00"
-    },
-    {
-      "id": "ffb237eda871aaff",
-      "title": "Frankie Valli Moved to ICU After Being Hospitalized for Four Days",
-      "link": "https://variety.com/2026/music/news/frankie-valli-moved-to-icu-after-hospitalized-four-days-1236974449/",
-      "source": "Variety",
-      "category": "entertainment",
-      "summary": "Frankie Valli has been moved to the ICU after being hospitalized at Cedars-Sinai in Los Angeles four days ago. The 92-year-old singer was admitted to the hospital on December 10 and put under observation for a few days as a precaution. He s doing better, his rep told EW on Sunday.",
-      "published": "2026-12-14T22:52:13+00:00",
-      "fetched": "2026-12-14T23:38:56.973844+00:00"
-    },
-    {
-      "id": "a0c3309294f3c98c",
-      "title": "Dionne Warwick Retires From Performing at 86 Years Old: ‘My Feet Are Getting a Little Tired’",
-      "link": "https://variety.com/2026/music/news/dionee-warwick-retires-performing-1236974423/",
-      "source": "Variety",
-      "category": "entertainment",
-      "summary": "Dionne Warwick had been out this year on a farewell tour, and evidently, this is not going to be one of those examples of a very long and indefinite goodbye, typical of many other performers. The 86-year-old legend announced on social media Monday that she has officially retired from live performances for good. The last [ ]",
-      "published": "2026-12-14T22:38:23+00:00",
-      "fetched": "2026-12-14T23:38:56.973887+00:00"
-    },
-    {
-      "id": "5196b76d8c3c7500",
-      "title": "‘Crystal Lake’ Renewed for Season 2 at Peacock",
-      "link": "https://variety.com/2026/tv/news/crystal-lake-renewed-season-2-peacock-1236974352/",
-      "source": "Variety",
-      "category": "entertainment",
-      "summary": "The Friday the 13th prequel series Crystal Lake has been renewed for Season 2 at Peacock, Variety has learned. The horror series starring Linda Cardellini as Pam Voorhees originally debuted on the streamer in October. The show proved to be an immediate hit for Peacock, with Crystal Lake amassing 1.3 billion minutes viewed in its [ ]",
-      "published": "2026-12-14T22:30:00+00:00",
-      "fetched": "2026-12-14T23:38:56.973923+00:00"
-    },
-    {
-      "id": "53c086464e746248",
-      "title": "Who’s the Villain of the ‘Avengers: Doomsday’ Set?",
-      "link": "https://www.rollingstone.com/tv-movies/tv-movie-news/avengers-doomsday-set-villain-1235675984/",
-      "source": "Rolling Stone",
-      "category": "entertainment",
-      "summary": "Do people really care about a rude Marvel actor or is the mystery just more fun to think about than the potential trainwreck of a film?",
-      "published": "2026-12-14T22:20:22+00:00",
-      "fetched": "2026-12-14T23:38:58.192676+00:00"
-    },
-    {
-      "id": "8624cb4e1e6e1817",
-      "title": "Christopher Nolan Does Not Put His Political Views into Films Because a ‘Movie Is Not a Disguise for Political Discourse’",
-      "link": "https://variety.com/2026/film/news/christopher-nolan-bans-politics-movies-1236973829/",
-      "source": "Variety",
-      "category": "entertainment",
-      "summary": "Christopher Nolan told Rolling Stone that he has never been and will never be interested in putting his personal political views into his movies. Whatever politics fans have read into his films, from claims The Dark Knight was a pro-Patriot Act movie to The Odyssey s diverse casting, are more a sign of the times his [ ]",
-      "published": "2026-12-14T22:12:07+00:00",
-      "fetched": "2026-12-14T23:38:56.973953+00:00"
-    },
-    {
-      "id": "95d58ef0ae6709e2",
-      "title": "How the Milwaukee Mosque Shooter Became an Internet Punchline",
-      "link": "https://www.rollingstone.com/culture/culture-features/milwaukee-mosque-shooting-far-right-memes-1235675709/",
-      "source": "Rolling Stone",
-      "category": "entertainment",
-      "summary": "In a twist on a meme once used to glorify mass shooters, the “Chad” is the volunteer guard who stopped the gunman at a Milwaukee mosque",
-      "published": "2026-12-14T22:00:16+00:00",
-      "fetched": "2026-12-14T23:38:58.192698+00:00"
-    },
-    {
-      "id": "f8cc2f427217b32b",
-      "title": "Where to Stream ‘The Voice’ Season 30 Finale Online Free",
-      "link": "https://www.rollingstone.com/tv-movies/tv-movie-news/stream-the-voice-season-30-finale-online-free-1235675715/",
-      "source": "Rolling Stone",
-      "category": "entertainment",
-      "summary": "A new winner of The Voice will be decided in Monday’s Season 30 finale. Here’s how to watch it without cable",
-      "published": "2026-12-14T22:00:00+00:00",
-      "fetched": "2026-12-14T23:38:58.192720+00:00"
-    },
-    {
-      "id": "394a5e1464f3a39a",
-      "title": "John Travolta to Be Honored by Princess Grace Foundation (EXCLUSIVE) – Film News in Brief",
-      "link": "https://variety.com/2026/awards/news/film-news-in-brief-dec-14-2026-1236973926/",
-      "source": "Variety",
-      "category": "entertainment",
-      "summary": "The Princess Grace Foundation-USA will honor John Travolta with the Prince Rainier III Award, recognizing his contributions to the arts. Across his career, which spans across more than five decades, Travolta has starred in films including “Pulp Fiction,” “Saturday Night Fever,” “Grease,” “Urban Cowboy” and “Hairspray.” He also co-founded The Jett Travolta Foundation, which supports [ ]",
-      "published": "2026-12-14T21:59:33+00:00",
-      "fetched": "2026-12-14T23:38:56.973996+00:00"
-    },
-    {
-      "id": "a0898ac251e54a95",
-      "title": "Noah Kahan, Olivia Rodrigo, Chappell Roan Give Support to Massachusetts Ticket Resale Cap Bill",
-      "link": "https://www.rollingstone.com/music/music-news/noah-kahan-olivia-rodrigo-chappell-roan-great-divide-bill-1235675960/",
-      "source": "Rolling Stone",
-      "category": "entertainment",
-      "summary": "Over 250 artists have signed their support for the Great Divide Act, including Billie Eilish, Mitski, Public Enemy, and Tears for Fears",
-      "published": "2026-12-14T21:54:43+00:00",
-      "fetched": "2026-12-14T23:38:58.192739+00:00"
-    },
-    {
-      "id": "bf6e0d00dc6fea50",
-      "title": "There’s Still Time to Get Parke’s Viral Sweatshirts by Christmas (and Score a Discount)",
-      "link": "https://www.rollingstone.com/product-recommendations/style/parke-promo-code-how-to-get-discount-online-1235675995/",
-      "source": "Rolling Stone",
-      "category": "entertainment",
-      "summary": "With standard shipping closing Dec. 15 and express shipping closing Dec. 18, now’s the time to take advantage of the brand’s first-order discount",
-      "published": "2026-12-14T21:43:31+00:00",
-      "fetched": "2026-12-14T23:38:58.192762+00:00"
-    },
-    {
-      "id": "a0bb2fe5fbd371d0",
-      "title": "The Right Is Torn Over Whether a ‘Good Guy With A Gun’ Can Be Muslim",
-      "link": "https://www.rollingstone.com/politics/politics-news/muslim-gun-rights-mosque-attack-1235676011/",
-      "source": "Rolling Stone",
-      "category": "entertainment",
-      "summary": "Amid a national spike in anti-Muslim violence, some Second Amendment advocates want to put caveats on gun rights",
-      "published": "2026-12-14T21:40:10+00:00",
-      "fetched": "2026-12-14T23:38:58.192779+00:00"
-    },
-    {
-      "id": "ae34d809475709c1",
-      "title": "Idris Elba’s Psychological Thriller ‘Bola,’ Co-Starring Wunmi Mosaku and Charlie Cox, Set for February Release from Apple Original Films (EXCLUSIVE)",
-      "link": "https://variety.com/2026/film/news/idris-elba-bola-wunmi-mosaku-charlie-cox-apple-release-date-1236974213/",
-      "source": "Variety",
-      "category": "entertainment",
-      "summary": "Idris Elba’s latest directorial effort, the psychological thriller “Bola,” is coming to theaters next February courtesy of Apple Original Films. “Bola” will make its global launch on Feb. 26, 2027, debuting in select U.K.",
-      "published": "2026-12-14T21:30:00+00:00",
-      "fetched": "2026-12-14T23:38:56.974035+00:00"
-    },
-    {
-      "id": "6dda2544b9843387",
-      "title": "Everything We Know About Gotye Versus Doechii",
-      "link": "https://www.rollingstone.com/music/music-news/gotye-doechii-somebody-that-you-used-lawsuit-explained-1235675692/",
-      "source": "Rolling Stone",
-      "category": "entertainment",
-      "summary": "The Australian musician's team has brought a copyright infringement claim against the rapper's 2025 hit \"Anxiety\"",
-      "published": "2026-12-14T21:29:46+00:00",
-      "fetched": "2026-12-14T23:38:58.192795+00:00"
-    },
-    {
-      "id": "12d5701c1a0631f7",
-      "title": "John Leguizamo Says ‘I Was Joking’ About Throwing Real Puppies on ‘The Odyssey’ Set: ‘They Were Plastic and Then Made With CG’ (EXCLUSIVE)",
-      "link": "https://variety.com/2026/film/news/john-leguizamo-no-puppies-harmed-odyssey-actors-on-actors-1236974247/",
-      "source": "Variety",
-      "category": "entertainment",
-      "summary": "John Leguizamo wants you to know that no puppies were harmed during the filming of Christopher Nolan s The Odyssey. The decorated actor and former comedian reached out to Variety on Monday to clarify some comments he made during this weekend s airing of Variety and CNN s Actors on Actors, in which the star appeared in conversation [ ]",
-      "published": "2026-12-14T21:26:23+00:00",
-      "fetched": "2026-12-14T23:38:56.974067+00:00"
-    },
-    {
-      "id": "3d328e1886a4ca9a",
-      "title": "‘Star Trek’ Boss Alex Kurtzman to Exit CBS Studios Overall Deal at End of 2026",
-      "link": "https://variety.com/2026/tv/news/star-trek-alex-kurtzman-exit-cbs-studios-deal-end-2026-1236974074/",
-      "source": "Variety",
-      "category": "entertainment",
-      "summary": "Alex Kurtzman is exiting his longtime home at CBS Studios and his position as the head of the Star Trek franchise on TV, Variety has learned. Kurtzman and his Secret Hideout production banner s current overall deal with CBS Studios runs until the end of 2026. Upon the conclusion of the deal, he will be free [ ]",
-      "published": "2026-12-14T21:00:00+00:00",
-      "fetched": "2026-12-14T23:38:56.974094+00:00"
     }
   ]
 }

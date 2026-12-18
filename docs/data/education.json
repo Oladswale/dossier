@@ -1,8 +1,28 @@
 {
   "category": "education",
-  "updated": "2026-12-17T21:33:27.535133+00:00",
+  "updated": "2026-12-18T02:52:58.155208+00:00",
   "count": 150,
   "items": [
+    {
+      "id": "2c498e1f1424c75d",
+      "title": "Gene therapy developed by MIT neuroscientists shows promise for rare neurodevelopment disorder",
+      "link": "https://news.mit.edu/2026/gene-therapy-shows-promise-rare-neurodevelopment-disorder-1217",
+      "source": "MIT News",
+      "category": "education",
+      "summary": "Findings pave way to clinical testing of a potential treatment for Phelan-McDermid syndrome, a rare condition that can cause intellectual disability and significant behavioral challenges.",
+      "published": "2026-12-17T21:55:00+00:00",
+      "fetched": "2026-12-18T02:52:57.502767+00:00"
+    },
+    {
+      "id": "ddacd9d48924ce00",
+      "title": "Gang Chen delivers 2026 Dresselhaus Lecture on thermal materials research",
+      "link": "https://news.mit.edu/2026/gang-chen-delivers-dresselhaus-lecture-thermal-materials-1217",
+      "source": "MIT News",
+      "category": "education",
+      "summary": "The MIT professor of mechanical engineering credited many of his successes to collaborating with Institute Professor Mildred Dresselhaus, saying, “She was a giant.”",
+      "published": "2026-12-17T21:40:00+00:00",
+      "fetched": "2026-12-18T02:52:57.502796+00:00"
+    },
     {
       "id": "30546976bad39814",
       "title": "To adapt an AI model to a small device, keep its training notes concise",
@@ -1482,26 +1502,6 @@
       "summary": "A journalist paid Henri Matisse a visit not long after he’d painted The Red Studio in 1911. “I like it, but I don’t completely understand it,” the artist is quoted as admitting of that latest work. “I like it, but I don’t know why I precisely painted it this way.” The painting was a rendition [ ]",
       "published": "2026-11-10T10:00:18+00:00",
       "fetched": "2026-11-10T13:50:27.996993+00:00"
-    },
-    {
-      "id": "200f55ce09d3af77",
-      "title": "When Charles Dickens Met Edgar Allan Poe",
-      "link": "https://www.openculture.com/2026/11/when-charles-dickens-and-edgar-allan-poe-met.html",
-      "source": "Open Culture",
-      "category": "education",
-      "summary": "“There comes Poe with his raven,” wrote the poet James Russell Lowell in 1848, “like Barnaby Rudge, / Three-fifths of him genius and two-fifths sheer fudge.” Barnaby Rudge, as you may know, is a novel by Charles Dickens, published serially in 1841. Set during the anti-Catholic Gordon Riots of 1780, the book stands as Dickens’ [ ]",
-      "published": "2026-11-10T09:00:04+00:00",
-      "fetched": "2026-11-10T13:50:27.997049+00:00"
-    },
-    {
-      "id": "6f1cbb947995a911",
-      "title": "MIT-led team receives funding to develop next-generation alternatives to modern weed killers",
-      "link": "https://news.mit.edu/2026/mit-led-team-receives-funding-next-generation-alternatives-modern-weed-killers-1110",
-      "source": "MIT News",
-      "category": "education",
-      "summary": "With up to $53 million from ARPA-H, the researchers will use AI to generate safer herbicides that reduce dependence on imports and improve the security of the U.S. food supply.",
-      "published": "2026-11-10T05:00:00+00:00",
-      "fetched": "2026-11-10T13:50:27.360921+00:00"
     }
   ]
 }
