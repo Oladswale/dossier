@@ -1,8 +1,48 @@
 {
   "category": "education",
-  "updated": "2026-12-18T16:58:36.537231+00:00",
+  "updated": "2026-12-18T21:21:02.760526+00:00",
   "count": 150,
   "items": [
+    {
+      "id": "1593f0e1849669ba",
+      "title": "Quantum magnetic sensor enables navigation in GPS-denied environments",
+      "link": "https://news.mit.edu/2026/quantum-magnetic-sensor-enables-navigation-in-gps-denied-environments-1218",
+      "source": "MIT News",
+      "category": "education",
+      "summary": "Technology developed at Lincoln Laboratory, which relies on Earth’s magnetic fields and recently transferred to industry, could provide accurate navigation in GPS-denied conditions.",
+      "published": "2026-12-18T18:55:00+00:00",
+      "fetched": "2026-12-18T21:21:02.194005+00:00"
+    },
+    {
+      "id": "9a6af1f4a5ad82a5",
+      "title": "MIT AeroAstro alumni propel engineering leadership students into project management",
+      "link": "https://news.mit.edu/2026/aeroastro-alumni-propel-gels-engineering-project-management-1208",
+      "source": "MIT News",
+      "category": "education",
+      "summary": "Each January during Independent Activities Period, Course 16 alumni return to a remote New Hampshire retreat to support a course that shaped their careers.",
+      "published": "2026-12-18T18:15:00+00:00",
+      "fetched": "2026-12-18T21:21:02.194044+00:00"
+    },
+    {
+      "id": "893dc0a9b20d5880",
+      "title": "The upside of defects — and lessons from 50 years at MIT",
+      "link": "https://news.mit.edu/2026/harry-tuller-upside-of-defects-lessons-from-50-years-at-mit-1218",
+      "source": "MIT News",
+      "category": "education",
+      "summary": "Professor Harry Tuller reflects on a career exploring how tiny imperfections shape materials, and how curiosity and experimentation lead to discovery.",
+      "published": "2026-12-18T17:10:00+00:00",
+      "fetched": "2026-12-18T21:21:02.194075+00:00"
+    },
+    {
+      "id": "09b35668f98f44cf",
+      "title": "Four MIT students named 2027 Marshall Scholars",
+      "link": "https://news.mit.edu/2026/four-mit-students-named-2027-marshall-scholars-1218",
+      "source": "MIT News",
+      "category": "education",
+      "summary": "Michael Ewing, Deeksha Kumaresh, Annabel Tiong, and Manuel Tsoukatos will begin two years of graduate study in the UK next fall.",
+      "published": "2026-12-18T17:00:00+00:00",
+      "fetched": "2026-12-18T21:21:02.194100+00:00"
+    },
     {
       "id": "61d1f0006767b6cb",
       "title": "Concerto Biosciences is tapping into the power of microbial communities",
@@ -1462,46 +1502,6 @@
       "summary": "In this century, few countries have been as visibly successful as South Korea. China’s vertiginous economic rise once absorbed vast amounts of news-media attention, but its soft power has comparatively little reach across the wider world, at least in English-speaking countries. By this point, many if not most Westerners haven’t just eaten Korean food, but [ ]",
       "published": "2026-11-11T10:00:21+00:00",
       "fetched": "2026-11-11T13:01:31.008036+00:00"
-    },
-    {
-      "id": "d6745f644af55995",
-      "title": "Inspiration from Charles Bukowski: You Might Be Old, Your Life May Be “Crappy,” But You Can Still Make Good Art",
-      "link": "https://www.openculture.com/2026/11/charles-bukowski-you-might-be-old-your-life-may-be-crappy.html",
-      "source": "Open Culture",
-      "category": "education",
-      "summary": "Now more than ever, there’s tremendous pressure to make it big while you’re young. Pity the 31-year-old who fails to make it onto a 30-under-30 list… The soon-to-graduate high schooler passed over for YouTube stardom… The great hordes who creep into middle age without so much as a TED Talk to their names… Social media definitely [ ]",
-      "published": "2026-11-11T09:00:23+00:00",
-      "fetched": "2026-11-11T13:01:31.008076+00:00"
-    },
-    {
-      "id": "7b4c5b78528e6bc3",
-      "title": "MIT Schwarzman College of Computing welcomes seven new faculty for 2026",
-      "link": "https://news.mit.edu/2026/mit-schwarzman-college-computing-welcomes-new-faculty-1110",
-      "source": "MIT News",
-      "category": "education",
-      "summary": "Faculty members serve in core computing and shared roles, bringing a wide range of experiences and areas of expertise to the MIT community.",
-      "published": "2026-11-10T22:00:00+00:00",
-      "fetched": "2026-11-10T22:35:56.587075+00:00"
-    },
-    {
-      "id": "c81f5b9d973f30f1",
-      "title": "School of Engineering welcomes new faculty in 2026",
-      "link": "https://news.mit.edu/2026/school-engineering-welcomes-new-faculty-1110",
-      "source": "MIT News",
-      "category": "education",
-      "summary": "The newest MIT engineering faculty are conducting research across a diverse range of subject areas.",
-      "published": "2026-11-10T22:00:00+00:00",
-      "fetched": "2026-11-10T22:35:56.587098+00:00"
-    },
-    {
-      "id": "4fce9eb0f56960ad",
-      "title": "MIT student leaders: Q&A with men’s football co-captain Dominic Hess",
-      "link": "https://news.mit.edu/2026/mit-student-leaders-qa-mens-football-co-captain-dominic-hess-1110",
-      "source": "MIT News",
-      "category": "education",
-      "summary": "An Academic All-American defensive back and co-captain for the Engineers, Dominic Hess says football keeps him grounded — and inspired.",
-      "published": "2026-11-10T20:45:00+00:00",
-      "fetched": "2026-11-10T22:35:56.587122+00:00"
     }
   ]
 }
