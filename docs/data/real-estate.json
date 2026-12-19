@@ -1,8 +1,58 @@
 {
   "category": "real-estate",
-  "updated": "2026-12-18T21:21:03.479897+00:00",
+  "updated": "2026-12-19T02:49:09.496606+00:00",
   "count": 150,
   "items": [
+    {
+      "id": "43e92d408c302e75",
+      "title": "A $100 Billion Chip Plant Is Sparking a Real Estate Boom in America’s Hottest Housing Market",
+      "link": "https://www.realtor.com/news/trends/syracuse-housing-market-2027-micron-chip-plant/",
+      "source": "Realtor.com News",
+      "category": "real-estate",
+      "summary": "Buyers are rushing to get ahead of a hiring boom that could test affordability in America's top housing market for 2027.",
+      "published": "2026-12-18T23:49:42+00:00",
+      "fetched": "2026-12-19T02:49:09.495916+00:00"
+    },
+    {
+      "id": "c41a9d7d5f10eb6e",
+      "title": "How to Get Your Home Ready for a Oregon Winter",
+      "link": "https://www.realtor.com/advice/hyperlocal/oregon-winter-forecast-what-to-expect/",
+      "source": "Realtor.com News",
+      "category": "real-estate",
+      "summary": "Oregon has a good chance of a White Christmas., but what about the rest of the winter season?",
+      "published": "2026-12-18T23:04:00+00:00",
+      "fetched": "2026-12-19T02:49:09.495950+00:00"
+    },
+    {
+      "id": "9eff533749b707cc",
+      "title": "Ellen DeGeneres and Portia de Rossi Step Out for Christmas Shopping in London After Trading California for the English Countryside",
+      "link": "https://www.realtor.com/news/celebrity-real-estate/ellen-degeneres-and-portia-de-rossi-christmas-shopping-london/",
+      "source": "Realtor.com News",
+      "category": "real-estate",
+      "summary": "The former daytime talk show host and her actress wife were spotted enjoying a Christmas shopping outing in London.",
+      "published": "2026-12-18T22:08:16+00:00",
+      "fetched": "2026-12-19T02:49:09.495980+00:00"
+    },
+    {
+      "id": "299d414e84eefc5f",
+      "title": "Roofer Accused of Gambling Away $130K in Homeowners’ Deposits Blames Nigerian Hackers",
+      "link": "https://www.realtor.com/news/trends/roofing-contractor-arrested-wyoming-kyle-staley-gambling/",
+      "source": "Realtor.com News",
+      "category": "real-estate",
+      "summary": "A Wyoming roofer faces seven felony theft charges after allegedly gambling away more than $130,000 paid by homeowners for roof repairs.",
+      "published": "2026-12-18T21:58:27+00:00",
+      "fetched": "2026-12-19T02:49:09.496011+00:00"
+    },
+    {
+      "id": "c7e9f8bc438fee76",
+      "title": "Jonathan Scott Gives a Tour of Festive L.A. Home—Including a Cat-Themed Christmas Tree and a Nod to Zooey Deschanel’s ‘Elf’ Role",
+      "link": "https://www.realtor.com/news/celebrity-real-estate/jonathan-scott-zooey-deschanel-christmas-decor-tour/",
+      "source": "Realtor.com News",
+      "category": "real-estate",
+      "summary": "As expected, the \"Property Brothers\" designer and the \"Elf\" star have an elaborately-decorated home for the holidays.",
+      "published": "2026-12-18T21:44:42+00:00",
+      "fetched": "2026-12-19T02:49:09.496042+00:00"
+    },
     {
       "id": "d9256f8050cd8a54",
       "title": "Prince Harry and Meghan Markle Return to California Ahead of Christmas",
@@ -12,6 +62,16 @@
       "summary": "The Duke and Duchess of Sussex were reportedly planning to spend the holidays in their new U.K. home, but have touched down in California.",
       "published": "2026-12-18T20:59:58+00:00",
       "fetched": "2026-12-18T21:21:03.479088+00:00"
+    },
+    {
+      "id": "16d94537a5bb29aa",
+      "title": "Mapped: These 17 States Have Shrinking Populations—the Most Since WWII",
+      "link": "https://www.realtor.com/news/trends/map-states-shrinking-populations-census-2026/",
+      "source": "Realtor.com News",
+      "category": "real-estate",
+      "summary": "This year, 17 states and Washington, DC, lost population ss negative net international migration slowed U.S. growth to a record low.",
+      "published": "2026-12-18T20:55:11+00:00",
+      "fetched": "2026-12-19T02:49:09.496086+00:00"
     },
     {
       "id": "04d26b0191669130",
@@ -1442,66 +1502,6 @@
       "summary": "With its proximity to larger metros, lasting affordability, and packed community events, Rockford is attractive to families.",
       "published": "2026-12-11T12:35:00+00:00",
       "fetched": "2026-12-11T22:31:04.030289+00:00"
-    },
-    {
-      "id": "0ecc147c2f0d226f",
-      "title": "Why You Need Rental Properties in Retirement (Not Just Stocks)",
-      "link": "https://www.biggerpockets.com/blog/real-estate-1368",
-      "source": "BiggerPockets Blog",
-      "category": "real-estate",
-      "summary": "Rental properties are the best retirement assets, and I’d even argue your retirement plan is incomplete without them. If you give me 30 minutes or so, I’m pretty sure I [ ]",
-      "published": "2026-12-11T12:00:57+00:00",
-      "fetched": "2026-12-11T22:31:03.626446+00:00"
-    },
-    {
-      "id": "bf0a84b7a8e2b928",
-      "title": "Mid-Term vs. Long-Term Rentals: Which (Actually) Makes More Money (Rookie Reply)",
-      "link": "https://www.biggerpockets.com/blog/rookie-808",
-      "source": "BiggerPockets Blog",
-      "category": "real-estate",
-      "summary": "A lower purchase price, higher rent, and more passive income can all make your first rental property look like a great deal on paper. But do you know the real [ ]",
-      "published": "2026-12-11T12:00:11+00:00",
-      "fetched": "2026-12-11T22:31:03.626484+00:00"
-    },
-    {
-      "id": "0f3ac752dec54bdb",
-      "title": "Major Housing Market Shift as 7 More Cities Flip Into Buyer’s Territory",
-      "link": "https://www.realtor.com/news/trends/7-major-metros-enter-buyers-territory-market-clock-december-2026/",
-      "source": "Realtor.com News",
-      "category": "real-estate",
-      "summary": "A record 45 metros shifted toward buyers as high mortgage rates, rising inventory, and widespread price cuts boosted homebuyer leverage.",
-      "published": "2026-12-11T10:00:00+00:00",
-      "fetched": "2026-12-11T22:31:04.030313+00:00"
-    },
-    {
-      "id": "1640c90d72344b17",
-      "title": "‘I Bought a $90K Duplex Sight Unseen From 500 Miles Away—Now It Brings In $1.9K a Month’",
-      "link": "https://www.realtor.com/news/first-person/my-first-deal-90k-cleveland-duplex-sight-unseen/",
-      "source": "Realtor.com News",
-      "category": "real-estate",
-      "summary": "A 34-year-old in Nashville bought a Cleveland duplex sight unseen and renovated it. Now, it brings in a profit. See his full numbers.",
-      "published": "2026-12-11T09:51:00+00:00",
-      "fetched": "2026-12-11T22:31:04.030340+00:00"
-    },
-    {
-      "id": "2e646c3201d138b4",
-      "title": "Andy Cohen Scores a $3.1 Million Condo in the Historic West Village Building He Already Calls Home",
-      "link": "https://www.realtor.com/news/celebrity-real-estate/andy-cohen-purchases-west-village-condo-in-existing-building/",
-      "source": "Realtor.com News",
-      "category": "real-estate",
-      "summary": "The \"Watch What Happens Live\" host first bought an $18.21 million penthouse in the building in 2022, but is ready for more space.",
-      "published": "2026-12-10T22:45:33+00:00",
-      "fetched": "2026-12-11T04:51:41.733677+00:00"
-    },
-    {
-      "id": "d8d2a64a18ca475c",
-      "title": "Kelsey Grammer Says Americans Struggling With High Mortgage Rates and Prices Should ‘Move’ or ‘Get a Second Job’",
-      "link": "https://www.realtor.com/news/celebrity-real-estate/kelsey-grammer-get-second-job-high-mortgage-rates/",
-      "source": "Realtor.com News",
-      "category": "real-estate",
-      "summary": "The \"Frasier\" star said he \"didn't get close to buying a house\" until he was 39 and claimed that \"every generation goes through this stuff.",
-      "published": "2026-12-10T21:42:33+00:00",
-      "fetched": "2026-12-11T04:51:41.733713+00:00"
     }
   ]
 }

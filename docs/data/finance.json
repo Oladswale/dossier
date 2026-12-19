@@ -1,8 +1,58 @@
 {
   "category": "finance",
-  "updated": "2026-12-18T21:20:47.742090+00:00",
+  "updated": "2026-12-19T02:48:57.561768+00:00",
   "count": 150,
   "items": [
+    {
+      "id": "1d050e4faf006998",
+      "title": "U.S. soldier convicted of wire fraud in Polymarket bets case over Maduro raid",
+      "link": "https://www.cnbc.com/2026/12/18/polymarket-maduro-raid-gannon-van-dyke-wire-fraud-verdict.html",
+      "source": "CNBC Finance",
+      "category": "finance",
+      "summary": "Gannon Ken Van Dyke was acquitted of four other charges related to trades he was accused of placing.",
+      "published": "2026-12-18T23:35:23+00:00",
+      "fetched": "2026-12-19T02:48:56.746114+00:00"
+    },
+    {
+      "id": "c078560264f16c2d",
+      "title": "Anthropic is now in rarefied air as stock surge pushes valuation above $2 trillion",
+      "link": "https://www.marketwatch.com/story/anthropic-is-now-in-rarefied-air-as-stock-surge-pushes-valuation-above-2-trillion-1bdc0dda?mod=mw_rss_topstories",
+      "source": "MarketWatch Top Stories",
+      "category": "finance",
+      "summary": "Just seven other U.S. companies have ever cleared that market-cap threshold.",
+      "published": "2026-12-18T23:12:00+00:00",
+      "fetched": "2026-12-19T02:48:56.604465+00:00"
+    },
+    {
+      "id": "43adb282919eda55",
+      "title": "Why cybersecurity stocks are a ‘contra-AI trade’ built to win in almost any scenario, according to BofA",
+      "link": "https://www.marketwatch.com/story/why-cybersecurity-stocks-are-a-contra-ai-trade-built-to-win-in-almost-any-scenario-according-to-bofa-3e4ebaee?mod=mw_rss_topstories",
+      "source": "MarketWatch Top Stories",
+      "category": "finance",
+      "summary": "“Demand holds whether AI spending accelerates, flattens or slows, because capable models stay in the hands of attackers,” an analyst says.",
+      "published": "2026-12-18T22:01:00+00:00",
+      "fetched": "2026-12-19T02:48:56.604516+00:00"
+    },
+    {
+      "id": "300cb4fca30ce865",
+      "title": "How Nvidia’s stock faded from the market’s hottest AI trade to one of its biggest laggards",
+      "link": "https://www.marketwatch.com/story/how-nvidias-stock-faded-from-the-markets-hottest-ai-trade-to-one-of-its-biggest-laggards-120e2d34?mod=mw_rss_topstories",
+      "source": "MarketWatch Top Stories",
+      "category": "finance",
+      "summary": "Nvidia’s stock performance ranks second-to-last in a major chip index for the year.",
+      "published": "2026-12-18T21:47:00+00:00",
+      "fetched": "2026-12-19T02:48:56.604549+00:00"
+    },
+    {
+      "id": "f3f3ce650584e8e4",
+      "title": "Marijuana stocks slide after judge recommends against rescheduling for recreational weed",
+      "link": "https://www.marketwatch.com/story/marijuana-stocks-plunge-after-judge-recommends-against-rescheduling-for-recreational-weed-4737e6f1?mod=mw_rss_topstories",
+      "source": "MarketWatch Top Stories",
+      "category": "finance",
+      "summary": "One cannabis ETF finished down by 25% on Friday following the DEA judge’s recommendation.",
+      "published": "2026-12-18T21:37:00+00:00",
+      "fetched": "2026-12-19T02:48:56.604578+00:00"
+    },
     {
       "id": "ac1a1870b4d31db1",
       "title": "Perella Weinberg’s stock plunge exposes Wall Street’s increasing run-on-the-rainmaker risk",
@@ -1452,56 +1502,6 @@
       "summary": "We know it’s scary, but recent changes to federal loans mean now is the time to check on your repayment plan — no matter how long it’s been",
       "published": "2026-12-16T18:14:00+00:00",
       "fetched": "2026-12-16T20:27:50.548125+00:00"
-    },
-    {
-      "id": "78a30da3d41a8623",
-      "title": "How AI helped us plan a trip to Italy on our Social Security budget — and save hundreds of dollars",
-      "link": "https://www.marketwatch.com/story/how-ai-helped-us-plan-a-trip-to-italy-on-our-social-security-budget-and-save-hundreds-of-dollars-e9d73e0d?mod=mw_rss_topstories",
-      "source": "MarketWatch Top Stories",
-      "category": "finance",
-      "summary": "Using AI to hammer out accommodations, transportation, activities, tours and restaurants.",
-      "published": "2026-12-16T18:04:00+00:00",
-      "fetched": "2026-12-16T20:27:50.548139+00:00"
-    },
-    {
-      "id": "1bf11a1909c540eb",
-      "title": "Software stocks could stage a comeback next year — and these 6 were just named top picks",
-      "link": "https://www.marketwatch.com/story/software-stocks-could-stage-a-comeback-next-year-and-these-6-were-just-named-top-picks-6aa632b5?mod=mw_rss_topstories",
-      "source": "MarketWatch Top Stories",
-      "category": "finance",
-      "summary": "Oracle, Snowflake and Twilio are among the software companies that don’t get enough credit from investors, according to Mizuho analysts.",
-      "published": "2026-12-16T17:35:00+00:00",
-      "fetched": "2026-12-16T20:27:50.548155+00:00"
-    },
-    {
-      "id": "e2cdd387355ed108",
-      "title": "Lagos Red Line begins passenger operations with newly inducted trains",
-      "link": "https://nairametrics.com/2026/12/16/lagos-red-line-begins-passenger-operations-with-newly-inducted-trains/",
-      "source": "Nairametrics",
-      "category": "finance",
-      "summary": "The Lagos State Government has begun passenger operations on the Lagos Rail Mass Transit Red Line with newly inducted trains, aiming to expand capacity and improve commuter services along the corridor. The post Lagos Red Line begins passenger operations with newly inducted trains appeared first on Nairametrics .",
-      "published": "2026-12-16T17:23:31+00:00",
-      "fetched": "2026-12-16T20:27:51.415439+00:00"
-    },
-    {
-      "id": "35240aeee920ebc5",
-      "title": "Nigeria’s National grid collapses",
-      "link": "https://nairametrics.com/2026/12/16/nigerias-national-grid-collapses/",
-      "source": "Nairametrics",
-      "category": "finance",
-      "summary": "Nigeria’s electricity supply suffered another major disruption on Wednesday, with the national grid recording zero electricity allocation to all 11 distribution companies as of 5 p.m. The post Nigeria s National grid collapses appeared first on Nairametrics .",
-      "published": "2026-12-16T17:17:04+00:00",
-      "fetched": "2026-12-16T20:27:51.415464+00:00"
-    },
-    {
-      "id": "b803fa8db11d3e0c",
-      "title": "Whitecrust seeks CBN approval to acquire Afekhafe MFB, rebrand as Onepay",
-      "link": "https://nairametrics.com/2026/12/16/whitecrust-seeks-cbn-approval-to-acquire-afekhafe-mfb-rebrand-as-onepay/",
-      "source": "Nairametrics",
-      "category": "finance",
-      "summary": "Whitecrust has applied to the Central Bank of Nigeria (CBN) for approval to acquire 100% of Afekhafe Microfinance Bank Limited, as the financial services group expands its operations into digital banking. The post Whitecrust seeks CBN approval to acquire Afekhafe MFB, rebrand as Onepay appeared first on Nairametrics .",
-      "published": "2026-12-16T16:40:29+00:00",
-      "fetched": "2026-12-16T20:27:51.415485+00:00"
     }
   ]
 }
