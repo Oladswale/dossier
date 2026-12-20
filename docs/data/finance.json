@@ -1,8 +1,18 @@
 {
   "category": "finance",
-  "updated": "2026-12-19T20:37:59.028203+00:00",
+  "updated": "2026-12-20T02:31:18.387704+00:00",
   "count": 150,
   "items": [
+    {
+      "id": "9e95e3ab30b112c3",
+      "title": "My son will receive a $300,000 settlement from a lawsuit. How do we protect it from the IRS?",
+      "link": "https://www.marketwatch.com/story/we-want-to-avoid-any-costly-mistakes-my-son-will-receive-300-000-from-a-lawsuit-how-can-he-minimize-his-taxes-13852aef?mod=mw_rss_topstories",
+      "source": "MarketWatch Top Stories",
+      "category": "finance",
+      "summary": "“He currently rents and has $30,000 in debt, which isn’t unusual for someone his age.”",
+      "published": "2026-12-19T23:00:00+00:00",
+      "fetched": "2026-12-20T02:31:17.108030+00:00"
+    },
     {
       "id": "a7949dbb98d81761",
       "title": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
@@ -1492,16 +1502,6 @@
       "summary": "The Nigerian Communications Commission (NCC) is considering policy interventions to reduce the cost of 5G-enabled smartphones in Nigeria, as it seeks to accelerate adoption of the technology and ease growing congestion on existing 4G networks. The post NCC moves to lower cost of 5G phones in Nigeria to boost adoption appeared first on Nairametrics .",
       "published": "2026-12-17T06:16:24+00:00",
       "fetched": "2026-12-17T11:58:18.682417+00:00"
-    },
-    {
-      "id": "0e3fba9baf84c8c4",
-      "title": "Nigeria’s one-year T-bill rate climbs 10bps to 17.85% despite N3.54 trillion in bids, highest since January 7",
-      "link": "https://nairametrics.com/2026/12/17/nigerias-one-year-t-bill-rate-climbs-10bps-to-17-85-despite-n3-54-trillion-in-bids-highest-since-january-7/",
-      "source": "Nairametrics",
-      "category": "finance",
-      "summary": "The Central Bank of Nigeria (CBN), on behalf of the Debt Management Office (DMO), raised Treasury Bills stop rates across all three tenors at its auction on Wednesday, December 16, 2026, with the 364-day rate rising by 10 basis points to 17.85%, its highest level in over 11 months. The post Nigeria’s one-year T-bill rate climbs 10bps to 17.85% despite N3.54 trillion in bids, highest since January 7 appeared first on Nairametrics .",
-      "published": "2026-12-17T06:11:34+00:00",
-      "fetched": "2026-12-17T11:58:18.682449+00:00"
     }
   ]
 }
