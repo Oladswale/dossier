@@ -1,8 +1,58 @@
 {
   "category": "entertainment",
-  "updated": "2026-12-20T11:16:15.587998+00:00",
+  "updated": "2026-12-20T16:24:09.425348+00:00",
   "count": 150,
   "items": [
+    {
+      "id": "3fa72a5dc964a915",
+      "title": "Rob Sheffield’s 20 Top Albums of 2026",
+      "link": "https://www.rollingstone.com/music/music-lists/rob-sheffields-top-albums-of-2026-1235677475/",
+      "source": "Rolling Stone",
+      "category": "entertainment",
+      "summary": "The best of an abundant year, from indie rock to pop swagger, from massive hits to underground faves",
+      "published": "2026-12-20T16:00:00+00:00",
+      "fetched": "2026-12-20T16:24:09.256346+00:00"
+    },
+    {
+      "id": "49e1053ec350af65",
+      "title": "20 Best Books of 2026",
+      "link": "https://www.rollingstone.com/culture/culture-lists/best-books-2026-1235672367/",
+      "source": "Rolling Stone",
+      "category": "entertainment",
+      "summary": "From speculative fiction and literary prose to deep investigations and moving memoirs, here’s our picks for the best of the year",
+      "published": "2026-12-20T15:00:00+00:00",
+      "fetched": "2026-12-20T16:24:09.256368+00:00"
+    },
+    {
+      "id": "781c5dc9821145a7",
+      "title": "Trump Says He’s More Popular Than Ever. New Polling Says the Opposite",
+      "link": "https://www.rollingstone.com/politics/politics-news/trump-polling-numbers-cratering-midterms-1235679915/",
+      "source": "Rolling Stone",
+      "category": "entertainment",
+      "summary": "The president has dug in on all of the positions that tanked the Republican Party in the midterms. His approval is cratering",
+      "published": "2026-12-20T15:00:00+00:00",
+      "fetched": "2026-12-20T16:24:09.256384+00:00"
+    },
+    {
+      "id": "070ff36755a4b471",
+      "title": "Timothée Chalamet Drops F-Bomb on ‘SNL’ While Asking for AI Guardrails",
+      "link": "https://www.rollingstone.com/tv-movies/tv-movie-news/timothee-chalamet-drops-f-bomb-snl-ai-guardrails-1235680235/",
+      "source": "Rolling Stone",
+      "category": "entertainment",
+      "summary": "“Please put some guardrails on, if that’s what the experts are saying, because we don’t all want to fucking die,” actor said in episode’s closing moments",
+      "published": "2026-12-20T14:40:36+00:00",
+      "fetched": "2026-12-20T16:24:09.256402+00:00"
+    },
+    {
+      "id": "d842626d2fd76ab1",
+      "title": "Inside the Hunt for Luigi Mangione",
+      "link": "https://www.rollingstone.com/culture/culture-features/luigi-mangione-manhunt-1235677264/",
+      "source": "Rolling Stone",
+      "category": "entertainment",
+      "summary": "For five days, everyone in the country was looking for the man who shot the UnitedHealthcare CEO. This is how he was caught",
+      "published": "2026-12-20T14:00:00+00:00",
+      "fetched": "2026-12-20T16:24:09.256415+00:00"
+    },
     {
       "id": "dea058b30ab50bd2",
       "title": "‘SNL’: Watch Charli XCX Perform ‘Camera,’ Medley from ‘Wuthering Heights’",
@@ -1452,56 +1502,6 @@
       "summary": "When the animated family film “Angry Birds 3” takes flight at the U.S. box office on Dec. 23, leaders of video game giant Sega hope the movie’s performance reflects more than a decade of hard lessons learned.",
       "published": "2026-12-17T17:30:00+00:00",
       "fetched": "2026-12-17T17:34:31.077374+00:00"
-    },
-    {
-      "id": "825ec93d1f7c1348",
-      "title": "7 Defining Moments From a Decade of Explosive Growth for the Livestreaming Industry and How AI Will Change Things",
-      "link": "https://variety.com/2026/digital/news/livestreaming-industry-history-top-moments-10-years-1236967162/",
-      "source": "Variety",
-      "category": "entertainment",
-      "summary": "In the span of two weeks, popular live-streamer Kai Cenat made headlines twice: first, for signing a $125 million exclusive multiyear deal with Amazon and a week later, drawing immense attention for his divisive “Avengers: Doomsday” livestreamed cast interview. 10 years ago, neither of these events would have been likely, but with the evolution of [ ]",
-      "published": "2026-12-17T17:20:09+00:00",
-      "fetched": "2026-12-17T17:34:31.077416+00:00"
-    },
-    {
-      "id": "2ed1ecf4a7f2a0bd",
-      "title": "Noah Wyle Says ‘I Was Disappointed’ With ‘The Pitt’ Backlash Alleging Dr. Robby Snaps at Women of Color: It’s ‘Frustrating’ When Viewers ‘Get Lost in the Optics’",
-      "link": "https://variety.com/2026/tv/news/the-pitt-noah-wyle-criticism-women-of-color-1236977919/",
-      "source": "Variety",
-      "category": "entertainment",
-      "summary": "Noah Wyle is weighing in on criticism that Dr. Robby, his character on The Pitt, frequently loses his temper with women of color in particular. Wyle, who is not only the star of The Pitt but a writer and executive producer, said in an interview with Time that he understands fans perspective on the issue, [ ]",
-      "published": "2026-12-17T17:15:22+00:00",
-      "fetched": "2026-12-17T17:34:31.077457+00:00"
-    },
-    {
-      "id": "92ce63e86b5cfd40",
-      "title": "Resonator Awards to Honor Raye, Brandi Carlile, More",
-      "link": "https://variety.com/2026/music/news/raye-brandi-carlile-2027-resonator-awards-1236978025/",
-      "source": "Variety",
-      "category": "entertainment",
-      "summary": "Variety s 2026 Hitmaker of the Year Raye, Brandi Carlile, Muna and more will be honored at the annual Resonator Awards on February 2, 2027 at Hollywood Palladium in Los Angeles. The awards, presented by the female-forward nonprofit We Are Moving the Needle, celebrate the artists, producers, and engineers “whose craft shape the sound and culture [ ]",
-      "published": "2026-12-17T17:11:04+00:00",
-      "fetched": "2026-12-17T17:34:31.077510+00:00"
-    },
-    {
-      "id": "fda6627bbc90de50",
-      "title": "Mia McCarthy, Photographer and Influencer Known as ‘miajajah,’ Signs With UTA and DBA",
-      "link": "https://variety.com/2026/digital/news/mia-mccarthy-miajajah-uta-dba-1236976774/",
-      "source": "Variety",
-      "category": "entertainment",
-      "summary": "United Talent Agency and UTA s Digital Brand Architects have signed Mia McCarthy, known online as miajajah, for representation in all areas. McCarthy, a San Francisco-based creative and photographer, has amassed a following of more than 1 million on Instagram alone in less than three months, and her content has drawn more than 100 million views [ ]",
-      "published": "2026-12-17T17:01:00+00:00",
-      "fetched": "2026-12-17T17:34:31.077546+00:00"
-    },
-    {
-      "id": "a07c0eccf044b9ee",
-      "title": "The Game Awards Hit Record 205 Million Global Livestreams",
-      "link": "https://variety.com/2026/tv/news/game-awards-viewership-205-million-livesterams-1236977961/",
-      "source": "Variety",
-      "category": "entertainment",
-      "summary": "Rockstars: The Game Awards hit a record 205 million global livestreams for its 2026 show, not counting viewership across streaming partners Disney+ and Amazon’s Prime Video. Per TGAs, the Dec. 10 ceremony saw livestreams of its full broadcast (not counting associated clips, trailers or video-on-demand views of the full show) rise by 20% over the [ ]",
-      "published": "2026-12-17T17:00:09+00:00",
-      "fetched": "2026-12-17T17:34:31.077586+00:00"
     }
   ]
 }
