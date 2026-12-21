@@ -1,8 +1,98 @@
 {
   "category": "real-estate",
-  "updated": "2026-12-21T02:49:55.231129+00:00",
+  "updated": "2026-12-21T13:38:55.496224+00:00",
   "count": 150,
   "items": [
+    {
+      "id": "c25c5f1f36b25558",
+      "title": "Making $6,000+/Month from Small Multifamily Units (In Only 5 Years)",
+      "link": "https://www.biggerpockets.com/blog/real-estate-1372",
+      "source": "BiggerPockets Blog",
+      "category": "real-estate",
+      "summary": "10 years ago, Larry Frank was working as a stock trader. The stock market was all he knew. But he realized that if he wanted to achieve true financial independence, [ ]",
+      "published": "2026-12-21T12:00:41+00:00",
+      "fetched": "2026-12-21T13:38:55.268451+00:00"
+    },
+    {
+      "id": "f81d5ca7f4c23d30",
+      "title": "From Tired Renter to Landlord with 3 Units by Building Rentals (Not Buying)",
+      "link": "https://www.biggerpockets.com/blog/rookie-812",
+      "source": "BiggerPockets Blog",
+      "category": "real-estate",
+      "summary": "What if the best rental property for you isn t one you buy, but one you build? Today s guest turned the empty lot next to his first home into a brand-new [ ]",
+      "published": "2026-12-21T12:00:18+00:00",
+      "fetched": "2026-12-21T13:38:55.268485+00:00"
+    },
+    {
+      "id": "911625516a4d9870",
+      "title": "Where the Wealthy Are Buying Now: Inside 2026’s Most Resilient Luxury Real Estate Markets",
+      "link": "https://www.realtor.com/news/trends/top-luxury-housing-markets-ranking-2026/",
+      "source": "Realtor.com News",
+      "category": "real-estate",
+      "summary": "Across the country, a handful of housing markets quietly dominated the luxury real estate scene in 2026.",
+      "published": "2026-12-21T10:00:00+00:00",
+      "fetched": "2026-12-21T13:38:55.495678+00:00"
+    },
+    {
+      "id": "878df81ec68cfc27",
+      "title": "Who Gets the Family Home? How To Have the Estate Planning Talk Over Holiday Dinner Without Drama",
+      "link": "https://www.realtor.com/advice/finance/estate-planning-holiday-conversation-money-monday/",
+      "source": "Realtor.com News",
+      "category": "real-estate",
+      "summary": "When it comes to the future of the family home, experts agree that the tough conversation is worth having sooner rather than later.",
+      "published": "2026-12-21T09:48:00+00:00",
+      "fetched": "2026-12-21T13:38:55.495708+00:00"
+    },
+    {
+      "id": "7c9e6ca09a241dc8",
+      "title": "Housing Week Ahead: Spotlight on Steamboat Springs, New-Home Sales, and Mortgage Rates",
+      "link": "https://www.realtor.com/news/trends/housing-week-ahead-video-december-20-2026/",
+      "source": "Realtor.com News",
+      "category": "real-estate",
+      "summary": "The holiday week brings a lighter schedule of housing data, but there will still be several indicators and new research from Realtor.com.",
+      "published": "2026-12-21T09:32:00+00:00",
+      "fetched": "2026-12-21T13:38:55.495732+00:00"
+    },
+    {
+      "id": "85164e3d549d8d2e",
+      "title": "How to Get Your Home Ready for a Virginia Winter",
+      "link": "https://www.realtor.com/advice/hyperlocal/virginia-winter-forecast-el-nino-2027/",
+      "source": "Realtor.com News",
+      "category": "real-estate",
+      "summary": "For homeowners in Virginia, the winter forecast presents a mixed bag of conditions.",
+      "published": "2026-12-20T20:55:00+00:00",
+      "fetched": "2026-12-21T13:38:55.495751+00:00"
+    },
+    {
+      "id": "40423b7b66c1584f",
+      "title": "How to Get Your Home Ready for a Vermont Winter",
+      "link": "https://www.realtor.com/advice/hyperlocal/vermont-winter-forecast-el-nino-2027/",
+      "source": "Realtor.com News",
+      "category": "real-estate",
+      "summary": "For homeowners in Vermont, the winter forecast is split, but snow is definitely on the way.",
+      "published": "2026-12-20T19:53:00+00:00",
+      "fetched": "2026-12-21T13:38:55.495769+00:00"
+    },
+    {
+      "id": "3de6742eaf0ed3a6",
+      "title": "How to Get Your Home Ready for a Utah Winter",
+      "link": "https://www.realtor.com/advice/hyperlocal/utah-winter-forecast-2027-home-prep/",
+      "source": "Realtor.com News",
+      "category": "real-estate",
+      "summary": "After a steady stream of storms made the fall the wettest in state history, Utah is in for an eventful winter.",
+      "published": "2026-12-20T18:48:57+00:00",
+      "fetched": "2026-12-21T13:38:55.495789+00:00"
+    },
+    {
+      "id": "208c442d17868efe",
+      "title": "How to Get Your Home Ready for a Texas Winter",
+      "link": "https://www.realtor.com/advice/hyperlocal/texas-winter-forecast-2026-27-el-nino-homeowners/",
+      "source": "Realtor.com News",
+      "category": "real-estate",
+      "summary": "The chances of a White Christmas are low for most of Texas, but rain could still very much be on the way.",
+      "published": "2026-12-20T17:44:00+00:00",
+      "fetched": "2026-12-21T13:38:55.495807+00:00"
+    },
     {
       "id": "a9e05cb5b69664d8",
       "title": "Why This $1.1 Million Michigan Home Looks Straight Out of Frank Lloyd Wright’s Playbook",
@@ -1412,96 +1502,6 @@
       "summary": "Laura Keightley spills the secrets of her layered approach to set decoration in Season 1 of Netflix's psychological drama.",
       "published": "2026-12-12T13:33:00+00:00",
       "fetched": "2026-12-13T07:06:31.539147+00:00"
-    },
-    {
-      "id": "b87f213b96ca92bb",
-      "title": "HBO’s ‘The Gilded Age’ Puts Historic Upstate New York in the Spotlight—and Buyers Are Moving In",
-      "link": "https://www.realtor.com/news/trends/hbo-the-gilded-age-historic-upstate-new-york-cities/",
-      "source": "Realtor.com News",
-      "category": "real-estate",
-      "summary": "The series is shining a spotlight on Troy, Albany, and Schenectady, where historic homes are drawing buyers priced out of New York City.",
-      "published": "2026-12-12T11:05:00+00:00",
-      "fetched": "2026-12-12T12:36:30.240773+00:00"
-    },
-    {
-      "id": "609f995c3db00e8d",
-      "title": "Legendary Hollywood Stuntman Tim Trella’s Contemporary Bell Canyon, CA, Estate To Hit Market for $4.25 Million",
-      "link": "https://www.realtor.com/news/unique-homes/hollywood-stunt-pro-tim-trella-lists-bell-canyon-california-home/",
-      "source": "Realtor.com News",
-      "category": "real-estate",
-      "summary": "Tim Trella, a stuntman with more than 180 Hollywood film credits, is offloading his stunning contemporary home in Southern California.",
-      "published": "2026-12-11T23:19:29+00:00",
-      "fetched": "2026-12-12T12:36:30.240795+00:00"
-    },
-    {
-      "id": "12844c23eee4ed52",
-      "title": "Former MLB Star Clay Buchholz Relists Lavish Texas Megamansion for $10.25 Million—After Slashing More Than $3 Million From Its Original Asking Price",
-      "link": "https://www.realtor.com/news/sports/mlb-star-clay-buchholz-relists-texas-mansion-for-sale/",
-      "source": "Realtor.com News",
-      "category": "real-estate",
-      "summary": "Buchholz had most recently been seeking $10.6 million for the dwelling before it was removed from the public market in May.",
-      "published": "2026-12-11T22:13:42+00:00",
-      "fetched": "2026-12-11T22:31:04.029863+00:00"
-    },
-    {
-      "id": "6171bf8b604e8321",
-      "title": "Florida HOA Tries To Ban Family’s Beloved Christmas Display, Dubbing it ‘Obnoxious’",
-      "link": "https://www.realtor.com/news/trends/florida-hoa-christmas-lights-display-millbrook-manor/",
-      "source": "Realtor.com News",
-      "category": "real-estate",
-      "summary": "A Florida family is fighting to keep their elaborate Christmas display after their HOA threatened to shut it down.",
-      "published": "2026-12-11T21:47:31+00:00",
-      "fetched": "2026-12-12T12:36:30.240819+00:00"
-    },
-    {
-      "id": "f47efd759e2a4592",
-      "title": "Florida HOA Tries to Ban Family’s Beloved Christmas Display, Dubbing it ‘Obnoxious’",
-      "link": "https://www.realtor.com/news/trends/florida-hoa-christmas-lights-display-millbrook-manor/",
-      "source": "Realtor.com News",
-      "category": "real-estate",
-      "summary": "A Florida family is fighting to keep their elaborate Christmas display after their HOA threatened to shut it down.",
-      "published": "2026-12-11T21:47:31+00:00",
-      "fetched": "2026-12-11T22:31:04.029913+00:00"
-    },
-    {
-      "id": "44c578fb11115455",
-      "title": "Developer’s Dream of 14-Mile Bridge Over Long Island Sound Could Spur Property Value Boom",
-      "link": "https://www.realtor.com/news/trends/bridge-connecticut-long-island-freedom-crossing-proposal-baaja/",
-      "source": "Realtor.com News",
-      "category": "real-estate",
-      "summary": "The intention is to create an alternative route between Long Island and Connecticut that allows travelers to avoid New York City traffic.",
-      "published": "2026-12-11T20:32:12+00:00",
-      "fetched": "2026-12-11T22:31:04.029942+00:00"
-    },
-    {
-      "id": "0d768507e8d7bc50",
-      "title": "Country Star Kane Brown Surprises Woman With a Year of Free Rent and a New Car After She Reveals Her Struggle To Find an Affordable Home",
-      "link": "https://www.realtor.com/news/celebrity-real-estate/kane-brown-surprises-woman-a-year-of-free-rent-and-car-affordable-home/",
-      "source": "Realtor.com News",
-      "category": "real-estate",
-      "summary": "The singer joined forces with social media personality Zachery Dereniowski to reward a woman named Genevieve.",
-      "published": "2026-12-11T20:22:13+00:00",
-      "fetched": "2026-12-11T22:31:04.029968+00:00"
-    },
-    {
-      "id": "71b492bea1b0533b",
-      "title": "Winter Is the Easiest Time for Buyers To Miss Invasive Plants and Grading Flaws",
-      "link": "https://www.realtor.com/advice/home-improvement/winter-homebuyers-inspection-invasive-plants-grading-flaws/",
-      "source": "Realtor.com News",
-      "category": "real-estate",
-      "summary": "The home may look idyllic in the snow, but it could be hiding issues that will only sprout in spring. Here's how to check.",
-      "published": "2026-12-11T20:02:34+00:00",
-      "fetched": "2026-12-11T22:31:04.029992+00:00"
-    },
-    {
-      "id": "077827f376c37e03",
-      "title": "Erin Napier Recalls Sweet Moment Husband Ben Napier Won Her Over 22 Years Ago—And Revealed the Business Her Daughters Are Working On Today",
-      "link": "https://www.realtor.com/news/reality-tv/erin-ben-napier-early-relationship-daughters-business/",
-      "source": "Realtor.com News",
-      "category": "real-estate",
-      "summary": "The \"Home Town\" hosts have been together for 22 years, and recently recreated some of the sweet moments from their early relationship.",
-      "published": "2026-12-11T19:43:08+00:00",
-      "fetched": "2026-12-11T22:31:04.030020+00:00"
     }
   ]
 }

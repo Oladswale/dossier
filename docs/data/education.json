@@ -1,8 +1,48 @@
 {
   "category": "education",
-  "updated": "2026-12-21T02:49:54.675580+00:00",
+  "updated": "2026-12-21T13:38:55.011778+00:00",
   "count": 150,
   "items": [
+    {
+      "id": "404cff3f2a36a6b8",
+      "title": "Vince Guaraldi’s A Charlie Brown Christmas Has Become the Best-Selling Jazz Album of All Time",
+      "link": "https://www.openculture.com/2026/12/vince-guaraldis-a-charlie-brown-christmas-has-become-the-best-selling-jazz-album-of-all-time.html",
+      "source": "Open Culture",
+      "category": "education",
+      "summary": "On the list of the best-selling jazz albums, several entries call to mind specific cultural eras with their titles alone: Miles Davis’ Bitches Brew, Grover Washington Jr.‘s Winelight, George Benson’s Breezin’. Others, like the abstract transcendental journey of John Coltrane’s A Love Supreme or the rhythmic daredevilry of the Dave Brubeck Quartet’s Time Out (which contains “Take [ ]",
+      "published": "2026-12-21T10:00:03+00:00",
+      "fetched": "2026-12-21T13:38:55.011549+00:00"
+    },
+    {
+      "id": "04068c86ac3b5b65",
+      "title": "Study opens a route toward more sustainable ammonia production",
+      "link": "https://news.mit.edu/2026/study-opens-route-toward-more-sustainable-ammonia-production-1221",
+      "source": "MIT News",
+      "category": "education",
+      "summary": "Nitrogen-molecule-busting lithium electrolytes could help produce ammonia in electricity-driven reactors, without the extreme heat and pressure needed today.",
+      "published": "2026-12-21T10:00:00+00:00",
+      "fetched": "2026-12-21T13:38:54.440170+00:00"
+    },
+    {
+      "id": "0435bb93267e446f",
+      "title": "Study finds the brain knows when its sensory perceptions may be off",
+      "link": "https://news.mit.edu/2026/study-finds-brain-knows-when-its-sensory-perceptions-may-be-off-1221",
+      "source": "MIT News",
+      "category": "education",
+      "summary": "By comparing human performance to computational models of hearing, researchers showed that the brain can accurately estimate its own uncertainty in perceiving the world.",
+      "published": "2026-12-21T10:00:00+00:00",
+      "fetched": "2026-12-21T13:38:54.440201+00:00"
+    },
+    {
+      "id": "460d817c31103567",
+      "title": "David Bowie & Bing Crosby Sing “The Little Drummer Boy/Peace on Earth” (1977)",
+      "link": "https://www.openculture.com/2026/12/david-bowie-bing-crosby-sing-the-little-drummer-boy-peace-on-earth-1977.html",
+      "source": "Open Culture",
+      "category": "education",
+      "summary": "We like to bring this chestnut back from time to time. Watch it, and you’ll know why. In 1977, just a short month before Bing Crosby died of a heart attack, the 40’s crooner hosted David Bowie, the glam rocker, on his Christmas show.",
+      "published": "2026-12-21T09:00:32+00:00",
+      "fetched": "2026-12-21T13:38:55.011597+00:00"
+    },
     {
       "id": "1593f0e1849669ba",
       "title": "Quantum magnetic sensor enables navigation in GPS-denied environments",
@@ -1462,46 +1502,6 @@
       "summary": "Image by Mehmet Nuri Ersoy, via Twitter The prolific Hans Zimmer scored Christopher Nolan’s films over the dozen years from Batman Begins through Dunkirk. From 2020’s Tenet onward, Nolan has employed the younger Swedish composer Ludwig Göransson. Just what difference this has made in the resulting pictures is a matter best left to the scrutiny of the most obsessive [ ]",
       "published": "2026-11-12T10:00:59+00:00",
       "fetched": "2026-11-12T14:03:43.824988+00:00"
-    },
-    {
-      "id": "8ca922fd3029bfe9",
-      "title": "When Salvador Dali Met Sigmund Freud, and Changed Freud’s Mind About Surrealism (1938)",
-      "link": "https://www.openculture.com/2026/11/when-salvador-dali-met-sigmund-freud-and-changed-freuds-mind-about-surrealism-1938.html",
-      "source": "Open Culture",
-      "category": "education",
-      "summary": "The close associations between Surrealism and Freudian psychoanalysis were liberally encouraged by the most famous proponent of the movement, Salvador Dalí, who considered himself a devoted follower of Freud. We don’t have to wonder what the founder of psychoanalysis would have thought of his self-appointed protégé. We have them recording, in their own words, their [ ]",
-      "published": "2026-11-12T09:01:41+00:00",
-      "fetched": "2026-11-12T14:03:43.825044+00:00"
-    },
-    {
-      "id": "25be7e1adfa53084",
-      "title": "New research could lead to faster, trustworthy AI models for climate prediction",
-      "link": "https://news.mit.edu/2026/new-research-could-lead-faster-trustworthy-ai-models-climate-prediction-1112",
-      "source": "MIT News",
-      "category": "education",
-      "summary": "MIT scientists developed a training method to generate models that simulate the effects of human activities on climate much more quickly than other approaches.",
-      "published": "2026-11-12T05:00:00+00:00",
-      "fetched": "2026-11-12T14:03:42.974858+00:00"
-    },
-    {
-      "id": "6d809dcadb749cbb",
-      "title": "Inspired by networks found in nature, engineers design stronger, more resilient “metamaterials”",
-      "link": "https://news.mit.edu/2026/engineers-design-stronger-resilient-nature-inspired-metamaterials-1111",
-      "source": "MIT News",
-      "category": "education",
-      "summary": "The new design approach could improve impact absorption for helmets, packaging, and armor.",
-      "published": "2026-11-11T16:00:00+00:00",
-      "fetched": "2026-11-11T23:45:13.928311+00:00"
-    },
-    {
-      "id": "5c70f40c9d6cea31",
-      "title": "Watch Seoul’s 6,500-Year Evolution in a Mesmerizing 3D Animated Time Lapse",
-      "link": "https://www.openculture.com/2026/11/watch-seouls-6500-year-evolution-in-a-mesmerizing-3d-animated-time-lapse.html",
-      "source": "Open Culture",
-      "category": "education",
-      "summary": "In this century, few countries have been as visibly successful as South Korea. China’s vertiginous economic rise once absorbed vast amounts of news-media attention, but its soft power has comparatively little reach across the wider world, at least in English-speaking countries. By this point, many if not most Westerners haven’t just eaten Korean food, but [ ]",
-      "published": "2026-11-11T10:00:21+00:00",
-      "fetched": "2026-11-11T13:01:31.008036+00:00"
     }
   ]
 }
