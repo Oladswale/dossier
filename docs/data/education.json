@@ -1,8 +1,18 @@
 {
   "category": "education",
-  "updated": "2026-12-21T13:38:55.011778+00:00",
+  "updated": "2026-12-21T23:51:44.361369+00:00",
   "count": 150,
   "items": [
+    {
+      "id": "ca214aabbab720cd",
+      "title": "MIT engineers’ new nanoparticles could be used to treat muscular dystrophy",
+      "link": "https://news.mit.edu/2026/new-nanoparticles-could-be-used-to-treat-muscular-dystrophy-1221",
+      "source": "MIT News",
+      "category": "education",
+      "summary": "The particles deliver RNA that could restore the function of the mutated protein that causes Duchenne muscular dystrophy.",
+      "published": "2026-12-21T20:00:00+00:00",
+      "fetched": "2026-12-21T23:51:43.921818+00:00"
+    },
     {
       "id": "404cff3f2a36a6b8",
       "title": "Vince Guaraldi’s A Charlie Brown Christmas Has Become the Best-Selling Jazz Album of All Time",
@@ -32,6 +42,16 @@
       "summary": "By comparing human performance to computational models of hearing, researchers showed that the brain can accurately estimate its own uncertainty in perceiving the world.",
       "published": "2026-12-21T10:00:00+00:00",
       "fetched": "2026-12-21T13:38:54.440201+00:00"
+    },
+    {
+      "id": "021c8489a67f7375",
+      "title": "Bing Crosby and David Bowie Sing “The Little Drummer Boy”: The Awkward Christmas Meeting That Gave Us a Holiday Classic (1977)",
+      "link": "https://www.openculture.com/2026/12/david-bowie-bing-crosby-sing-the-little-drummer-boy-peace-on-earth-1977.html",
+      "source": "Open Culture",
+      "category": "education",
+      "summary": "We like to bring this chestnut back from time to time. Watch it, and you’ll know why. In 1977, just a short month before Bing Crosby died of a heart attack, the 40’s crooner hosted David Bowie, the glam rocker, on his Christmas show.",
+      "published": "2026-12-21T09:00:32+00:00",
+      "fetched": "2026-12-21T23:51:44.361190+00:00"
     },
     {
       "id": "460d817c31103567",
@@ -1482,26 +1502,6 @@
       "summary": "Eric Toone, CTO of Breakthrough Energy, assessed global decarbonization, and the opportunities and challenges that remain, at MITEI’s annual research conference.",
       "published": "2026-11-12T21:30:00+00:00",
       "fetched": "2026-11-12T22:55:04.192242+00:00"
-    },
-    {
-      "id": "6e9f2c1dfdbf94a8",
-      "title": "Three Lincoln Laboratory technologies receive 2026 R&D 100 Awards",
-      "link": "https://news.mit.edu/2026/lincoln-laboratory-technologies-receive-rd-100-awards-1112",
-      "source": "MIT News",
-      "category": "education",
-      "summary": "A secure operating system, a quantum microsystem platform, and a 5G interference-canceling algorithm are named among the year's most significant innovations.",
-      "published": "2026-11-12T21:15:00+00:00",
-      "fetched": "2026-11-12T22:55:04.192274+00:00"
-    },
-    {
-      "id": "3604fa40daf54a1d",
-      "title": "2,800-Year-Old Bone Flute Unearthed in Troy May Have Been Played During Homer’s Time",
-      "link": "https://www.openculture.com/2026/11/2800-year-old-bone-flute-unearthed-in-troy-may-have-been-played-during-homers-time.html",
-      "source": "Open Culture",
-      "category": "education",
-      "summary": "Image by Mehmet Nuri Ersoy, via Twitter The prolific Hans Zimmer scored Christopher Nolan’s films over the dozen years from Batman Begins through Dunkirk. From 2020’s Tenet onward, Nolan has employed the younger Swedish composer Ludwig Göransson. Just what difference this has made in the resulting pictures is a matter best left to the scrutiny of the most obsessive [ ]",
-      "published": "2026-11-12T10:00:59+00:00",
-      "fetched": "2026-11-12T14:03:43.824988+00:00"
     }
   ]
 }
