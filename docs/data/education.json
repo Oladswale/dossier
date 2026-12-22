@@ -1,8 +1,48 @@
 {
   "category": "education",
-  "updated": "2026-12-22T04:31:17.086968+00:00",
+  "updated": "2026-12-22T13:01:47.467645+00:00",
   "count": 150,
   "items": [
+    {
+      "id": "689cd8758655be7b",
+      "title": "The Brooklyn Bridge Should Have Been Impossible in 1870: The Extraordinary Engineering Feat That Changed New York",
+      "link": "https://www.openculture.com/2026/12/the-brooklyn-bridge-should-have-been-impossible-in-1870.html",
+      "source": "Open Culture",
+      "category": "education",
+      "summary": "New York may be the largest city in the United States, but its character in relation to the rest of the country is more exceptional than exemplary. What it does clearly reflect is the sheer improbability of the American experiment, a quality of which we tend to lose sight this deep into the “American century.” [ ]",
+      "published": "2026-12-22T10:00:11+00:00",
+      "fetched": "2026-12-22T13:01:47.467422+00:00"
+    },
+    {
+      "id": "0ae2e77b6cea9c9c",
+      "title": "MIT engineers use AI to reduce wear and tear in green hydrogen production",
+      "link": "https://news.mit.edu/2026/mit-engineers-use-ai-reduce-wear-and-tear-green-hydrogen-production-1222",
+      "source": "MIT News",
+      "category": "education",
+      "summary": "A new system navigates fluctuating conditions to determine how hydrogen electrolyzers should ramp up or down, minimizing materials degradation.",
+      "published": "2026-12-22T10:00:00+00:00",
+      "fetched": "2026-12-22T13:01:46.698276+00:00"
+    },
+    {
+      "id": "ce563d37f518bd8c",
+      "title": "Study: Raising flood insurance subsidies for homeowners would save the government money",
+      "link": "https://news.mit.edu/2026/raising-flood-insurance-subsidies-homeowners-would-save-government-money-1222",
+      "source": "MIT News",
+      "category": "education",
+      "summary": "The move would reduce post-flood FEMA payouts, economists say.",
+      "published": "2026-12-22T05:00:00+00:00",
+      "fetched": "2026-12-22T13:01:46.698306+00:00"
+    },
+    {
+      "id": "e8be88d2287dc70d",
+      "title": "Creating flexible electronic devices to save lives",
+      "link": "https://news.mit.edu/2026/canan-dagdeviren-creates-flexible-electronic-devices-to-save-lives-1222",
+      "source": "MIT News",
+      "category": "education",
+      "summary": "Associate Professor Canan Dagdeviren designs stretchable electronics that can conform to the body to deliver treatment or diagnose disease.",
+      "published": "2026-12-22T05:00:00+00:00",
+      "fetched": "2026-12-22T13:01:46.698332+00:00"
+    },
     {
       "id": "ca214aabbab720cd",
       "title": "MIT engineers’ new nanoparticles could be used to treat muscular dystrophy",
@@ -1462,46 +1502,6 @@
       "summary": "The system asks humans for feedback to increase trust in machine-generated designs for buildings and bridges.",
       "published": "2026-11-13T05:00:00+00:00",
       "fetched": "2026-11-13T13:29:28.529178+00:00"
-    },
-    {
-      "id": "2b389c66d11b1f19",
-      "title": "Helping robots fit into the human workplace",
-      "link": "https://news.mit.edu/2026/helping-robots-fit-into-human-workplace-1113",
-      "source": "MIT News",
-      "category": "education",
-      "summary": "Founded by Anthony Jules ’92, SM ’92 and Professor Emeritus Rodney Brooks, Robust AI’s robots are designed to collaborate with humans in factories and warehouses.",
-      "published": "2026-11-13T05:00:00+00:00",
-      "fetched": "2026-11-13T13:29:28.529196+00:00"
-    },
-    {
-      "id": "c314d9a2cd8e8c72",
-      "title": "Addressing nuclear challenges, from radiation detection to power in space",
-      "link": "https://news.mit.edu/2026/addressing-nuclear-challenges-jake-hecla-1112",
-      "source": "MIT News",
-      "category": "education",
-      "summary": "Assistant Professor Jake Hecla is developing tools to cool space-based reactors, detect the presence of nuclear weapons, and better understand emerging nuclear technologies.",
-      "published": "2026-11-12T22:10:00+00:00",
-      "fetched": "2026-11-12T22:55:04.192163+00:00"
-    },
-    {
-      "id": "b5190d67195c6390",
-      "title": "Q&A: From seed funding to scientific breakthroughs",
-      "link": "https://news.mit.edu/2026/from-seed-funding-to-scientific-breakthroughs-1112",
-      "source": "MIT News",
-      "category": "education",
-      "summary": "How the MIT Global Seed Funds helped Professor Matt Shoulders and his team build international collaborations that continue to shape his research more than a decade later.",
-      "published": "2026-11-12T21:45:00+00:00",
-      "fetched": "2026-11-12T22:55:04.192205+00:00"
-    },
-    {
-      "id": "3551cbe3b3ea6f5e",
-      "title": "Energy, prosperity, emissions, and innovation: A decarbonization progress report",
-      "link": "https://news.mit.edu/2026/energy-prosperity-emissions-innovation-decarbonization-progress-report-1112",
-      "source": "MIT News",
-      "category": "education",
-      "summary": "Eric Toone, CTO of Breakthrough Energy, assessed global decarbonization, and the opportunities and challenges that remain, at MITEI’s annual research conference.",
-      "published": "2026-11-12T21:30:00+00:00",
-      "fetched": "2026-11-12T22:55:04.192242+00:00"
     }
   ]
 }

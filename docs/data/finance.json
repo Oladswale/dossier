@@ -1,8 +1,338 @@
 {
   "category": "finance",
-  "updated": "2026-12-22T04:31:02.666698+00:00",
+  "updated": "2026-12-22T13:01:33.141287+00:00",
   "count": 150,
   "items": [
+    {
+      "id": "58f830cf620bde1e",
+      "title": "Nigeria’s fintechs are ignoring the fraudster inside their existing databases",
+      "link": "https://techcabal.com/2026/12/22/nigeria-fintech-fraud-risks/",
+      "source": "TechCabal",
+      "category": "finance",
+      "summary": "Nigeria’s fintechs have invested heavily in customer verification, but a major fraud vulnerability remains: suspicious identities and hidden account connections buried in databases built under older KYC standards.",
+      "published": "2026-12-22T12:46:21+00:00",
+      "fetched": "2026-12-22T13:01:33.140832+00:00"
+    },
+    {
+      "id": "35f1f12b5a3b525d",
+      "title": "Why four trading days could put 8,500 in play for the S&P 500 by mid-2027",
+      "link": "https://www.marketwatch.com/story/why-four-trading-days-could-put-8-500-in-play-for-the-s-p-500-by-mid-2027-bef6274c?mod=mw_rss_topstories",
+      "source": "MarketWatch Top Stories",
+      "category": "finance",
+      "summary": "Fundstrat’s Tom Lee found a rare pattern in the December rebound. Plus, Anthropic’s short stay in the $2 trillion club and 13 stocks a value investor likes for the AI buildout.",
+      "published": "2026-12-22T12:37:00+00:00",
+      "fetched": "2026-12-22T13:01:32.417186+00:00"
+    },
+    {
+      "id": "fc9f4a37b1fbc102",
+      "title": "Medicare Advantage’s biggest winner in 2026? Humana’s stock.",
+      "link": "https://www.marketwatch.com/story/medicare-advantages-biggest-winner-in-2026-humanas-stock-930c862f?mod=mw_rss_topstories",
+      "source": "MarketWatch Top Stories",
+      "category": "finance",
+      "summary": "The health insurer’s stock has soared 72% so far this year. Will next year be another banner year?",
+      "published": "2026-12-22T12:31:00+00:00",
+      "fetched": "2026-12-22T13:01:32.417234+00:00"
+    },
+    {
+      "id": "aaa0a26b84b15816",
+      "title": "KCB completes acquisition of minority stake in Pesapal to expand digital payments",
+      "link": "https://nairametrics.com/2026/12/22/kcb-completes-acquisition-of-minority-stake-in-pesapal-to-expand-digital-payments/",
+      "source": "Nairametrics",
+      "category": "finance",
+      "summary": "Kenya Commercial Bank Group has completed the acquisition of a minority stake in Kenyan-founded payments company Pesapal Limited to expand its digital payments operations and develop new financial solutions for businesses across Africa. The post KCB completes acquisition of minority stake in Pesapal to expand digital payments appeared first on Nairametrics .",
+      "published": "2026-12-22T12:17:56+00:00",
+      "fetched": "2026-12-22T13:01:32.908190+00:00"
+    },
+    {
+      "id": "606770da7b5884ce",
+      "title": "Investors are bullish on AI returns — even as 73% think spending peaks in two years",
+      "link": "https://www.marketwatch.com/story/investors-are-bullish-on-artificial-intelligence-returns-even-as-73-think-spending-peaks-in-two-years-f6be1957?mod=mw_rss_topstories",
+      "source": "MarketWatch Top Stories",
+      "category": "finance",
+      "summary": "A Barclays survey of about 300 investors found that 73% of respondents see the artificial-intelligence capital expenditure boom peaking by 2028.",
+      "published": "2026-12-22T12:10:00+00:00",
+      "fetched": "2026-12-22T13:01:32.417270+00:00"
+    },
+    {
+      "id": "3eaab68533e179d0",
+      "title": "Nigerian equities midday trading: Aradel, Guinness attract buyers as six stocks struggle",
+      "link": "https://nairametrics.com/2026/12/22/nigerian-equities-midday-trading-aradel-guinness-attract-buyers-as-six-stocks-struggle/",
+      "source": "Nairametrics",
+      "category": "finance",
+      "summary": "Aradel Holdings and Guinness Nigeria attracted buy orders during midday trading on the Nigerian Exchange on Tuesday, December 22, 2026, after struggling to find buyers in previous trading sessions. The post Nigerian equities midday trading: Aradel, Guinness attract buyers as six stocks struggle appeared first on Nairametrics .",
+      "published": "2026-12-22T12:08:38+00:00",
+      "fetched": "2026-12-22T13:01:32.908244+00:00"
+    },
+    {
+      "id": "b0e7d7802cf17d96",
+      "title": "Nigeria’s business activity expands for seventh consecutive month as PMI rises to 54.6",
+      "link": "https://nairametrics.com/2026/12/22/nigerias-business-activity-expands-for-seventh-consecutive-month-as-pmi-rises-to-54-6/",
+      "source": "Nairametrics",
+      "category": "finance",
+      "summary": "Nigeria’s private sector activity expanded for the seventh consecutive month in December 2026, as the Central Bank of Nigeria’s (CBN) Composite Purchasing Managers’ Index (PMI) rose to 54.6 points from 54.3 points in November. The post Nigeria’s business activity expands for seventh consecutive month as PMI rises to 54.6 appeared first on Nairametrics .",
+      "published": "2026-12-22T11:57:29+00:00",
+      "fetched": "2026-12-22T13:01:32.908301+00:00"
+    },
+    {
+      "id": "28f1df4c334da17d",
+      "title": "Why history suggests the S&P 500 can reach 8,500 by May, according to Tom Lee",
+      "link": "https://www.marketwatch.com/story/why-history-suggests-the-s-p-500-can-reach-8-500-by-may-according-to-tom-lee-8bc9ed12?mod=mw_rss_topstories",
+      "source": "MarketWatch Top Stories",
+      "category": "finance",
+      "summary": "A record high may come in 2027, but investors should not try and time the market.",
+      "published": "2026-12-22T11:57:00+00:00",
+      "fetched": "2026-12-22T13:01:32.417297+00:00"
+    },
+    {
+      "id": "5caf4ece937954ed",
+      "title": "The tech stories we wished we wrote in 2026",
+      "link": "https://techcabal.com/2026/12/22/tc-jealousy-list-2026/",
+      "source": "TechCabal",
+      "category": "finance",
+      "summary": "For this year’s Jealousy List, we asked our reporters, writers and editors to share the pieces they wish they had written, produced or been part of making.",
+      "published": "2026-12-22T11:22:55+00:00",
+      "fetched": "2026-12-22T13:01:33.140873+00:00"
+    },
+    {
+      "id": "ddd3557bd610c3ed",
+      "title": "Ètò: Honeywell Flour Mills clears trucks fastest among dry-bulk terminals in November",
+      "link": "https://nairametrics.com/2026/12/22/eto-honeywell-flour-mills-clears-trucks-fastest-among-dry-bulk-terminals-in-november/",
+      "source": "Nairametrics",
+      "category": "finance",
+      "summary": "Honeywell Flour Mills recorded the fastest truck turnaround time among dry-bulk terminals at Apapa and Tin Can Island ports covered by the Ètò Electronic Call-Up System in November 2026, averaging 17 hours. The post Ètò: Honeywell Flour Mills clears trucks fastest among dry-bulk terminals in November appeared first on Nairametrics .",
+      "published": "2026-12-22T11:03:41+00:00",
+      "fetched": "2026-12-22T13:01:32.908351+00:00"
+    },
+    {
+      "id": "6e5516a3cec1f50c",
+      "title": "Nvidia and ASML’s stocks fall after Congress passes the Match Act. Why Beijing may hold its fire.",
+      "link": "https://www.marketwatch.com/story/nvidia-and-asml-stock-fall-after-congress-passes-the-match-act-why-beijing-may-hold-its-fire-e17ea024?mod=mw_rss_topstories",
+      "source": "MarketWatch Top Stories",
+      "category": "finance",
+      "summary": "Semiconductor stocks are slumping Tuesday in premarket trade in the wake of the House following the Senate in passing export-restriction laws, though analysts say China may wait before retaliating.",
+      "published": "2026-12-22T10:57:00+00:00",
+      "fetched": "2026-12-22T13:01:32.417331+00:00"
+    },
+    {
+      "id": "66542dbbf9824dcd",
+      "title": "CIS invests Sanwo-Olu as Fellow, governor pledges support for capital market growth",
+      "link": "https://nairametrics.com/2026/12/22/cis-invests-sanwo-olu-as-fellow-governor-pledges-support-for-capital-market-growth/",
+      "source": "Nairametrics",
+      "category": "finance",
+      "summary": "The Chartered Institute of Stockbrokers (CIS) has invested Lagos State Governor, Babajide Sanwo-Olu, as a Fellow of the Institute, with the governor pledging stronger collaboration to deepen Nigeria’s capital market. The post CIS invests Sanwo-Olu as Fellow, governor pledges support for capital market growth appeared first on Nairametrics .",
+      "published": "2026-12-22T10:51:27+00:00",
+      "fetched": "2026-12-22T13:01:32.908400+00:00"
+    },
+    {
+      "id": "77e3bac6e4bd063e",
+      "title": "Goldman’s economics team got more right than wrong — except the part that mattered most to your wallet",
+      "link": "https://www.marketwatch.com/story/goldmans-economics-team-got-more-right-than-wrong-except-the-part-that-mattered-most-to-your-wallet-026dc1c2?mod=mw_rss_topstories",
+      "source": "MarketWatch Top Stories",
+      "category": "finance",
+      "summary": "In a year of surprises, Goldman Sachs economists was good at predicting how the economy would evolve — with one notable miss.",
+      "published": "2026-12-22T10:18:00+00:00",
+      "fetched": "2026-12-22T13:01:32.417364+00:00"
+    },
+    {
+      "id": "17a825888eb6ea41",
+      "title": "My friend of 35 years is obsessed with other people’s mortgages and house values. Is it time to end the friendship?",
+      "link": "https://www.marketwatch.com/story/my-friend-of-35-years-is-obsessed-with-other-peoples-mortgages-and-house-values-is-it-time-to-end-the-friendship-403157cf?mod=mw_rss_topstories",
+      "source": "MarketWatch Top Stories",
+      "category": "finance",
+      "summary": "“We’re both married, and over the decades we’ve raised children.”",
+      "published": "2026-12-22T10:15:00+00:00",
+      "fetched": "2026-12-22T13:01:32.417392+00:00"
+    },
+    {
+      "id": "bfd600487e69e721",
+      "title": "Why Citi says stocks have room to breathe right now, yet are missing a crucial spark",
+      "link": "https://www.marketwatch.com/story/why-citi-says-stocks-have-room-to-breathe-right-now-yet-are-missing-a-crucial-spark-9c095461?mod=mw_rss_topstories",
+      "source": "MarketWatch Top Stories",
+      "category": "finance",
+      "summary": "Earnings revisions have slowed markedly in the last quarter of 2026, removing some of the impetus behind stocks. Good fourth-quarter numbers hitting the tape in January could fuel further gains.",
+      "published": "2026-12-22T10:13:00+00:00",
+      "fetched": "2026-12-22T13:01:32.417423+00:00"
+    },
+    {
+      "id": "1f58d92bb8639764",
+      "title": "The $537 million personal real-estate portfolio of Mark Zuckerberg and Priscilla Chan",
+      "link": "https://www.marketwatch.com/story/the-537-million-personal-real-estate-portfolio-of-mark-zuckerberg-and-priscilla-chan-490bd6ee?mod=mw_rss_topstories",
+      "source": "MarketWatch Top Stories",
+      "category": "finance",
+      "summary": "Mark Zuckerberg and his wife, Priscilla Chan, have officially become a family of six—and their newborn son will have no shortage of extraordinary places to call home.",
+      "published": "2026-12-22T10:05:00+00:00",
+      "fetched": "2026-12-22T13:01:32.417453+00:00"
+    },
+    {
+      "id": "9e2d74397b11965a",
+      "title": "Why local AI tools must earn the trust of newsrooms",
+      "link": "https://techcabal.com/2026/12/22/nigerian-newsrooms-need-reliable-ai-tools/",
+      "source": "TechCabal",
+      "category": "finance",
+      "summary": "Tested by journalists across Nigeria, local AI tools show uneven results and system hiccups. For widespread newsroom adoption ahead of the 2027 elections, developers must prove rigorous reliability, transparency, and linguistic accuracy.",
+      "published": "2026-12-22T10:00:00+00:00",
+      "fetched": "2026-12-22T13:01:33.140907+00:00"
+    },
+    {
+      "id": "6554ff90ccae3c0d",
+      "title": "‘Million Dollar Listing’ star Josh Flagg’s real estate empire grows with a $17.2 million NYC purchase",
+      "link": "https://www.marketwatch.com/story/million-dollar-listing-star-josh-flaggs-real-estate-empire-grows-with-a-17-2-million-nyc-purchase-82f36c33?mod=mw_rss_topstories",
+      "source": "MarketWatch Top Stories",
+      "category": "finance",
+      "summary": "Josh Flagg has expanded his impressive real estate portfolio with the $17.2 million purchase of three buildings on New York City’s prestigious Upper East Side.",
+      "published": "2026-12-22T09:58:00+00:00",
+      "fetched": "2026-12-22T13:01:32.417487+00:00"
+    },
+    {
+      "id": "ade5e39802d0d452",
+      "title": "Midea Delivers on WIN 9JA WIN Promise, Presents Chery Tiggo 2 Pro to Grand Prize Winner in Abuja",
+      "link": "https://nairametrics.com/2026/12/22/midea-delivers-on-win-9ja-win-promise-presents-chery-tiggo-2-pro-to-grand-prize-winner-in-abuja/",
+      "source": "Nairametrics",
+      "category": "finance",
+      "summary": "Midea has fulfilled the headline promise of its nationwide WIN 9JA WIN promotion by presenting a Chery Tiggo 2 Pro to the campaign s grand-prize winner at an official ceremony in Abuja. The presentation marked a major milestone in a campaign created to reward Nigerian consumers, strengthen retail engagement and make every qualifying purchase more valuable.Launched [ ] The post Midea Delivers on WIN 9JA WIN Promise, Presents Chery Tiggo 2 Pro to Grand Prize Winner in Abuja appeared first on Nairametrics .",
+      "published": "2026-12-22T09:52:30+00:00",
+      "fetched": "2026-12-22T13:01:32.908458+00:00"
+    },
+    {
+      "id": "fe4ddb63691501e9",
+      "title": "Analysts say falling inflation is good for these stocks",
+      "link": "https://nairametrics.com/2026/12/22/analysts-say-falling-inflation-is-good-for-these-stocks/",
+      "source": "Nairametrics",
+      "category": "finance",
+      "summary": "Analysts who spoke to Nairametrics say Nigeria’s falling inflation rate is generally positive for stocks, but warned that the benefits will not be evenly spread across companies and sectors. The post Analysts say falling inflation is good for these stocks appeared first on Nairametrics .",
+      "published": "2026-12-22T08:27:33+00:00",
+      "fetched": "2026-12-22T13:01:32.908501+00:00"
+    },
+    {
+      "id": "b3693398ba1c2dff",
+      "title": "From Personal Loss to Community Impact: Great George Otosin’s Work Through Daily Life Savers and MAHA Today",
+      "link": "https://nairametrics.com/2026/12/22/from-personal-loss-to-community-impact-great-george-otosins-work-through-daily-life-savers-and-maha-today/",
+      "source": "Nairametrics",
+      "category": "finance",
+      "summary": "For Great George Otosin, the decision to pursue community health advocacy was shaped by a deeply personal experience. The death of his father in 2006, after years of illness that placed considerable financial pressure on the family, left him with a lasting awareness of the difficulties faced by households with limited resources and access to [ ] The post From Personal Loss to Community Impact: Great George Otosin’s Work Through Daily Life Savers and MAHA Today appeared first on Nairametrics .",
+      "published": "2026-12-22T08:14:34+00:00",
+      "fetched": "2026-12-22T13:01:32.908565+00:00"
+    },
+    {
+      "id": "1d5c237682fc8612",
+      "title": "Nollywood: Portfolio based film financing to gain traction in 2027 – Uche Okocha",
+      "link": "https://nairametrics.com/2026/12/22/nollywood-portfolio-based-film-financing-to-gain-traction-in-2027-uche-okocha/",
+      "source": "Nairametrics",
+      "category": "finance",
+      "summary": "Dedicated film funds, equity investments and portfolio-based financing are expected to gain traction in Nigeria’s film industry in 2027, as production companies explore funding structures that can spread investment risks and attract more capital into filmmaking. The post Nollywood: Portfolio based film financing to gain traction in 2027 – Uche Okocha appeared first on Nairametrics .",
+      "published": "2026-12-22T08:08:15+00:00",
+      "fetched": "2026-12-22T13:01:32.908617+00:00"
+    },
+    {
+      "id": "70e3cd62afbd2612",
+      "title": "Why Nigerian receiving banks are blind to active scams today",
+      "link": "https://techcabal.com/2026/12/22/fixing-nigeria-real-time-banking-fraud/",
+      "source": "TechCabal",
+      "category": "finance",
+      "summary": "While Nigerian fintechs can spot social engineering fraud in real-time, only receiving banks have the legal authority to freeze funds. This structural disconnect leaves institutions vulnerable and demands a shared interbank risk metadata framework.",
+      "published": "2026-12-22T08:00:00+00:00",
+      "fetched": "2026-12-22T13:01:33.140938+00:00"
+    },
+    {
+      "id": "f15a5191e9c927b6",
+      "title": "NUC denies directing universities to embark on seven-week break ahead of 2027 elections",
+      "link": "https://nairametrics.com/2026/12/22/nuc-denies-directing-universities-to-embark-on-seven-week-break-ahead-of-2027-elections/",
+      "source": "Nairametrics",
+      "category": "finance",
+      "summary": "The National Universities Commission (NUC) has denied directing Nigerian universities to embark on a seven-week break ahead of the 2027 General Elections, dismissing reports circulating on social media as false. The post NUC denies directing universities to embark on seven-week break ahead of 2027 elections appeared first on Nairametrics .",
+      "published": "2026-12-22T07:55:49+00:00",
+      "fetched": "2026-12-22T13:01:32.908659+00:00"
+    },
+    {
+      "id": "d0897f0b64e659f8",
+      "title": "FCCPC Cautions Organisers Over Lagos Concert ‘Rip Off’",
+      "link": "https://nairametrics.com/2026/12/22/fccpc-cautions-organisers-over-lagos-concert-rip-off/",
+      "source": "Nairametrics",
+      "category": "finance",
+      "summary": "As the Yuletide celebrations kick off across the country, the Federal Competition and Consumer Protection Commission (FCCPC) has urged show promoters and service providers in the entertainment industry to respect the rights of consumers. The Commission’s statement is coming on the trail of public outrage over a “shabby treatment” reportedly meted out to fun-seekers who [ ] The post FCCPC Cautions Organisers Over Lagos Concert ‘Rip Off’ appeared first on Nairametrics .",
+      "published": "2026-12-22T07:53:42+00:00",
+      "fetched": "2026-12-22T13:01:32.908719+00:00"
+    },
+    {
+      "id": "aa7b62355ffa7039",
+      "title": "Mabel Adeteye Brings Generations of Leadership Experience Together at MAA Insight Room Live",
+      "link": "https://nairametrics.com/2026/12/22/mabel-adeteye-brings-generations-of-leadership-experience-together-at-maa-insight-room-live/",
+      "source": "Nairametrics",
+      "category": "finance",
+      "summary": "For Mabel Adeteye, leadership has increasingly become an opportunity to make the knowledge, relationships and experiences accumulated throughout her career accessible to others.This commitment was evident at the inaugural physical edition of MAA Insight Room, where the accomplished communications executive brought together two distinguished female leaders, Dr. Ini Abimbola and Dr. Oluwasoromidayo George, for an [ ] The post Mabel Adeteye Brings Generations of Leadership Experience Together at MAA Insight Room Live appeared first on Nairametrics .",
+      "published": "2026-12-22T07:52:54+00:00",
+      "fetched": "2026-12-22T13:01:32.908773+00:00"
+    },
+    {
+      "id": "7456144caca4ffc5",
+      "title": "Oyo State seeks N200 billion, offers investors up to 19% annually",
+      "link": "https://nairametrics.com/2026/12/22/oyo-state-seeks-n200-billion-offers-investors-up-to-19-annually/",
+      "source": "Nairametrics",
+      "category": "finance",
+      "summary": "The Oyo State Government has opened a N200 billion bond offer, giving investors an opportunity to earn between 18.50% and 19% annually, subject to final pricing. The post Oyo State seeks N200 billion, offers investors up to 19% annually appeared first on Nairametrics .",
+      "published": "2026-12-22T07:46:43+00:00",
+      "fetched": "2026-12-22T13:01:32.908810+00:00"
+    },
+    {
+      "id": "a8369c1eaa0315d4",
+      "title": "Benue reduces domestic debt by N74.3 billion, proposes N720.3 billion 2027 budget",
+      "link": "https://nairametrics.com/2026/12/22/benue-reduces-domestic-debt-by-n74-3-billion-proposes-n720-3-billion-2027-budget/",
+      "source": "Nairametrics",
+      "category": "finance",
+      "summary": "Benue State Governor, Hyacinth Alia, says his administration has reduced the state government’s domestic loan obligations by N74.3 billion, from N187.2 billion inherited in 2023 to N112.9 billion. The post Benue reduces domestic debt by N74.3 billion, proposes N720.3 billion 2027 budget appeared first on Nairametrics .",
+      "published": "2026-12-22T07:38:20+00:00",
+      "fetched": "2026-12-22T13:01:32.908855+00:00"
+    },
+    {
+      "id": "4543411e22f644f8",
+      "title": "MTN, Airtel secure additional spectrum as NCC targets improved network quality",
+      "link": "https://nairametrics.com/2026/12/22/mtn-airtel-secure-additional-spectrum-as-ncc-targets-improved-network-quality/",
+      "source": "Nairametrics",
+      "category": "finance",
+      "summary": "The Nigerian Communications Commission (NCC) has granted provisional approval for MTN Nigeria and Airtel Nigeria to acquire additional spectrum rights, a move expected to expand their network capacity, ease congestion and improve telecommunications service quality across the country. Under the proposed transactions, MTN Nigeria will acquire spectrum rights held by Mafab Communications Limited for the [ ] The post MTN, Airtel secure additional spectrum as NCC targets improved network quality appeared first on Nairametrics .",
+      "published": "2026-12-22T07:31:39+00:00",
+      "fetched": "2026-12-22T13:01:32.908906+00:00"
+    },
+    {
+      "id": "f7700430169bd883",
+      "title": "Banks’ lending to private sector rises to N86.61 trillion as credit grows 16%",
+      "link": "https://nairametrics.com/2026/12/22/banks-lending-to-private-sector-rises-to-n86-61-trillion-as-credit-grows-16/",
+      "source": "Nairametrics",
+      "category": "finance",
+      "summary": "Credit to Nigeria’s private sector rose to N86.61 trillion in November 2026, representing a 16% increase from N74.63 trillion recorded in the corresponding period of 2025. The post Banks’ lending to private sector rises to N86.61 trillion as credit grows 16% appeared first on Nairametrics .",
+      "published": "2026-12-22T07:18:29+00:00",
+      "fetched": "2026-12-22T13:01:32.908952+00:00"
+    },
+    {
+      "id": "f0188ee9c3282809",
+      "title": "Naira weakens to N1,399.50/$, sheds 1.27% in December",
+      "link": "https://nairametrics.com/2026/12/22/naira-weakens-to-n1399-50-sheds-1-27-in-december/",
+      "source": "Nairametrics",
+      "category": "finance",
+      "summary": "The naira weakened to N1,399.50/$ against the US dollar at the Nigerian Foreign Exchange Market (NFEM) on Monday, December 21, 2026, extending its losses in December. The post Naira weakens to N1,399.50/$, sheds 1.27% in December appeared first on Nairametrics .",
+      "published": "2026-12-22T06:54:34+00:00",
+      "fetched": "2026-12-22T13:01:32.908993+00:00"
+    },
+    {
+      "id": "482a51fc39a6787a",
+      "title": "Access Bank appoints Abraham Aziegbe Executive Director, Global Operations",
+      "link": "https://nairametrics.com/2026/12/22/access-bank-appoints-abraham-aziegbe-executive-director-global-operations/",
+      "source": "Nairametrics",
+      "category": "finance",
+      "summary": "Access Bank Plc has appointed Abraham Ehijator Aziegbe as Executive Director, Global Operations, expanding the bank’s executive leadership team as it moves to strengthen operations and customer experience across its markets. The post Access Bank appoints Abraham Aziegbe Executive Director, Global Operations appeared first on Nairametrics .",
+      "published": "2026-12-22T06:32:11+00:00",
+      "fetched": "2026-12-22T13:01:32.909039+00:00"
+    },
+    {
+      "id": "214ece68aff40bb7",
+      "title": "PenCom disburses N2.8 billion enhanced pensions to 14,883 retired police officers",
+      "link": "https://nairametrics.com/2026/12/22/pencom-disburses-n2-8-billion-enhanced-pensions-to-14883-retired-police-officers/",
+      "source": "Nairametrics",
+      "category": "finance",
+      "summary": "The National Pension Commission (PenCom) has announced that 14,883 verified retired personnel of the Nigeria Police Force under the Contributory Pension Scheme (CPS) had received a combined N2.8 billion in enhanced pensions as of Friday, 18 December 2026, three days ahead of the 21 December commencement date announced by the Commission. The post PenCom disburses N2.8 billion enhanced pensions to 14,883 retired police officers appeared first on Nairametrics .",
+      "published": "2026-12-22T04:55:25+00:00",
+      "fetched": "2026-12-22T13:01:32.909084+00:00"
+    },
     {
       "id": "79594a2b5307dafa",
       "title": "The price of risk: Insurers' 2027 outlook amid hurricanes, war and El Niño",
@@ -1172,336 +1502,6 @@
       "summary": "Artificial intelligence helped us hammer out accommodations, transportation, activities, tours and restaurants",
       "published": "2026-12-18T18:14:00+00:00",
       "fetched": "2026-12-18T21:20:46.693555+00:00"
-    },
-    {
-      "id": "00edba63561e044f",
-      "title": "Why the classic 60/40 portfolio is still doing its job, even when the market gets messy",
-      "link": "https://www.marketwatch.com/story/why-the-classic-60-40-portfolio-is-still-doing-its-job-even-when-the-market-gets-messy-56fd1517?mod=mw_rss_topstories",
-      "source": "MarketWatch Top Stories",
-      "category": "finance",
-      "summary": "Bonds have shined since the stock market has tumbled from its early October high",
-      "published": "2026-12-18T17:51:00+00:00",
-      "fetched": "2026-12-18T21:20:46.693589+00:00"
-    },
-    {
-      "id": "6c960a8e2a40a383",
-      "title": "Here’s the setup for tech stocks to rally through the end of the year",
-      "link": "https://www.marketwatch.com/story/heres-the-setup-for-tech-stocks-to-rally-through-the-end-of-the-year-910e2cf6?mod=mw_rss_topstories",
-      "source": "MarketWatch Top Stories",
-      "category": "finance",
-      "summary": "Also in Weekend Reads: IRA rules, tumbling bitcoin and gold, and advice from the Moneyist.",
-      "published": "2026-12-18T17:44:00+00:00",
-      "fetched": "2026-12-18T21:20:46.693614+00:00"
-    },
-    {
-      "id": "3fac5e8ae06296a3",
-      "title": "LASERC issues eight licences for electricity generation, distribution in Lagos",
-      "link": "https://nairametrics.com/2026/12/18/laserc-issues-eight-licences-for-electricity-generation-distribution-in-lagos/",
-      "source": "Nairametrics",
-      "category": "finance",
-      "summary": "The Lagos State Electricity Regulatory Commission (LASERC) has issued eight licences to companies for electricity generation and distribution activities in Lagos State. The post LASERC issues eight licences for electricity generation, distribution in Lagos appeared first on Nairametrics .",
-      "published": "2026-12-18T17:43:20+00:00",
-      "fetched": "2026-12-18T21:20:47.493478+00:00"
-    },
-    {
-      "id": "6f069a60ea5d5443",
-      "title": "‘Avengers: Doomsday’ records N169 million in advance screenings, sets West African box office record",
-      "link": "https://nairametrics.com/2026/12/18/avengers-doomsday-records-n169-million-in-advance-screenings-sets-west-african-box-office-record/",
-      "source": "Nairametrics",
-      "category": "finance",
-      "summary": "Marvel’s latest Avengers instalment has generated N169 million from advance screenings, attracting 20,241 cinema admissions before its official opening, according to its West African distributor, FilmOne Entertainment. The post ‘Avengers: Doomsday’ records N169 million in advance screenings, sets West African box office record appeared first on Nairametrics .",
-      "published": "2026-12-18T17:27:42+00:00",
-      "fetched": "2026-12-18T21:20:47.493535+00:00"
-    },
-    {
-      "id": "021a77f792ac1294",
-      "title": "Prediction market odds of Lutnick leaving Commerce fall after Senate hearing",
-      "link": "https://www.cnbc.com/2026/12/18/howard-lutnick-kalshi-odds-senate-hearing.html",
-      "source": "CNBC Finance",
-      "category": "finance",
-      "summary": "Lawmakers questioned Commerce Secretary Howard Lutnick over U.S. chip export controls. President Donald Trump said Lutnick defended himself well.",
-      "published": "2026-12-18T17:09:50+00:00",
-      "fetched": "2026-12-18T21:20:46.947296+00:00"
-    },
-    {
-      "id": "7a2eedd616841c20",
-      "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
-      "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
-      "source": "MarketWatch Top Stories",
-      "category": "finance",
-      "summary": "“I’m referring to banks and other institutions being cyber attacked, not me being scammed personally.”",
-      "published": "2026-12-18T16:56:00+00:00",
-      "fetched": "2026-12-18T16:58:32.003537+00:00"
-    },
-    {
-      "id": "84a8a513285153d3",
-      "title": "SpaceX is taking another shot at an elusive move that could unlock rocketry’s biggest prize",
-      "link": "https://www.marketwatch.com/story/spacex-is-taking-another-shot-at-an-elusive-move-that-could-unlock-rocketrys-biggest-prize-8b077c8e?mod=mw_rss_topstories",
-      "source": "MarketWatch Top Stories",
-      "category": "finance",
-      "summary": "The mission’s success is key to a multitrillion-dollar valuation of the company, analyst says.",
-      "published": "2026-12-18T16:52:00+00:00",
-      "fetched": "2026-12-18T16:58:32.003567+00:00"
-    },
-    {
-      "id": "ab722842489947f1",
-      "title": "This app gives strangers a veto over your impulse buys. More than 1 million users have signed up.",
-      "link": "https://www.marketwatch.com/story/this-app-gives-strangers-a-veto-over-your-impulse-buys-more-than-1-million-users-have-signed-up-ae254ebe?mod=mw_rss_topstories",
-      "source": "MarketWatch Top Stories",
-      "category": "finance",
-      "summary": "A new breed of apps in China is helping consumers resist the temptation to spend money, whether on a pair of pants or a takeout coffee. Now they’re working out how to make money doing it.",
-      "published": "2026-12-18T16:38:00+00:00",
-      "fetched": "2026-12-18T16:58:32.003596+00:00"
-    },
-    {
-      "id": "8ce40cc912ef341c",
-      "title": "My late mother promised me her $20,000 jewelry collection 10 years ago. Now my sister wants proof it’s mine.",
-      "link": "https://www.marketwatch.com/story/my-mother-left-me-her-jewelry-10-years-ago-my-sister-now-wants-proof-its-mine-how-can-i-fight-back-b8d83d04?mod=mw_rss_topstories",
-      "source": "MarketWatch Top Stories",
-      "category": "finance",
-      "summary": "‘I left the jewelry box at my father’s house for personal reasons’",
-      "published": "2026-12-18T16:03:00+00:00",
-      "fetched": "2026-12-18T16:58:32.003615+00:00"
-    },
-    {
-      "id": "f0af18ed99bb6d38",
-      "title": "These listed companies doubled their profit in 9M 2026",
-      "link": "https://nairametrics.com/2026/12/18/these-listed-companies-doubled-their-profit-in-9m-2026/",
-      "source": "Nairametrics",
-      "category": "finance",
-      "summary": "Nine listed companies recorded more than double their profit after tax (PAT) in the nine months ended September 2026, which shows significant improvements in their earnings performance across the agriculture, conglomerate, insurance, and oil and gas sectors. The post These listed companies doubled their profit in 9M 2026 appeared first on Nairametrics .",
-      "published": "2026-12-18T15:55:10+00:00",
-      "fetched": "2026-12-18T16:58:32.485566+00:00"
-    },
-    {
-      "id": "0b840b8a0d84d3bb",
-      "title": "Why Micron’s stock is sliding after earnings — and weighing down the broader AI trade",
-      "link": "https://www.marketwatch.com/story/why-microns-stock-is-dropping-after-earnings-and-weighing-down-the-broader-ai-trade-02995046?mod=mw_rss_topstories",
-      "source": "MarketWatch Top Stories",
-      "category": "finance",
-      "summary": "Micron’s earnings report failed to quell Wall Street’s fears that the memory boom is peaking.",
-      "published": "2026-12-18T15:51:00+00:00",
-      "fetched": "2026-12-18T16:58:32.003633+00:00"
-    },
-    {
-      "id": "577404edb309459c",
-      "title": "‘I’m so stressed’: My wife wants to buy a $450,000 home, but we have three children and only $80,000 in cash. Who’s right?",
-      "link": "https://www.marketwatch.com/story/im-so-stressed-my-wife-wants-to-buy-a-450-000-home-but-we-have-three-children-and-only-80-000-in-cash-whos-right-1efa0ef6?mod=mw_rss_topstories",
-      "source": "MarketWatch Top Stories",
-      "category": "finance",
-      "summary": "“She makes $40,000 a year, and I make close to $150,000.”",
-      "published": "2026-12-18T15:18:00+00:00",
-      "fetched": "2026-12-18T16:58:32.003652+00:00"
-    },
-    {
-      "id": "bd9315c9d8f18621",
-      "title": "The Fed is rethinking how it signals interest rates. What could replace the ‘dot plot’?",
-      "link": "https://www.cnbc.com/2026/12/18/fed-dot-plot-interest-rate-projections-2027.html",
-      "source": "CNBC Finance",
-      "category": "finance",
-      "summary": "The central bank's famous \"dot plot\" faces an uncertain future.",
-      "published": "2026-12-18T15:02:49+00:00",
-      "fetched": "2026-12-18T16:58:32.136917+00:00"
-    },
-    {
-      "id": "9933f512fb252353",
-      "title": "If I retire right before Christmas at age 75, do I have to take my RMD immediately?",
-      "link": "https://www.marketwatch.com/story/if-i-retire-right-before-christmas-at-age-75-do-i-have-to-take-my-rmd-immediately-6cc70d07?mod=mw_rss_topstories",
-      "source": "MarketWatch Top Stories",
-      "category": "finance",
-      "summary": "“I’ve enjoyed not having to take required minimum distributions while still working.”",
-      "published": "2026-12-18T15:00:00+00:00",
-      "fetched": "2026-12-18T16:58:32.003682+00:00"
-    },
-    {
-      "id": "e666db0036b475a9",
-      "title": "New York Fed President Williams says AI-driven inflation likely will require higher interest rates",
-      "link": "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html",
-      "source": "CNBC Finance",
-      "category": "finance",
-      "summary": "Williams told CNBC in a live interview that AI is creating demand in the economy that is driving up prices.",
-      "published": "2026-12-18T14:48:16+00:00",
-      "fetched": "2026-12-18T16:58:32.136939+00:00"
-    },
-    {
-      "id": "ff3dc4b5e402a0eb",
-      "title": "Why Lagos needs a Detty December City",
-      "link": "https://nairametrics.com/2026/12/18/why-lagos-needs-a-detty-december-city/",
-      "source": "Nairametrics",
-      "category": "finance",
-      "summary": "It was 11 a.m. on Admiralty Way in Lekki, and I was on what should have been a relatively short drive to Ikoyi for a meeting. On a regular day, the journey would take about 15 minutes.",
-      "published": "2026-12-18T14:36:10+00:00",
-      "fetched": "2026-12-18T16:58:32.485607+00:00"
-    },
-    {
-      "id": "90ec7925f0b6eb0f",
-      "title": "Micron’s days of blowout earnings forecasts may be in the past",
-      "link": "https://www.marketwatch.com/story/microns-days-of-blowout-earnings-forecasts-may-be-in-the-past-and-its-stock-is-feeling-the-pressure-b0bd523f?mod=mw_rss_topstories",
-      "source": "MarketWatch Top Stories",
-      "category": "finance",
-      "summary": "Micron’s outlook topped expectations by a narrow margin on Thursday, and this chart shows how the element of surprise has faded for the memory-chip-giant.",
-      "published": "2026-12-18T14:32:00+00:00",
-      "fetched": "2026-12-18T16:58:32.003702+00:00"
-    },
-    {
-      "id": "5b3f4ec148d28e97",
-      "title": "Why Kenya’s Uber drivers are chasing cash over card payments",
-      "link": "https://techcabal.com/2026/12/18/uber-cash-and-card-ride-kenya/",
-      "source": "TechCabal",
-      "category": "finance",
-      "summary": "For card trips, Uber collects the fare, deducts its commission, and uses any remaining earnings to recover outstanding fees.",
-      "published": "2026-12-18T14:27:41+00:00",
-      "fetched": "2026-12-18T16:58:32.630087+00:00"
-    },
-    {
-      "id": "3a1a08f97375fc76",
-      "title": "How Jobs, Productivity and Inflation Affect Markets",
-      "link": "https://nairametrics.com/2026/12/18/how-jobs-productivity-and-inflation-affect-markets/",
-      "source": "Nairametrics",
-      "category": "finance",
-      "summary": "Market movements can occur in a matter of seconds with economic reports; however, it is hard for an indicator to represent all the information about the economy. The relationship between employment, productivity, and inflation is important in setting expectations for economic growth, interest rates, and central banks. For instance, a robust job market could mean [ ] The post How Jobs, Productivity and Inflation Affect Markets appeared first on Nairametrics .",
-      "published": "2026-12-18T13:34:19+00:00",
-      "fetched": "2026-12-18T16:58:32.485645+00:00"
-    },
-    {
-      "id": "2a80051da129358e",
-      "title": "Banks attract buyers as eight stocks face selling pressure in NGX midday trading",
-      "link": "https://nairametrics.com/2026/12/18/banks-attract-buyers-as-eight-stocks-face-selling-pressure-in-ngx-midday-trading/",
-      "source": "Nairametrics",
-      "category": "finance",
-      "summary": "Buying interest improved in selected banking stocks during midday trading on the Nigerian Exchange (NGX) on Friday, December 18, 2026, even as eight major companies continued to struggle to find buyers despite being offered at 10% below their opening prices. The post Banks attract buyers as eight stocks face selling pressure in NGX midday trading appeared first on Nairametrics .",
-      "published": "2026-12-18T12:51:01+00:00",
-      "fetched": "2026-12-18T16:58:32.485677+00:00"
-    },
-    {
-      "id": "59369ea0d82fa8f3",
-      "title": "Banks’ net deposits at CBN fall 41% to N2.42 trillion, lowest since September",
-      "link": "https://nairametrics.com/2026/12/18/banks-net-deposits-at-cbn-fall-41-to-n2-42-trillion-lowest-since-september/",
-      "source": "Nairametrics",
-      "category": "finance",
-      "summary": "Banks cut their net deposits with the Central Bank of Nigeria (CBN) under the Standing Deposit Facility (SDF) by approximately N1.70 trillion to N2.42 trillion on Friday, December 18, 2026, representing a 41.3% decline from N4.12 trillion recorded the previous day. The post Banks’ net deposits at CBN fall 41% to N2.42 trillion, lowest since September appeared first on Nairametrics .",
-      "published": "2026-12-18T11:14:29+00:00",
-      "fetched": "2026-12-18T11:40:31.244819+00:00"
-    },
-    {
-      "id": "9a64068609749dc4",
-      "title": "Supreme Court affirms registration of Peter Obi’s NDC, logo",
-      "link": "https://nairametrics.com/2026/12/18/supreme-court-affirms-registration-of-peter-obis-ndc-logo/",
-      "source": "Nairametrics",
-      "category": "finance",
-      "summary": "The Supreme Court of Nigeria has affirmed the registration of the Nigeria Democratic Congress (NDC), whose presidential flag bearer is Mr Peter Obi. The post Supreme Court affirms registration of Peter Obi’s NDC, logo appeared first on Nairametrics .",
-      "published": "2026-12-18T10:37:35+00:00",
-      "fetched": "2026-12-18T11:40:31.244871+00:00"
-    },
-    {
-      "id": "44b1fc68b6b575fb",
-      "title": "Mo Abudu’s ‘Baba Segi’s Wives’ crosses N507 million at box office in two weeks",
-      "link": "https://nairametrics.com/2026/12/18/mo-abudus-baba-segis-wives-crosses-n507-million-at-box-office-in-two-weeks/",
-      "source": "Nairametrics",
-      "category": "finance",
-      "summary": "Nigerian filmmaker and media entrepreneur Mo Abudu’s latest production, The Secret Lives of Baba Segi’s Wives, has grossed N507.17 million at the Nigerian and West African box office within two weeks of its cinema release. The post Mo Abudu’s ‘Baba Segi’s Wives’ crosses N507 million at box office in two weeks appeared first on Nairametrics .",
-      "published": "2026-12-18T10:28:33+00:00",
-      "fetched": "2026-12-18T11:40:31.244924+00:00"
-    },
-    {
-      "id": "4370a55f0c511fc3",
-      "title": "The ‘leading indicator of leading indicators’ is flashing warning signs for profit growth next year",
-      "link": "https://www.marketwatch.com/story/the-leading-indicator-of-leading-indicators-is-flashing-warning-signs-for-profit-growth-next-year-41e945a5?mod=mw_rss_topstories",
-      "source": "MarketWatch Top Stories",
-      "category": "finance",
-      "summary": "The “leading indicator of leading indicators” is flashing a warning sign over profit growth next year, a team of quantitative analysts say.",
-      "published": "2026-12-18T10:16:00+00:00",
-      "fetched": "2026-12-18T11:40:30.887485+00:00"
-    },
-    {
-      "id": "fd8404368dffb8e7",
-      "title": "Africa’s climate-tech boom in 2026 was built on a handful of big deals",
-      "link": "https://techcabal.com/2026/12/18/a-handful-of-deals-drove-climatetech-boom/",
-      "source": "TechCabal",
-      "category": "finance",
-      "summary": "Climatetech’s rise above fintech marks a turning point for African startup funding. But with Spiro accounting for a significant share of the money, the bigger question is whether the sector’s funding boom can produce sustainable businesses.",
-      "published": "2026-12-18T10:15:35+00:00",
-      "fetched": "2026-12-18T11:40:31.483927+00:00"
-    },
-    {
-      "id": "000fc82fae55d986",
-      "title": "South Africa’s NCC investigates CemAir over alleged consumer rights violations",
-      "link": "https://nairametrics.com/2026/12/18/south-africas-ncc-investigates-cemair-over-alleged-consumer-rights-violations/",
-      "source": "Nairametrics",
-      "category": "finance",
-      "summary": "South Africa’s National Consumer Commission (NCC) has launched an investigation into airline CemAir over alleged violations of the Consumer Protection Act. The post South Africa’s NCC investigates CemAir over alleged consumer rights violations appeared first on Nairametrics .",
-      "published": "2026-12-18T10:13:09+00:00",
-      "fetched": "2026-12-18T11:40:31.244969+00:00"
-    },
-    {
-      "id": "8143011a74541d63",
-      "title": "Paras Patel’s journey from a freezing warehouse in UK to Watu",
-      "link": "https://techcabal.com/2026/12/18/paras-patel-journey-uk-watu/",
-      "source": "TechCabal",
-      "category": "finance",
-      "summary": "Watu’s Paras Patel on his father’s bankruptcy, hitting rock bottom and making himself his biggest investment.",
-      "published": "2026-12-18T09:52:00+00:00",
-      "fetched": "2026-12-18T11:40:31.483966+00:00"
-    },
-    {
-      "id": "6bc87d278ea2cc57",
-      "title": "A father’s late-night worry inspired Matthew Rolls to build PocketCare",
-      "link": "https://techcabal.com/2026/12/18/matthew-rolls-pocketcare-healthcare-sa/",
-      "source": "TechCabal",
-      "category": "finance",
-      "summary": "Fatherhood gave Matthew Rolls an unexpected entry into health tech. Now, through PocketCare, he wants to make finding and accessing healthcare easier for South African families.",
-      "published": "2026-12-18T09:51:15+00:00",
-      "fetched": "2026-12-18T11:40:31.484001+00:00"
-    },
-    {
-      "id": "377aeaffa79be155",
-      "title": "Tinubu, Obi, Atiku’s plans to tackle power crisis, estimated billing",
-      "link": "https://nairametrics.com/2026/12/18/tinubu-obi-atikus-plans-to-tackle-power-crisis-estimated-billing/",
-      "source": "Nairametrics",
-      "category": "finance",
-      "summary": "President Bola Tinubu, former Vice President Atiku Abubakar and former Anambra State Governor Peter Obi have outlined different strategies for tackling Nigeria’s persistent electricity crisis ahead of the 2027 general elections, with estimated billing, inadequate power supply, weak infrastructure and rising electricity costs featuring prominently in their proposals. The post Tinubu, Obi, Atiku’s plans to tackle power crisis, estimated billing appeared first on Nairametrics .",
-      "published": "2026-12-18T09:48:52+00:00",
-      "fetched": "2026-12-18T11:40:31.245023+00:00"
-    },
-    {
-      "id": "3f0314537e9e5515",
-      "title": "FMDQ approves N44.10 billion corporate debt as Homeport accounts for 91%",
-      "link": "https://nairametrics.com/2026/12/18/fmdq-approves-n44-10-billion-corporate-debt-as-homeport-accounts-for-91/",
-      "source": "Nairametrics",
-      "category": "finance",
-      "summary": "FMDQ Exchange has approved two corporate debt transactions worth a combined N44.10 billion, comprising a N40.05 billion commercial paper issuance by Homeport Limited and a N4.05 billion bond listing by Dimension Data SPV Funding Plc. The post FMDQ approves N44.10 billion corporate debt as Homeport accounts for 91% appeared first on Nairametrics .",
-      "published": "2026-12-18T09:30:01+00:00",
-      "fetched": "2026-12-18T11:40:31.245068+00:00"
-    },
-    {
-      "id": "362ebc583a6504d4",
-      "title": "Nigerian clean energy firm Synafare expands into electric mobility and appliances",
-      "link": "https://techcabal.com/2026/12/18/synafare-expands-to-electric-mobility/",
-      "source": "TechCabal",
-      "category": "finance",
-      "summary": "Synafare is expanding into electric mobility and energy-efficient household appliances to extend its business beyond solar equipment distribution.",
-      "published": "2026-12-18T09:25:49+00:00",
-      "fetched": "2026-12-18T11:40:31.484030+00:00"
-    },
-    {
-      "id": "7b78d7108bd1f176",
-      "title": "At Moonshot, Paystack tests a wallet for employees spending company money",
-      "link": "https://techcabal.com/2026/12/18/moonshot-startup-stage/",
-      "source": "TechCabal",
-      "category": "finance",
-      "summary": "At Moonshot, Paystack tested a wallet for employees who spend money on behalf of the businesses they work for.",
-      "published": "2026-12-18T09:15:34+00:00",
-      "fetched": "2026-12-18T11:40:31.484056+00:00"
-    },
-    {
-      "id": "5f8a6eb4e8d406af",
-      "title": "Why Micron’s stock is dropping after earnings — and weighing down the broader AI trade",
-      "link": "https://www.marketwatch.com/story/why-microns-stock-is-dropping-after-earnings-and-weighing-down-the-broader-ai-trade-02995046?mod=mw_rss_topstories",
-      "source": "MarketWatch Top Stories",
-      "category": "finance",
-      "summary": "Micron’s earnings report failed to quell Wall Street’s fears that the memory boom is peaking.",
-      "published": "2026-12-18T09:07:00+00:00",
-      "fetched": "2026-12-18T11:40:30.887542+00:00"
     }
   ]
 }
