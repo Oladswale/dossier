@@ -1,8 +1,48 @@
 {
   "category": "education",
-  "updated": "2026-12-22T13:01:47.467645+00:00",
+  "updated": "2026-12-22T22:33:16.915578+00:00",
   "count": 150,
   "items": [
+    {
+      "id": "cf6f08f88260ab78",
+      "title": "MIT community in 2026: A year in review",
+      "link": "https://news.mit.edu/2026/mit-community-year-review-1222",
+      "source": "MIT News",
+      "category": "education",
+      "summary": "Top stories highlighted the planned Quantum Systems Laboratory, the grand opening of the Met Warehouse, conversations about the growth and influence of AI, and more.",
+      "published": "2026-12-22T20:30:00+00:00",
+      "fetched": "2026-12-22T22:33:16.270244+00:00"
+    },
+    {
+      "id": "a94c13f550d90551",
+      "title": "MIT community members elected to the National Academy of Inventors for 2026",
+      "link": "https://news.mit.edu/2026/mit-community-members-elected-national-academy-inventors-1222",
+      "source": "MIT News",
+      "category": "education",
+      "summary": "Professors Juejun Hu and Dina Katabi, plus 13 additional MIT alumni, are honored for highly impactful inventions.",
+      "published": "2026-12-22T20:15:00+00:00",
+      "fetched": "2026-12-22T22:33:16.270278+00:00"
+    },
+    {
+      "id": "88eb128d365ab35e",
+      "title": "The top 10 MIT discoveries of 2026",
+      "link": "https://news.mit.edu/2026/mit-top-research-stories-1222",
+      "source": "MIT News",
+      "category": "education",
+      "summary": "A black hole star, a robot that swims and flies, and a strategy for healthier sleep were some of most popular stories of the year on MIT News.",
+      "published": "2026-12-22T15:00:00+00:00",
+      "fetched": "2026-12-22T22:33:16.270307+00:00"
+    },
+    {
+      "id": "c2135973f5211837",
+      "title": "MIT in the media: 2026 in review",
+      "link": "https://news.mit.edu/2026/mit-media-review-1222",
+      "source": "MIT News",
+      "category": "education",
+      "summary": "Faculty, researchers, students, alumni, and staff highlighted the importance of curiosity-driven science in media appearances throughout the year.",
+      "published": "2026-12-22T14:00:00+00:00",
+      "fetched": "2026-12-22T22:33:16.270333+00:00"
+    },
     {
       "id": "689cd8758655be7b",
       "title": "The Brooklyn Bridge Should Have Been Impossible in 1870: The Extraordinary Engineering Feat That Changed New York",
@@ -1462,46 +1502,6 @@
       "summary": "At the 2026 STAT Summit , held in Boston on Oct. 14 and 15, President Sally Kornbluth and Holden Thorp, editor-in-chief of the Science family of journals, participated in the event’s opening panel discussion, “Defending the Endless Frontier,” moderated by STAT reporter Anil Oza. In the above video excerpt, President Kornbluth and Thorp underscore how research institutions such as MIT are uplifting curiosity-driven discovery at a time of uncertainty.",
       "published": "2026-11-13T21:30:00+00:00",
       "fetched": "2026-11-20T23:26:01.006762+00:00"
-    },
-    {
-      "id": "427cc508f7f5c242",
-      "title": "Waves that clear waste from the brain during sleep are impaired in older adults",
-      "link": "https://news.mit.edu/2026/waste-clearing-waves-in-brain-during-sleep-are-impaired-in-older-adults-1113",
-      "source": "MIT News",
-      "category": "education",
-      "summary": "Researchers now hope to investigate whether increasing the flow of cerebrospinal fluid during sleep could improve brain health.",
-      "published": "2026-11-13T10:00:00+00:00",
-      "fetched": "2026-11-13T13:29:28.529159+00:00"
-    },
-    {
-      "id": "5bc457c1c402ae0f",
-      "title": "When Animals Were Put on Trial in Medieval Europe",
-      "link": "https://www.openculture.com/2026/11/when-animals-were-put-on-trial-in-medieval-europe.html",
-      "source": "Open Culture",
-      "category": "education",
-      "summary": "Most of us twenty-first-century urbanites have a fairly sentimental view of farm animals, precisely because so many generations have gone by since they’ve been part of our daily lives. (In South Korea, where I live, the agricultural past remains just within living memory. Perhaps that’s why so many restaurants in Seoul advertise their meat with [ ]",
-      "published": "2026-11-13T09:00:58+00:00",
-      "fetched": "2026-11-13T13:29:29.409138+00:00"
-    },
-    {
-      "id": "431c622e462076ff",
-      "title": "European Intellectual History Since Nietzsche: A Free Online Course from Yale",
-      "link": "https://www.openculture.com/2026/11/european-intellectual-history-since-nietzsche-a-free-online-course-from-yale.html",
-      "source": "Open Culture",
-      "category": "education",
-      "summary": "Taught by historian Marci Shore, “European Intellectual History Since Nietzsche” surveys the story of modern thought, from the late 18th century to the late 20th. Along the way, the course explores major trends in modern European thought: Marxism-Leninism, psychoanalysis, expressionism, structuralism, phenomenology, existentialism, anti-politics, and deconstruction. Intellectual figures covered in the course include Nietzsche, Lenin, [ ]",
-      "published": "2026-11-13T08:22:58+00:00",
-      "fetched": "2026-11-13T13:29:29.409171+00:00"
-    },
-    {
-      "id": "e1dcdeb0c970b01e",
-      "title": "New AI “copilot” helps engineers design better structures",
-      "link": "https://news.mit.edu/2026/new-ai-copilot-helps-engineers-design-better-structures-1113",
-      "source": "MIT News",
-      "category": "education",
-      "summary": "The system asks humans for feedback to increase trust in machine-generated designs for buildings and bridges.",
-      "published": "2026-11-13T05:00:00+00:00",
-      "fetched": "2026-11-13T13:29:28.529178+00:00"
     }
   ]
 }
