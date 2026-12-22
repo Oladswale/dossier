@@ -1,8 +1,58 @@
 {
   "category": "entertainment",
-  "updated": "2026-12-21T23:51:43.699094+00:00",
+  "updated": "2026-12-22T04:31:16.156322+00:00",
   "count": 150,
   "items": [
+    {
+      "id": "89ab92f57d4ed46d",
+      "title": "Jay-Z Super Bowl Halftime Performance Teased in New Trailer Narrated by Daughter Rumi Carter",
+      "link": "https://variety.com/2026/music/news/jay-z-super-bowl-performance-rumi-carter-1236982223/",
+      "source": "Variety",
+      "category": "entertainment",
+      "summary": "Jay-Z’s forthcoming Super Bowl Halftime Show has gotten its first trailer, narrated by none other than he and Beyoncé’s 9-year-old daughter Rumi Carter. The black-and-white teaser, shot at the Marcy Projects, the public housing complex in Brooklyn where the rapper grew up, ends on a car with an open trunk filled entirely with CDs of [ ]",
+      "published": "2026-12-22T03:38:18+00:00",
+      "fetched": "2026-12-22T04:31:15.976083+00:00"
+    },
+    {
+      "id": "5cad9e49691c36a5",
+      "title": "Britney Spears Urges People to ‘Leave Justin Alone’ Over ‘Timberlake’ Docuseries",
+      "link": "https://www.rollingstone.com/music/music-news/britney-spears-justin-timberlake-docuseries-defense-1235681413/",
+      "source": "Rolling Stone",
+      "category": "entertainment",
+      "summary": "Spears defended her ex after he addressed her abortion and cheating allegations on camera",
+      "published": "2026-12-22T02:53:11+00:00",
+      "fetched": "2026-12-22T04:31:16.062330+00:00"
+    },
+    {
+      "id": "69165aa174423f0f",
+      "title": "Gene Jankowski, Former CBS Broadcast Group President Who Championed Hits Like ‘Dallas,’ Dies at 92",
+      "link": "https://variety.com/2026/tv/news/gene-jankowski-dies-dead-cbs-broadcast-group-president-1236982083/",
+      "source": "Variety",
+      "category": "entertainment",
+      "summary": "Gene Jankowski, who spent more than a decade as the president of the CBS Broadcast Group and nearly 30 years total at the Eye, died Dec. 15 at his home in Gulf Stream, Florida. He was 92.",
+      "published": "2026-12-22T02:00:00+00:00",
+      "fetched": "2026-12-22T04:31:15.976135+00:00"
+    },
+    {
+      "id": "04a533b0dae9a9d8",
+      "title": "‘Avengers: Doomsday’ Post-Credit Scene Added to All Showings After Infinity Vision Exclusivity",
+      "link": "https://variety.com/2026/film/news/avengers-doomsday-post-credit-scene-added-all-showings-1236982046/",
+      "source": "Variety",
+      "category": "entertainment",
+      "summary": "The post-credit scene for Avengers: Doomsday has been added to all screenings of the Marvel epic after previously being exclusive to Disney s PLF format, Infinity Vision. The move comes after some Marvel fans expressed outrage online that they were unable to check out the post-credit scene because there were no Infinity Vision showings in their [ ]",
+      "published": "2026-12-22T01:33:26+00:00",
+      "fetched": "2026-12-22T04:31:15.976189+00:00"
+    },
+    {
+      "id": "d4102d4cfc42f480",
+      "title": "Richard Portnow, ‘The Sopranos’ Actor, Dies at 79",
+      "link": "https://variety.com/2026/tv/people-news/richard-portnow-dead-sopranos-actor-1236982012/",
+      "source": "Variety",
+      "category": "entertainment",
+      "summary": "Richard Portnow, who most notably appeared on “The Sopranos” as lawyer Harold “Mel” Melvoin, died Sunday in Los Angeles. He was 79. TMZ was first to report the news of Portnow’s death.",
+      "published": "2026-12-22T00:54:33+00:00",
+      "fetched": "2026-12-22T04:31:15.976235+00:00"
+    },
     {
       "id": "f08f95281e09f13c",
       "title": "These Sex-Toy Advent Calendars Double the Excitement of Counting Down to Christmas",
@@ -1452,56 +1502,6 @@
       "summary": "Sex Education and Ted Lasso star Tanya Reynolds has wrapped principal photography on her feature directorial debut Dog Person, with Oscar nominee Imelda Staunton ( The Crown, Vera Drake ) revealed as joining the cast. Staunton joins the previously announced lineup of Reynolds, James Norton ( Happy Valley, Bob Marley: One Love ) and Hugh Bonneville ( Downton Abbey, Paddington ), [ ]",
       "published": "2026-12-18T11:00:00+00:00",
       "fetched": "2026-12-18T11:40:44.995357+00:00"
-    },
-    {
-      "id": "19d7192e5ee29651",
-      "title": "‘Big Brother’ is U.K.’s Most Complained About Show of 2026 Thanks to Contestants Omar and Rhianna’s ‘Toxic’ Relationship",
-      "link": "https://variety.com/2026/tv/global/big-brother-uk-most-complained-2026-1236978690/",
-      "source": "Variety",
-      "category": "entertainment",
-      "summary": "ITV2’s “Big Brother” has achieved the dubious honor of being the U.K.’s most complained about show of the year. An Oct. 19 episode of the series, which was resurrected by ITV in 2023 following a five-year hiatus, saw 20,276 complaints to media regulator Ofcom over a relationship between contestants Omar El Mayer and Rhianna Collins.",
-      "published": "2026-12-18T10:51:57+00:00",
-      "fetched": "2026-12-18T11:40:44.995426+00:00"
-    },
-    {
-      "id": "32e547ccc352a302",
-      "title": "Global Box Office to Slip to $34.9 Billion in 2027 as China Rebounds, Gower Street Predicts",
-      "link": "https://variety.com/2026/film/box-office/global-box-office-slip-34-billion-2027-gower-street-1236978109/",
-      "source": "Variety",
-      "category": "entertainment",
-      "summary": "Worldwide box office will reach $34.9 billion in 2027, according to an early estimate from Gower Street Analytics. That s a dip of under 2% from the firm s current figure for 2026, but it would still be higher than any year since 2019. Gower Street built the projection from the current release calendar, running it through [ ]",
-      "published": "2026-12-18T09:00:00+00:00",
-      "fetched": "2026-12-18T11:40:44.995471+00:00"
-    },
-    {
-      "id": "d16e31b1d0278854",
-      "title": "Timothée Chalamet Loses a Rap Battle to Mikey Day in ‘SNL’ Promo",
-      "link": "https://www.rollingstone.com/tv-movies/tv-movie-news/timothee-chalamet-rap-battle-mikey-day-snl-promo-1235679001/",
-      "source": "Rolling Stone",
-      "category": "entertainment",
-      "summary": "The Dune: Part Three star will host the late-night comedy show this weekend with Charli XCX as the musical guest",
-      "published": "2026-12-18T08:47:03+00:00",
-      "fetched": "2026-12-18T11:40:45.126271+00:00"
-    },
-    {
-      "id": "c026faf1756193a2",
-      "title": "‘Golden Eve’ Moves to Bigger Room as Al Pacino, Carol Burnett and Samuel L. Jackson Celebrate Sylvester Stallone and Melissa McCarthy (EXCLUSIVE)",
-      "link": "https://variety.com/2026/film/news/golden-eve-2027-sylvester-stallone-melissa-mccarthyive-1236978665/",
-      "source": "Variety",
-      "category": "entertainment",
-      "summary": "The Golden Globes needed a bigger room for Sly and Melissa. Demand for Thursday night’s second annual “Golden Eve” celebration at the Beverly Hilton was so high that organizers moved the event to a larger space, Variety has learned exclusively. Even then, every seat was filled as the industry gathered to honor Cecil B.",
-      "published": "2026-12-18T07:38:23+00:00",
-      "fetched": "2026-12-18T11:40:44.995523+00:00"
-    },
-    {
-      "id": "fe45c9288d731ce6",
-      "title": "Anime Was Worth $5 Billion to Netflix in 2025, Matching More Than a Third of Its Revenue Growth",
-      "link": "https://variety.com/2026/tv/news/anime-5-billion-netflix-2025-parrot-analytics-1236978663/",
-      "source": "Variety",
-      "category": "entertainment",
-      "summary": "Japanese anime contributed an estimated $5.04 billion to Netflix s global streaming revenue in 2025, according to new figures from research firm Parrot Analytics. That sum is equivalent to 11.1% of the $45.18 billion the streamer reported for the year. Parrot Analytics also compared 2025 with the year before.",
-      "published": "2026-12-18T07:38:13+00:00",
-      "fetched": "2026-12-18T11:40:44.995567+00:00"
     }
   ]
 }

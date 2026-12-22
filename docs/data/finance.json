@@ -1,8 +1,28 @@
 {
   "category": "finance",
-  "updated": "2026-12-21T23:51:29.959128+00:00",
+  "updated": "2026-12-22T04:31:02.666698+00:00",
   "count": 150,
   "items": [
+    {
+      "id": "79594a2b5307dafa",
+      "title": "The price of risk: Insurers' 2027 outlook amid hurricanes, war and El Niño",
+      "link": "https://www.cnbc.com/2026/12/22/insurers-outlook-hurricanes-war-el-nino.html",
+      "source": "CNBC Finance",
+      "category": "finance",
+      "summary": "Commercial insurance rates could stay under pressure across much of Asia in 2027, even as disaster and geopolitical risks persist, experts told CNBC.",
+      "published": "2026-12-22T01:14:14+00:00",
+      "fetched": "2026-12-22T04:31:02.157668+00:00"
+    },
+    {
+      "id": "6aa615a9772d9160",
+      "title": "Small businesses are betting against their own losses. Here’s how it could pay off",
+      "link": "https://www.cnbc.com/2026/12/17/prediction-market-small-business-hedges-risk-loss.html",
+      "source": "CNBC Finance",
+      "category": "finance",
+      "summary": "Small businesses are increasingly using prediction markets to hedge operating risks, but low liquidity, wide spreads and basis risk can limit the upsides.",
+      "published": "2026-12-22T01:08:17+00:00",
+      "fetched": "2026-12-22T04:31:02.157838+00:00"
+    },
     {
       "id": "28d638df816381ec",
       "title": "I put $5,000 in a 529 plan for my nephew — his mother then adopted a $1,000 dog. Do I retaliate?",
@@ -1482,26 +1502,6 @@
       "summary": "Micron’s earnings report failed to quell Wall Street’s fears that the memory boom is peaking.",
       "published": "2026-12-18T09:07:00+00:00",
       "fetched": "2026-12-18T11:40:30.887542+00:00"
-    },
-    {
-      "id": "070e6bdd2e6434f9",
-      "title": "Nigerian gold strikes past N164,000/g amid profit-taking from strong dollar",
-      "link": "https://nairametrics.com/2026/12/18/nigerian-gold-strikes-past-n164000-g-amid-profit-taking-from-strong-dollar/",
-      "source": "Nairametrics",
-      "category": "finance",
-      "summary": "Nigerian gold markets appear to be gathering momentum in the run-up to the end of 2026, with 24-karat (24K) gold quoted at around N164,087/g and N5.1 million/oz today. The post Nigerian gold strikes past N164,000/g amid profit-taking from strong dollar appeared first on Nairametrics .",
-      "published": "2026-12-18T08:58:58+00:00",
-      "fetched": "2026-12-18T11:40:31.245105+00:00"
-    },
-    {
-      "id": "1d192f2fb51c5b0e",
-      "title": "Tinubu leads with 40.3% vote intention as Atiku, Obi trail in election survey",
-      "link": "https://nairametrics.com/2026/12/18/tinubu-leads-with-40-3-vote-intention-as-atiku-obi-trail-in-election-survey/",
-      "source": "Nairametrics",
-      "category": "finance",
-      "summary": "President Bola Ahmed Tinubu is leading the race for Nigeria’s 2027 presidential election with an estimated 40.3% support, despite widespread dissatisfaction with his administration, according to a new national pre-election poll by 774 Elections. The post Tinubu leads with 40.3% vote intention as Atiku, Obi trail in election survey appeared first on Nairametrics .",
-      "published": "2026-12-18T08:40:33+00:00",
-      "fetched": "2026-12-18T11:40:31.245152+00:00"
     }
   ]
 }
