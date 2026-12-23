@@ -1,8 +1,18 @@
 {
   "category": "education",
-  "updated": "2026-12-23T03:46:01.543728+00:00",
+  "updated": "2026-12-23T12:46:14.692671+00:00",
   "count": 150,
   "items": [
+    {
+      "id": "bae75f89a7a40480",
+      "title": "The Ancient School Where Aristotle Taught Alexander the Great Has Been Unearthed in Greece",
+      "link": "https://www.openculture.com/2026/12/the-ancient-school-where-aristotle-taught-alexander-the-great-has-been-unearthed-in-greece.html",
+      "source": "Open Culture",
+      "category": "education",
+      "summary": "Photograph via The Greek Ministry of Culture Alexander the Great slept with a dagger under his pillow. That’s understandable enough, but he also kept next to it a less obviously practical copy of Homer’s Iliad. As Plutarch reports, it wasn’t just any edition, but one prepared by Aristotle himself, under whom Alexander had studied as [ ]",
+      "published": "2026-12-23T09:00:52+00:00",
+      "fetched": "2026-12-23T12:46:14.692480+00:00"
+    },
     {
       "id": "cf6f08f88260ab78",
       "title": "MIT community in 2026: A year in review",
@@ -1492,16 +1502,6 @@
       "summary": "A double major in biological engineering and political science, Doss will begin postgraduate studies at Oxford University next fall.",
       "published": "2026-11-15T02:00:00+00:00",
       "fetched": "2026-11-15T03:21:01.418325+00:00"
-    },
-    {
-      "id": "3726a1f1e65198db",
-      "title": "MIT in the media: At STAT Summit, U.S. science leaders defend role of the American university",
-      "link": "https://news.mit.edu/2026/mit-media-stat-summit-us-science-leaders-defend-role-american-university",
-      "source": "MIT News",
-      "category": "education",
-      "summary": "At the 2026 STAT Summit , held in Boston on Oct. 14 and 15, President Sally Kornbluth and Holden Thorp, editor-in-chief of the Science family of journals, participated in the event’s opening panel discussion, “Defending the Endless Frontier,” moderated by STAT reporter Anil Oza. In the above video excerpt, President Kornbluth and Thorp underscore how research institutions such as MIT are uplifting curiosity-driven discovery at a time of uncertainty.",
-      "published": "2026-11-13T21:30:00+00:00",
-      "fetched": "2026-11-20T23:26:01.006762+00:00"
     }
   ]
 }
