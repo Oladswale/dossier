@@ -1,8 +1,18 @@
 {
   "category": "real-estate",
-  "updated": "2026-12-22T22:33:17.636654+00:00",
+  "updated": "2026-12-23T03:46:02.017799+00:00",
   "count": 150,
   "items": [
+    {
+      "id": "86dbaaa579cbd84c",
+      "title": "Owner of $1M ‘Nuisance’ Home in L.A. Says City Incompetence Delayed Renovation Plans",
+      "link": "https://www.realtor.com/news/trends/hollywood-hills-nuisance-property-owner-paul-kozlov/",
+      "source": "Realtor.com News",
+      "category": "real-estate",
+      "summary": "Neighbors say rats, coyotes, and even squatters have taken over the vacant Blix Street house.",
+      "published": "2026-12-22T22:31:42+00:00",
+      "fetched": "2026-12-23T03:46:02.017268+00:00"
+    },
     {
       "id": "6ff09348fdc07604",
       "title": "Trump Pursues Red Cross Headquarters, Touting Plans to Expand White House Complex",
@@ -1492,16 +1502,6 @@
       "summary": "The singer offered a glimpse into the aftermath of their 2024 separation, revealing that she attempted to shield her children.",
       "published": "2026-12-15T14:30:21+00:00",
       "fetched": "2026-12-15T17:12:10.740826+00:00"
-    },
-    {
-      "id": "93a553e480c6084e",
-      "title": "California Regulators Vow To ‘Carefully Scrutinize’ Private Listings in Warning to Agents",
-      "link": "https://www.realtor.com/news/real-estate-news/california-dre-private-listings-regulation/",
-      "source": "Realtor.com News",
-      "category": "real-estate",
-      "summary": "California warned real estate agents away from private listings, promising it \"will carefully scrutinize\" them and enforce penalties.",
-      "published": "2026-12-15T14:09:50+00:00",
-      "fetched": "2026-12-15T17:12:10.740849+00:00"
     }
   ]
 }
