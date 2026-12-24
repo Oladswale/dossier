@@ -1,8 +1,38 @@
 {
   "category": "real-estate",
-  "updated": "2026-12-24T03:49:40.593142+00:00",
+  "updated": "2026-12-24T12:52:28.530954+00:00",
   "count": 150,
   "items": [
+    {
+      "id": "360647454a44baad",
+      "title": "The “Lost Decade” Has Already Begun",
+      "link": "https://www.biggerpockets.com/blog/on-the-market-489",
+      "source": "BiggerPockets Blog",
+      "category": "real-estate",
+      "summary": "America could enter what nobody wants—a “lost decade.” No huge gains, no massive price drops, just a slow, stagnating market where inflation eats away at the returns we once thought [ ]",
+      "published": "2026-12-24T12:00:33+00:00",
+      "fetched": "2026-12-24T12:52:28.177167+00:00"
+    },
+    {
+      "id": "5dcde4e557cff8ac",
+      "title": "The Ghost Market: Inside the 2026 Housing Rebound That Never Happened",
+      "link": "https://www.realtor.com/news/trends/inside-2026-housing-comeback-that-never-happened/",
+      "source": "Realtor.com News",
+      "category": "real-estate",
+      "summary": "The beginning of 2026 held much promise for buyers and sellers, but a foreign war and surging inflation derailed the 2026 housing market.",
+      "published": "2026-12-24T10:00:00+00:00",
+      "fetched": "2026-12-24T12:52:28.530355+00:00"
+    },
+    {
+      "id": "4043479cae8abd6f",
+      "title": "Inside Tyler Cameron’s $660K Florida Home That He’s Turning Into a Family Sanctuary Before Baby Girl Arrives",
+      "link": "https://www.realtor.com/news/celebrity-real-estate/tyler-cameron-jupiter-florida-home-renovation-tour/",
+      "source": "Realtor.com News",
+      "category": "real-estate",
+      "summary": "Tour Tyler Cameron’s Jupiter, FL, home, renovated with fiancée Tate Madden into a French cottage-style sanctuary before their baby arrives.",
+      "published": "2026-12-24T09:48:00+00:00",
+      "fetched": "2026-12-24T12:52:28.530394+00:00"
+    },
     {
       "id": "f7dea839ba494c35",
       "title": "Mortgage Rates Today: Live News and Analysis on Home Loan Interest Rates",
@@ -1472,36 +1502,6 @@
       "summary": "Patrice Pastor first proposed the 14,000 sq. ft. mixed-use project in Carmel in 2019 received steady opposition from a small group of locals",
       "published": "2026-12-15T22:30:46+00:00",
       "fetched": "2026-12-16T08:11:27.298113+00:00"
-    },
-    {
-      "id": "ce13628d0499cfa4",
-      "title": "6 Hazards Your Christmas Tree Is Posing to Your Home",
-      "link": "https://www.realtor.com/advice/home-improvement/christmas-tree-fire-safety/",
-      "source": "Realtor.com News",
-      "category": "real-estate",
-      "summary": "The Christmas tree is a celebrated tradition but one that carries risks for homeowners, even if you have a fake one.",
-      "published": "2026-12-15T22:29:00+00:00",
-      "fetched": "2026-12-16T08:11:27.298149+00:00"
-    },
-    {
-      "id": "8f90c059361c8cd0",
-      "title": "Santa Monica Moves to Protect Iconic Mel’s Diner as Developer Plans Apartment Complex",
-      "link": "https://www.realtor.com/news/trends/santa-monica-california-mels-diner-landmark-housing-development/",
-      "source": "Realtor.com News",
-      "category": "real-estate",
-      "summary": "A historic California diner has been granted landmark status amid plans for an apartment complex.",
-      "published": "2026-12-15T22:00:37+00:00",
-      "fetched": "2026-12-16T08:11:27.298180+00:00"
-    },
-    {
-      "id": "5634cb2f64a7c84e",
-      "title": "Sydney Sweeney Gives Fans a Peek Inside Her Dazzling Florida Home—Complete With a Massive Gingerbread House",
-      "link": "https://www.realtor.com/news/celebrity-real-estate/sydney-sweeney-shows-off-florida-holiday-home-complete-with-gingerbread-house/",
-      "source": "Realtor.com News",
-      "category": "real-estate",
-      "summary": "The A-lister took to Instagram to show off her holiday overhaul, which included several nods to both Jewish and Christian traditions.",
-      "published": "2026-12-15T21:46:41+00:00",
-      "fetched": "2026-12-16T08:11:27.298211+00:00"
     }
   ]
 }

@@ -1,8 +1,38 @@
 {
   "category": "education",
-  "updated": "2026-12-24T03:49:40.035497+00:00",
+  "updated": "2026-12-24T12:52:27.962534+00:00",
   "count": 150,
   "items": [
+    {
+      "id": "92da8d6bc7adbed9",
+      "title": "MIT engineers turn plastic waste into food ingredients",
+      "link": "https://news.mit.edu/2026/mit-engineers-turn-plastic-waste-into-food-ingredients-1224",
+      "source": "MIT News",
+      "category": "education",
+      "summary": "The researchers engineered bacteria that can convert compounds derived from plastic waste into riboflavin, beta-carotene, and bovine protein.",
+      "published": "2026-12-24T10:00:00+00:00",
+      "fetched": "2026-12-24T12:52:27.360384+00:00"
+    },
+    {
+      "id": "b6f3127da3ac31d0",
+      "title": "How Charles Dickens Revived Christmas with A Christmas Carol (1843)",
+      "link": "https://www.openculture.com/2026/12/how-charles-dickens-revived-christmas-with-a-christmas-carol-1843.html",
+      "source": "Open Culture",
+      "category": "education",
+      "summary": "There are those who insist that we shouldn’t wish each other a “merry Christmas,” and not necessarily because of the religious associations. According to certain interpretations of linguistic history, it seems, the word merry carries connotations of drunken revelry. If most of us hear no implications in the word but those of good holiday cheer, [ ]",
+      "published": "2026-12-24T09:00:30+00:00",
+      "fetched": "2026-12-24T12:52:27.962298+00:00"
+    },
+    {
+      "id": "35873e02550081c1",
+      "title": "Wage inequality among members hinders unions",
+      "link": "https://news.mit.edu/2026/wage-inequality-among-members-hinders-unions-1224",
+      "source": "MIT News",
+      "category": "education",
+      "summary": "New research on teachers, screenwriters, and organizers finds uneven earnings limit the scope of effective collective bargaining.",
+      "published": "2026-12-24T05:00:00+00:00",
+      "fetched": "2026-12-24T12:52:27.360414+00:00"
+    },
     {
       "id": "2bca11e2774d6d80",
       "title": "A magical night: MIT music ensembles perform for the New England Patriots and their fans",
@@ -1472,36 +1502,6 @@
       "summary": "By studying the computational foundations of language learning, Associate Professor Jacob Andreas builds intelligent systems that can communicate effectively with humans.",
       "published": "2026-11-17T05:00:00+00:00",
       "fetched": "2026-11-17T14:58:38.159075+00:00"
-    },
-    {
-      "id": "d8bf496f1a63d011",
-      "title": "MIT School of Engineering faculty and staff receive awards in summer 2026",
-      "link": "https://news.mit.edu/2026/mit-engineering-faculty-staff-receive-awards-summer-2026-1116",
-      "source": "MIT News",
-      "category": "education",
-      "summary": "Faculty members and researchers were honored in recognition of their scholarship, service, and overall excellence.",
-      "published": "2026-11-16T20:45:00+00:00",
-      "fetched": "2026-11-17T01:10:03.354767+00:00"
-    },
-    {
-      "id": "e24ee0fbef7d5586",
-      "title": "Q&A: How ocean carbon sequestration changes under different glacial conditions",
-      "link": "https://news.mit.edu/2026/qa-how-ocean-carbon-sequestration-changes-under-different-glacial-conditions-1116",
-      "source": "MIT News",
-      "category": "education",
-      "summary": "By separating the effects of cold seawater, Antarctic sea ice, and changing ocean circulation on deep-ocean carbon storage, new research sheds light on how these interactions influence climate patterns.",
-      "published": "2026-11-16T19:00:00+00:00",
-      "fetched": "2026-11-17T01:10:03.354809+00:00"
-    },
-    {
-      "id": "1f6d7b172e5e9b15",
-      "title": "Pipilotti Rist receives the 2027 Eugene McDermott Award in the Arts at MIT",
-      "link": "https://news.mit.edu/2026/pipilotti-rist-receives-eugene-mcdermott-award-arts-mit-1116",
-      "source": "MIT News",
-      "category": "education",
-      "summary": "The pioneer of spatial video, whose work explores deep connections between the human body, nature, technology, and sensory perception, will be an artist-in-residence at MIT in the spring.",
-      "published": "2026-11-16T18:15:00+00:00",
-      "fetched": "2026-11-17T01:10:03.354842+00:00"
     }
   ]
 }
