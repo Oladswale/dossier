@@ -1,8 +1,28 @@
 {
   "category": "education",
-  "updated": "2026-12-24T12:52:27.962534+00:00",
+  "updated": "2026-12-24T22:15:38.038054+00:00",
   "count": 150,
   "items": [
+    {
+      "id": "e7c463fefd5b6690",
+      "title": "MIT at COP31: Progress beyond the negotiating table",
+      "link": "https://news.mit.edu/2026/mit-cop31-progress-beyond-negotiating-table-1224",
+      "source": "MIT News",
+      "category": "education",
+      "summary": "From climate finance and carbon markets to clean energy innovation, the MIT community brought perspectives to global climate discussions that led to real-world progress.",
+      "published": "2026-12-24T16:40:00+00:00",
+      "fetched": "2026-12-24T22:15:37.536696+00:00"
+    },
+    {
+      "id": "eb1b8c974e731bae",
+      "title": "Surfacing the hidden architecture of synapses",
+      "link": "https://news.mit.edu/2026/surfacing-hidden-architecture-synapses-1224",
+      "source": "MIT News",
+      "category": "education",
+      "summary": "MIT neuroscientists shed new light on the features and function of the brain’s signaling stations.",
+      "published": "2026-12-24T15:50:00+00:00",
+      "fetched": "2026-12-24T22:15:37.536753+00:00"
+    },
     {
       "id": "92da8d6bc7adbed9",
       "title": "MIT engineers turn plastic waste into food ingredients",
@@ -1482,26 +1502,6 @@
       "summary": "Given recent history, the prospect of hundreds of young men meeting on Facebook, then traveling from around the country to a central U.S. location might sound like reasonable cause for alarm. Yet a convention fitting that description had nothing to do with political violence but, rather, a celebration and appreciation of the name “Josh” (full disclosure: [ ]",
       "published": "2026-11-17T09:00:25+00:00",
       "fetched": "2026-11-17T14:58:38.785551+00:00"
-    },
-    {
-      "id": "417d49bdc3a64192",
-      "title": "Q&A: Why building math muscles remains important in the AI era",
-      "link": "https://news.mit.edu/2026/qa-why-building-math-muscles-remains-important-ai-era-1117",
-      "source": "MIT News",
-      "category": "education",
-      "summary": "Assistant Professor John Urschel explains why learning the fundamental skills of mathematics is still essential despite the evolution of AI tools.",
-      "published": "2026-11-17T05:00:00+00:00",
-      "fetched": "2026-11-17T14:58:38.159040+00:00"
-    },
-    {
-      "id": "b1019e43831f6065",
-      "title": "Learning the language of machine learning",
-      "link": "https://news.mit.edu/2026/learning-language-of-machine-learning-jacob-andreas-1117",
-      "source": "MIT News",
-      "category": "education",
-      "summary": "By studying the computational foundations of language learning, Associate Professor Jacob Andreas builds intelligent systems that can communicate effectively with humans.",
-      "published": "2026-11-17T05:00:00+00:00",
-      "fetched": "2026-11-17T14:58:38.159075+00:00"
     }
   ]
 }
