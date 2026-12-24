@@ -1,8 +1,18 @@
 {
   "category": "real-estate",
-  "updated": "2026-12-23T22:20:04.455338+00:00",
+  "updated": "2026-12-24T03:49:40.593142+00:00",
   "count": 150,
   "items": [
+    {
+      "id": "f7dea839ba494c35",
+      "title": "Mortgage Rates Today: Live News and Analysis on Home Loan Interest Rates",
+      "link": "https://www.realtor.com/news/trends/mortgage-rates-today-loan-interest-news-analysis/",
+      "source": "Realtor.com News",
+      "category": "real-estate",
+      "summary": "Live coverage of mortgage rates, interest rate news, and insights for homebuyers. Updated with daily and weekly mortgage rate averages.",
+      "published": "2026-12-23T21:00:00+00:00",
+      "fetched": "2026-12-24T03:49:40.592556+00:00"
+    },
     {
       "id": "c7876907405f144e",
       "title": "Inside Tiger Woods’ Most Impressive Real Estate Moves—From His Custom Jupiter Island Estate to His Residential Resort Projects",
@@ -1492,16 +1502,6 @@
       "summary": "The A-lister took to Instagram to show off her holiday overhaul, which included several nods to both Jewish and Christian traditions.",
       "published": "2026-12-15T21:46:41+00:00",
       "fetched": "2026-12-16T08:11:27.298211+00:00"
-    },
-    {
-      "id": "8249ecb19c74d6f6",
-      "title": "Jessica Lange’s Former Historic New Orleans Home From Her ‘American Horror Story: Coven’ Days Has Found a New Buyer",
-      "link": "https://www.realtor.com/news/celebrity-real-estate/jessica-lange-former-new-orleans-home-american-horror-story/",
-      "source": "Realtor.com News",
-      "category": "real-estate",
-      "summary": "The Oscar-winning star formerly owned the historic property in the French Quarter while she was filming 'American Horror Story: Coven.'",
-      "published": "2026-12-15T21:08:48+00:00",
-      "fetched": "2026-12-16T08:11:27.298241+00:00"
     }
   ]
 }

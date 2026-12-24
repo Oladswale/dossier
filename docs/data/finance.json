@@ -1,8 +1,28 @@
 {
   "category": "finance",
-  "updated": "2026-12-23T22:20:01.268417+00:00",
+  "updated": "2026-12-24T03:49:26.238203+00:00",
   "count": 150,
   "items": [
+    {
+      "id": "9bea6f99e9fd9938",
+      "title": "AI is getting smarter than people, Sam Altman warns — as he pitches new federal guardrails",
+      "link": "https://www.marketwatch.com/story/ai-is-getting-smarter-than-people-sam-altman-warns-as-he-pitches-new-federal-guardrails-7d327936?mod=mw_rss_topstories",
+      "source": "MarketWatch Top Stories",
+      "category": "finance",
+      "summary": "As a new Congress prepares to take over, the OpenAI CEO outlined his vision for a federal agency that “will have to place limits on how smart AI can be relative to people.”",
+      "published": "2026-12-24T02:52:00+00:00",
+      "fetched": "2026-12-24T03:49:25.526869+00:00"
+    },
+    {
+      "id": "898507e5d73ce454",
+      "title": "‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?",
+      "link": "https://www.marketwatch.com/story/im-no-warren-buffett-i-just-sold-a-property-for-2-5-million-how-do-i-replace-the-150-000-a-year-rental-income-490148c3?mod=mw_rss_topstories",
+      "source": "MarketWatch Top Stories",
+      "category": "finance",
+      "summary": "“I have no other income beyond Social Security, which I started receiving at 62.”",
+      "published": "2026-12-24T00:45:00+00:00",
+      "fetched": "2026-12-24T03:49:25.526971+00:00"
+    },
     {
       "id": "81e953921e81fa75",
       "title": "As Trump signs farm bill into law, there’s a boost in it for grocery stocks",
@@ -1482,26 +1502,6 @@
       "summary": "“If they can afford a $1,000 dog, they don’t need my help.”",
       "published": "2026-12-21T10:15:00+00:00",
       "fetched": "2026-12-21T13:38:40.319051+00:00"
-    },
-    {
-      "id": "de1397dd5484a841",
-      "title": "NUPRC collects N1.14 trillion in gas-flaring penalties in three years",
-      "link": "https://nairametrics.com/2026/12/21/nuprc-collects-n1-14-trillion-in-gas-flaring-penalties-in-three-years/",
-      "source": "Nairametrics",
-      "category": "finance",
-      "summary": "The Nigerian Upstream Petroleum Regulatory Commission (NUPRC) collected N1.14 trillion in gas-flaring penalties between 2023 and 2025, as annual collections rose from N140.54 billion to N611.42 billion over the period. The post NUPRC collects N1.14 trillion in gas-flaring penalties in three years appeared first on Nairametrics .",
-      "published": "2026-12-21T10:12:24+00:00",
-      "fetched": "2026-12-21T13:38:40.671165+00:00"
-    },
-    {
-      "id": "1b465dc9738dfd38",
-      "title": "Nigeria’s money supply jumps to N152.17 trillion in November 2026",
-      "link": "https://nairametrics.com/2026/12/21/nigerias-money-supply-jumps-to-n152-17-trillion-in-november-2026/",
-      "source": "Nairametrics",
-      "category": "finance",
-      "summary": "Nigeria’s broad money supply (M3) increased by N4.1 trillion to N152.17 trillion in November 2026, representing a 2.8% rise from N148.07 trillion recorded in October. The post Nigeria’s money supply jumps to N152.17 trillion in November 2026 appeared first on Nairametrics .",
-      "published": "2026-12-21T10:11:30+00:00",
-      "fetched": "2026-12-21T13:38:40.671201+00:00"
     }
   ]
 }
