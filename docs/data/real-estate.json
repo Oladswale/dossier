@@ -1,8 +1,38 @@
 {
   "category": "real-estate",
-  "updated": "2026-12-25T03:33:39.766124+00:00",
+  "updated": "2026-12-25T12:43:26.756831+00:00",
   "count": 150,
   "items": [
+    {
+      "id": "7b94cc13b4c28c5a",
+      "title": "The Real Estate Divide That Inspired GTA VI: From Miami Beach to Florida’s Poorest Towns",
+      "link": "https://www.realtor.com/news/trends/gta-vi-leonida-florida-real-estate-inspiration/",
+      "source": "Realtor.com News",
+      "category": "real-estate",
+      "summary": "To develop the wildly successful world of GTA VI, developers began researching Florida more than a decade ago.",
+      "published": "2026-12-25T10:00:00+00:00",
+      "fetched": "2026-12-25T12:43:26.756114+00:00"
+    },
+    {
+      "id": "0cdfb2a6d53d5b4a",
+      "title": "The Buyer Who Wanted the House—and the Family Christmas Tree: The Surprising Reality of Holiday Open Houses",
+      "link": "https://www.realtor.com/news/trends/christmas-day-open-house-holiday-showings/",
+      "source": "Realtor.com News",
+      "category": "real-estate",
+      "summary": "Aside from potentially conveying your beloved Christmas tree at closing, many factors play into whether to host a holiday open house.",
+      "published": "2026-12-25T09:52:00+00:00",
+      "fetched": "2026-12-25T12:43:26.756156+00:00"
+    },
+    {
+      "id": "00d491295d8b946a",
+      "title": "I’m 32 and Own 4 Homes in Indiana—but I Still Rent My Apartment in Boston",
+      "link": "https://www.realtor.com/news/first-person/priced-out-boston-170k-indiana-rental-property-first-deal/",
+      "source": "Realtor.com News",
+      "category": "real-estate",
+      "summary": "Priced out in Boston at 27, Nicholas Fernandes bought a $170K rental in Indiana instead. See the numbers—and how he scaled to four homes.",
+      "published": "2026-12-25T09:48:00+00:00",
+      "fetched": "2026-12-25T12:43:26.756193+00:00"
+    },
     {
       "id": "cf4ee7049b80940b",
       "title": "I Left My NYC Co-Op to Rent a Florida Bungalow for $2,875—And I’m Never Going Back",
@@ -1472,36 +1502,6 @@
       "summary": "There isn't much time left until the end of the year, and if you're looking to get some tax breaks from your upgrades, you'll need to move.",
       "published": "2026-12-16T17:58:23+00:00",
       "fetched": "2026-12-16T20:28:07.527464+00:00"
-    },
-    {
-      "id": "410eba8d4f4fdf64",
-      "title": "7 Things I’m Done Doing as a Landlord in 2027 (The First One Cost Me $2,460)",
-      "link": "https://www.biggerpockets.com/blog/landlord-mistakes-to-quit",
-      "source": "BiggerPockets Blog",
-      "category": "real-estate",
-      "summary": "A self-managing Houston landlord ranks the 7 habits getting cut in 2027, from guessing at rent to taking Venmo, and the Avail tools replacing each one.",
-      "published": "2026-12-16T17:55:06+00:00",
-      "fetched": "2026-12-16T20:28:07.063157+00:00"
-    },
-    {
-      "id": "b2f05a78c4848866",
-      "title": "Homebuilder Confidence Plunges to New 14-Year Low as ‘Stalled’ Market Persists",
-      "link": "https://www.realtor.com/news/trends/homebuilder-confidence-index-nahb-december-2026/",
-      "source": "Realtor.com News",
-      "category": "real-estate",
-      "summary": "\"A stalled market, mortgage rates above 7%, rising costs and economic uncertainty keep buyers on the sidelines,\" NAHB said.",
-      "published": "2026-12-16T17:01:21+00:00",
-      "fetched": "2026-12-16T20:28:07.527479+00:00"
-    },
-    {
-      "id": "104eb526301400f0",
-      "title": "EXCLUSIVE: ‘Real Housewives of Miami’ Star Larsa Pippen Relists Luxury Penthouse for $3.3 Million—More Than Half a Million Below Her Original Asking Price",
-      "link": "https://www.realtor.com/news/reality-tv/real-housewives-of-miami-larsa-pippen-relists-penthouse-price-reduction/",
-      "source": "Realtor.com News",
-      "category": "real-estate",
-      "summary": "The 52-year-old reality TV personality has put her five-bedroom, five-bathroom residence at the Paramount Miami Worldcenter on the market.",
-      "published": "2026-12-16T16:34:26+00:00",
-      "fetched": "2026-12-16T20:28:07.527496+00:00"
     }
   ]
 }
