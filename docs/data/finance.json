@@ -1,6 +1,6 @@
 {
   "category": "finance",
-  "updated": "2026-12-24T22:15:23.294357+00:00",
+  "updated": "2026-12-25T03:33:29.269233+00:00",
   "count": 150,
   "items": [
     {
@@ -22,6 +22,16 @@
       "summary": "Friday, Dec. 25, will see plenty of closures for the holiday. Here’s how financial markets, banks and mail delivery will be affected.",
       "published": "2026-12-24T21:00:00+00:00",
       "fetched": "2026-12-24T22:15:22.744220+00:00"
+    },
+    {
+      "id": "28d638df816381ec",
+      "title": "I put $5,000 in a 529 plan for my nephew — his mother then adopted a $1,000 dog. Do I retaliate?",
+      "link": "https://www.marketwatch.com/story/i-almost-blew-a-gasket-i-put-5-000-in-a-529-for-my-nephew-his-mother-then-adopted-a-1-000-dog-do-i-retaliate-c0cb96fb?mod=mw_rss_topstories",
+      "source": "MarketWatch Top Stories",
+      "category": "finance",
+      "summary": "“If they can afford a $1,000 dog, they don’t need my help.”",
+      "published": "2026-12-24T20:30:00+00:00",
+      "fetched": "2026-12-25T03:33:28.728114+00:00"
     },
     {
       "id": "ce048ca737310d0c",
@@ -1154,6 +1164,16 @@
       "fetched": "2026-12-22T22:33:00.707683+00:00"
     },
     {
+      "id": "1ebd6345485830a2",
+      "title": "Christmas tree indicator points to cautious consumer spending",
+      "link": "https://www.cnbc.com/2026/12/21/christmas-tree-sales-holiday-spending-2026.html",
+      "source": "CNBC Finance",
+      "category": "finance",
+      "summary": "A late burst of tree-buying helped rescue a slow start, but signs of a cautious shopper are emerging as the year winds down.",
+      "published": "2026-12-22T15:27:35+00:00",
+      "fetched": "2026-12-25T03:33:28.803768+00:00"
+    },
+    {
       "id": "8ed8826fd4680030",
       "title": "Johannesburg moves to disconnect Nigerian Consulate over R8.1 million municipal debt",
       "link": "https://nairametrics.com/2026/12/22/johannesburg-moves-to-disconnect-nigerian-consulate-over-r8-1-million-municipal-debt/",
@@ -1482,26 +1502,6 @@
       "summary": "For Mabel Adeteye, leadership has increasingly become an opportunity to make the knowledge, relationships and experiences accumulated throughout her career accessible to others.This commitment was evident at the inaugural physical edition of MAA Insight Room, where the accomplished communications executive brought together two distinguished female leaders, Dr. Ini Abimbola and Dr. Oluwasoromidayo George, for an [ ] The post Mabel Adeteye Brings Generations of Leadership Experience Together at MAA Insight Room Live appeared first on Nairametrics .",
       "published": "2026-12-22T07:52:54+00:00",
       "fetched": "2026-12-22T13:01:32.908773+00:00"
-    },
-    {
-      "id": "7456144caca4ffc5",
-      "title": "Oyo State seeks N200 billion, offers investors up to 19% annually",
-      "link": "https://nairametrics.com/2026/12/22/oyo-state-seeks-n200-billion-offers-investors-up-to-19-annually/",
-      "source": "Nairametrics",
-      "category": "finance",
-      "summary": "The Oyo State Government has opened a N200 billion bond offer, giving investors an opportunity to earn between 18.50% and 19% annually, subject to final pricing. The post Oyo State seeks N200 billion, offers investors up to 19% annually appeared first on Nairametrics .",
-      "published": "2026-12-22T07:46:43+00:00",
-      "fetched": "2026-12-22T13:01:32.908810+00:00"
-    },
-    {
-      "id": "a8369c1eaa0315d4",
-      "title": "Benue reduces domestic debt by N74.3 billion, proposes N720.3 billion 2027 budget",
-      "link": "https://nairametrics.com/2026/12/22/benue-reduces-domestic-debt-by-n74-3-billion-proposes-n720-3-billion-2027-budget/",
-      "source": "Nairametrics",
-      "category": "finance",
-      "summary": "Benue State Governor, Hyacinth Alia, says his administration has reduced the state government’s domestic loan obligations by N74.3 billion, from N187.2 billion inherited in 2023 to N112.9 billion. The post Benue reduces domestic debt by N74.3 billion, proposes N720.3 billion 2027 budget appeared first on Nairametrics .",
-      "published": "2026-12-22T07:38:20+00:00",
-      "fetched": "2026-12-22T13:01:32.908855+00:00"
     }
   ]
 }

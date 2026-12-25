@@ -1,8 +1,48 @@
 {
   "category": "entertainment",
-  "updated": "2026-12-24T22:15:37.282710+00:00",
+  "updated": "2026-12-25T03:33:37.975086+00:00",
   "count": 150,
   "items": [
+    {
+      "id": "7afe6267f586b746",
+      "title": "How to Watch ‘Harry Potter and the Philosopher’s Stone’ TV Show Online for Free",
+      "link": "https://www.rollingstone.com/tv-movies/tv-movie-news/watch-harry-potter-philosophers-stone-tv-series-online-free-stream-1235683327/",
+      "source": "Rolling Stone",
+      "category": "entertainment",
+      "summary": "The all-new series premieres on HBO Max on Christmas Day, but if you don't already have a subscription, we found a hack to watch without paying",
+      "published": "2026-12-25T00:00:25+00:00",
+      "fetched": "2026-12-25T03:33:37.853178+00:00"
+    },
+    {
+      "id": "43180767db0d76cc",
+      "title": "‘Frieren’ Star Ichinose Kana to Lead Viz Media Anime of Julietta Suzuki’s ‘Otaku Vampire’s Love Bite’ (EXCLUSIVE)",
+      "link": "https://variety.com/2026/tv/news/frieren-star-ichinose-kana-otaku-vampires-love-bite-anime-1236981188/",
+      "source": "Variety",
+      "category": "entertainment",
+      "summary": "Ichinose Kana, the voice actor known for Frieren: Beyond Journey s End, Mobile Suit Gundam: The Witch from Mercury and Medalist, has been cast as the lead of Otaku Vampire s Love Bite, the TV anime based on Julietta Suzuki s supernatural romantic comedy manga. Viz Media revealed the casting on Dec. 24.",
+      "published": "2026-12-24T23:00:00+00:00",
+      "fetched": "2026-12-25T03:33:37.742650+00:00"
+    },
+    {
+      "id": "af13826d091f653d",
+      "title": "Au Revoir, ‘Emily in Paris’: Why Netflix’s Unrepentant Ode to Capitalism Was, Unfortunately, the Show of Our Time",
+      "link": "https://variety.com/2026/tv/columns/emily-in-paris-series-finale-review-netflix-1236983207/",
+      "source": "Variety",
+      "category": "entertainment",
+      "summary": "SPOILER ALERT: This article contains light spoilers for the final season of “Emily in Paris,” now streaming on Netflix. You could find a worse way to track the decline of the American dream than the arc of the Darren Star heroine. After cutting his teeth on primetime soaps, the prolific showrunner pivoted to cable with [ ]",
+      "published": "2026-12-24T23:00:00+00:00",
+      "fetched": "2026-12-25T03:33:37.742708+00:00"
+    },
+    {
+      "id": "5310e5a392c57319",
+      "title": "‘Harry Potter’ Takes Over the HBO Max App With New Features (EXCLUSIVE)",
+      "link": "https://variety.com/2026/tv/global/harry-potter-hbo-max-app-features-profiles-1236984298/",
+      "source": "Variety",
+      "category": "entertainment",
+      "summary": "Revelio, HBO Max! Ahead of the launch of HBO’s $200 million adaptation of “Harry Potter,” the marketing team have given its streaming platform, HBO Max, a magical update. The app, which is available in 130 territories worldwide, has transitioned into a “Potter’-themed takeover experience.",
+      "published": "2026-12-24T20:15:00+00:00",
+      "fetched": "2026-12-25T03:33:37.742756+00:00"
+    },
     {
       "id": "5c4606da06d23f50",
       "title": "‘Harry Potter’ Takes Over the HBO Max App With New Features, Profiles (EXCLUSIVE)",
@@ -1462,46 +1502,6 @@
       "summary": "“Avengers: Doomsday” co-directors Joe and Anthony Russo may have helmed the film responsible for delivering the biggest domestic debut of all time, but according to some of the Marvel superhero epic’s stars, the two aren’t above behaving like any other non-famous siblings. In a recent interview with BBC Radio 1, Sebastian Stan, who plays the [ ]",
       "published": "2026-12-20T21:47:02+00:00",
       "fetched": "2026-12-21T02:49:53.399190+00:00"
-    },
-    {
-      "id": "fd55ec61d7802b63",
-      "title": "Olivia Rodrigo’s ‘You Seem Pretty Sad for a Girl So in Love’ Becomes Longest-Running No. 1 Album of 2026",
-      "link": "https://variety.com/2026/music/news/olivia-rodrigo-you-seem-pretty-sad-longest-at-no-1-in-2026-1236980732/",
-      "source": "Variety",
-      "category": "entertainment",
-      "summary": "Olivia Rodrigo returns to No. 1 on the Billboard 200 as You Seem Pretty Sad for a Girl So in Love spends a sixth week atop the chart. The pop singer s third album, which was released in June, rises from No.",
-      "published": "2026-12-20T20:36:33+00:00",
-      "fetched": "2026-12-20T20:49:53.011980+00:00"
-    },
-    {
-      "id": "c381d8fbb0a19de5",
-      "title": "‘Avengers: Doomsday’ Box Office: All the Records Smashed in Opening Weekend",
-      "link": "https://variety.com/2026/film/box-office/avengers-doomsday-box-office-records-opening-weekend-1236980576/",
-      "source": "Variety",
-      "category": "entertainment",
-      "summary": "Marvel is once again flexing its box office dominance. Avengers: Doomsday has climbed to $975 million globally over opening weekend, including a historic $365 million in North America and $610 million overseas. Those are truly dizzying ticket sales.",
-      "published": "2026-12-20T20:22:12+00:00",
-      "fetched": "2026-12-20T20:49:53.012017+00:00"
-    },
-    {
-      "id": "61f1c192f6496e3f",
-      "title": "Timothée Chalamet’s Anti-AI ‘SNL’ Speech Praised by Elizabeth Warren, Chuck Schumer and More: He Is ‘100% Correct’",
-      "link": "https://variety.com/2026/tv/news/timothee-chalamets-ai-snl-speech-praised-elizabeth-warren-1236980724/",
-      "source": "Variety",
-      "category": "entertainment",
-      "summary": "Elizabeth Warren and Chuck Schumer are just a few of the politicians who have taken to social media in praise of Timothée Chalamet’s seemingly impromptu plea against artificial intelligence as he closed out his hosting duties on the final “Saturday Night Live” episode of the year. “Hey, I want to say one thing,” Chalamet said [ ]",
-      "published": "2026-12-20T20:17:19+00:00",
-      "fetched": "2026-12-20T20:49:53.012053+00:00"
-    },
-    {
-      "id": "31168fb7c27bab2f",
-      "title": "‘SNL’ Makes Its French Debut With Political Jabs, Poop Jokes and Plenty of Profanity",
-      "link": "https://variety.com/2026/tv/global/saturday-night-live-french-debut-political-jabs-profanity-1236980513/",
-      "source": "Variety",
-      "category": "entertainment",
-      "summary": "Excuse my French! While Timothée Chalamet made headlines for dropping the F-bomb on Saturday Night Live during a fiery plea for AI guardrails, the show’s new French cousin debuted that same night on pay-TV channel Canal+ with plenty of profanity and a distinctly Gallic brand of humor. Lorne Michaels’ advice to the producers to make [ ]",
-      "published": "2026-12-20T19:49:13+00:00",
-      "fetched": "2026-12-20T20:49:53.012085+00:00"
     }
   ]
 }
