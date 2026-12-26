@@ -1,8 +1,48 @@
 {
   "category": "real-estate",
-  "updated": "2026-12-26T11:59:49.727793+00:00",
+  "updated": "2026-12-26T17:20:40.128510+00:00",
   "count": 150,
   "items": [
+    {
+      "id": "ee51068d81eed549",
+      "title": "Historic 6-Acre Philadelphia Estate Built for Steel Magnate Hits Market for $2.5 Million After Sitting Unoccupied for Decades",
+      "link": "https://www.realtor.com/news/unique-homes/historic-philadelphia-mansion-unoccupied-for-sale/",
+      "source": "Realtor.com News",
+      "category": "real-estate",
+      "summary": "The 16,581-square-foot Philadelphia mansion was built for a steel magnate in 1909, and hasn't been used as a family home since World War II.",
+      "published": "2026-12-26T16:02:00+00:00",
+      "fetched": "2026-12-26T17:20:40.128082+00:00"
+    },
+    {
+      "id": "4f5db69eafaf6a00",
+      "title": "Ohio’s Most Expensive Home Is a $16 Million Yacht-Inspired Estate With a 20-Car Garage and Barber Suite",
+      "link": "https://www.realtor.com/news/unique-homes/ohios-most-expensive-home-hunting-valley-yacht-inspired-estate/",
+      "source": "Realtor.com News",
+      "category": "real-estate",
+      "summary": "Ohio’s most expensive home is listed for $15.995M in Hunting Valley. Explore the 61-acre yacht-inspired estate with a 20-car garage and spa.",
+      "published": "2026-12-26T14:13:00+00:00",
+      "fetched": "2026-12-26T17:20:40.128113+00:00"
+    },
+    {
+      "id": "71c7d34c95606336",
+      "title": "EXCLUSIVE: HGTV Star Sabrina Soto Says Cool Gray Is Out—Here Are the 2027 Paint Trends Taking Over",
+      "link": "https://www.realtor.com/news/trends/sabrina-soto-2027-paint-trends-cool-gray-out/",
+      "source": "Realtor.com News",
+      "category": "real-estate",
+      "summary": "HGTV star Sabrina Soto reveals 2027 paint trends, why cool gray is out, and her top rule for avoiding the biggest color-picking mistake.",
+      "published": "2026-12-26T13:05:00+00:00",
+      "fetched": "2026-12-26T17:20:40.128134+00:00"
+    },
+    {
+      "id": "235a2618962e01d3",
+      "title": "Comeback Kings: 9 Cities That Felt a Housing Market Rebound in 2026",
+      "link": "https://www.realtor.com/news/trends/metro-housing-markets-rebounded-2026/",
+      "source": "Realtor.com News",
+      "category": "real-estate",
+      "summary": "Many of these markets had major booms during the pandemic, with double-digit price growth between 2020 and 2022. Now, markets are balancing.",
+      "published": "2026-12-26T12:34:00+00:00",
+      "fetched": "2026-12-26T17:20:40.128152+00:00"
+    },
     {
       "id": "aa04dbda417c97fc",
       "title": "New Details Emerge 9 Years After Billionaire Couple Were Found Dead at Showing of Their $7M Mansion",
@@ -1462,46 +1502,6 @@
       "summary": "The situation is particularly dire on the island’s north fork, where a Mattituck beach is shrinking due to man-made barriers.",
       "published": "2026-12-16T21:35:56+00:00",
       "fetched": "2026-12-17T03:38:50.115500+00:00"
-    },
-    {
-      "id": "8dfad676d2cc24ba",
-      "title": "Jason and Kylie Kelce Reveal They Have a No-Screen Household—As Uncle Travis Kelce Recommends an Alternative for Concerned Parents",
-      "link": "https://www.realtor.com/news/sports/jason-kylie-kelce-no-screen-household-travis-kelce-parenting-recommendation/",
-      "source": "Realtor.com News",
-      "category": "real-estate",
-      "summary": "Kylie Kelce joined the NFL brothers on an episode of their podcast where they weighed in on the effects screen time has on children.",
-      "published": "2026-12-16T20:55:13+00:00",
-      "fetched": "2026-12-17T03:38:50.115524+00:00"
-    },
-    {
-      "id": "4ba6005d30712a06",
-      "title": "‘Shark Tank’ Star Barbara Corcoran Reveals She Took Control of Her Household Finances Because Her Husband Is ‘Bad at Making Money’",
-      "link": "https://www.realtor.com/news/celebrity-real-estate/shark-tank-star-barbara-corcoran-took-control-household-finances-husband/",
-      "source": "Realtor.com News",
-      "category": "real-estate",
-      "summary": "The 77-year-old real estate mogul, who sold her brokerage for $66 million in 2001, opened up about her relationship with Higgins.",
-      "published": "2026-12-16T20:14:31+00:00",
-      "fetched": "2026-12-16T20:28:07.527335+00:00"
-    },
-    {
-      "id": "c51b9cf680deeaa1",
-      "title": "Johnny Depp Gives ‘Unrestricted Access to His Life’ in New Documentary—Inside the Actor’s Property Portfolio",
-      "link": "https://www.realtor.com/news/celebrity-real-estate/johnny-depp-documentary-netflix-property-portfolio/",
-      "source": "Realtor.com News",
-      "category": "real-estate",
-      "summary": "The actor is sharing an unprecedented look into his personal life in an upcoming four-part Netflix documentary.",
-      "published": "2026-12-16T20:10:41+00:00",
-      "fetched": "2026-12-16T20:28:07.527360+00:00"
-    },
-    {
-      "id": "89fe20cf09fbc9be",
-      "title": "5 Money Moves Retired Homeowners Should Make Before the End of the Year",
-      "link": "https://www.realtor.com/advice/finance/money-moves-retired-homeowners-end-of-year/",
-      "source": "Realtor.com News",
-      "category": "real-estate",
-      "summary": "As the end of the year approaches, make sure your finances are in order.",
-      "published": "2026-12-16T19:53:21+00:00",
-      "fetched": "2026-12-16T20:28:07.527375+00:00"
     }
   ]
 }
