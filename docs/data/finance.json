@@ -1,8 +1,38 @@
 {
   "category": "finance",
-  "updated": "2026-12-26T17:20:37.116631+00:00",
+  "updated": "2026-12-26T21:07:48.240285+00:00",
   "count": 150,
   "items": [
+    {
+      "id": "a7949dbb98d81761",
+      "title": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
+      "link": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
+      "source": "MarketWatch Top Stories",
+      "category": "finance",
+      "summary": "“I cannot get my head around spending.”",
+      "published": "2026-12-26T19:15:00+00:00",
+      "fetched": "2026-12-26T21:07:47.541863+00:00"
+    },
+    {
+      "id": "577404edb309459c",
+      "title": "‘I’m so stressed’: My wife wants to buy a $450,000 home, but we have three children and only $80,000 in cash. Who’s right?",
+      "link": "https://www.marketwatch.com/story/im-so-stressed-my-wife-wants-to-buy-a-450-000-home-but-we-have-three-children-and-only-80-000-in-cash-whos-right-1efa0ef6?mod=mw_rss_topstories",
+      "source": "MarketWatch Top Stories",
+      "category": "finance",
+      "summary": "“She makes $40,000 a year, and I make close to $150,000.”",
+      "published": "2026-12-26T18:12:00+00:00",
+      "fetched": "2026-12-26T21:07:47.541923+00:00"
+    },
+    {
+      "id": "a7d9de5296fb3412",
+      "title": "Gifting $19,000 tax-free sounds simple — until family expectations and strings attached get in the way",
+      "link": "https://www.marketwatch.com/story/gifting-19-000-tax-free-sounds-simple-until-family-expectations-and-strings-attached-get-in-the-way-fc0ad235?mod=mw_rss_topstories",
+      "source": "MarketWatch Top Stories",
+      "category": "finance",
+      "summary": "Giving annual cash gifts is a common part of retirement planning, but proceed with caution.",
+      "published": "2026-12-26T17:56:00+00:00",
+      "fetched": "2026-12-26T21:07:47.541971+00:00"
+    },
     {
       "id": "325e15d5514f597e",
       "title": "3 reasons this is a great time to buy stocks — and 3 stocks that insiders love",
@@ -1472,36 +1502,6 @@
       "summary": "“Her employer does not offer any retirement plan.”",
       "published": "2026-12-22T20:45:00+00:00",
       "fetched": "2026-12-22T22:32:59.767300+00:00"
-    },
-    {
-      "id": "ff2b8045b436bfa3",
-      "title": "Moderna is leading the S&P 500 this year. Here’s what next for its personalized cancer vaccine.",
-      "link": "https://www.marketwatch.com/story/moderna-is-this-years-top-stock-heres-what-next-for-its-personalized-cancer-vaccine-08fabd3c?mod=mw_rss_topstories",
-      "source": "MarketWatch Top Stories",
-      "category": "finance",
-      "summary": "U.S. regulators are expected to decide whether to approve the experimental cancer vaccine by June of next year.",
-      "published": "2026-12-22T20:19:00+00:00",
-      "fetched": "2026-12-22T22:32:59.767332+00:00"
-    },
-    {
-      "id": "80871f164d2c2720",
-      "title": "‘The house feels hostile as we age’: We spent $35,000 making our ‘forever’ home safe for our retirement",
-      "link": "https://www.marketwatch.com/story/the-house-feels-hostile-as-we-age-we-spent-35-000-making-our-forever-home-safe-for-our-retirement-dc9fb13f?mod=mw_rss_topstories",
-      "source": "MarketWatch Top Stories",
-      "category": "finance",
-      "summary": "Our home of 30 years isn’t meant for aging in place, but we can’t afford to leave it.",
-      "published": "2026-12-22T19:32:00+00:00",
-      "fetched": "2026-12-22T22:32:59.767363+00:00"
-    },
-    {
-      "id": "c34067103626315d",
-      "title": "‘Jarring’ new forecast shows Social Security’s insolvency arriving even earlier in 2032, with deeper cuts",
-      "link": "https://www.marketwatch.com/story/social-security-could-run-out-of-money-sooner-than-expected-heres-how-much-your-monthly-check-could-get-cut-75aefee5?mod=mw_rss_topstories",
-      "source": "MarketWatch Top Stories",
-      "category": "finance",
-      "summary": "Benefits would be cut by 25%, or more than $500 a month, new forecast shows",
-      "published": "2026-12-22T19:13:00+00:00",
-      "fetched": "2026-12-22T22:32:59.767390+00:00"
     }
   ]
 }
