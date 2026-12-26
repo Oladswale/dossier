@@ -1,8 +1,18 @@
 {
   "category": "entertainment",
-  "updated": "2026-12-26T03:31:11.370730+00:00",
+  "updated": "2026-12-26T11:59:48.045247+00:00",
   "count": 150,
   "items": [
+    {
+      "id": "3ddd42600ec6c55b",
+      "title": "Shah Rukh Khan’s ‘King’ to Lose Sequence Following Legal Notice, Runtime Also Reduced",
+      "link": "https://variety.com/2026/film/news/shah-rukh-khan-king-lose-sequence-shorter-runtime-1236984527/",
+      "source": "Variety",
+      "category": "entertainment",
+      "summary": "Bollywood star Shah Rukh Khan s action thriller King is losing a sequence two days after opening in theaters, with Indian media reports identifying it as a fight set around the Hindu festival of Durga Puja that had drawn religious objections. Director Siddharth Anand announced the change on X on Saturday. He did not name the [ ]",
+      "published": "2026-12-26T11:05:10+00:00",
+      "fetched": "2026-12-26T11:59:47.761270+00:00"
+    },
     {
       "id": "eb15ea4e52a4209c",
       "title": "From Abercrombie to Zappos, These Boxing Day Sales Offer Up to 75% Off Online",
@@ -1492,16 +1502,6 @@
       "summary": "The Brazilian guitarist was diagnosed with the disease in 2024, which has impacted his ability to play guitar",
       "published": "2026-12-21T20:44:57+00:00",
       "fetched": "2026-12-21T23:51:43.549327+00:00"
-    },
-    {
-      "id": "9789a58ba8939c3a",
-      "title": "Frankie Valli’s Cause of Death Revealed",
-      "link": "https://www.rollingstone.com/music/music-news/frankie-valli-cause-of-death-revealed-1235681073/",
-      "source": "Rolling Stone",
-      "category": "entertainment",
-      "summary": "The legendary Four Seasons crooner died from pneumonia, a rep confirms to Rolling Stone",
-      "published": "2026-12-21T20:33:23+00:00",
-      "fetched": "2026-12-21T23:51:43.549345+00:00"
     }
   ]
 }
