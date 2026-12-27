@@ -1,8 +1,38 @@
 {
   "category": "entertainment",
-  "updated": "2026-12-26T21:08:02.130629+00:00",
+  "updated": "2026-12-27T02:59:17.136118+00:00",
   "count": 150,
   "items": [
+    {
+      "id": "097867c22308c90d",
+      "title": "‘Harry Potter’ Divides Critics: HBO’s Series Is Both a Reboot ‘Worth Embracing’ and an ‘Emotionally, Artistically Empty Void’ That ‘Never Once Justifies Its Existence’",
+      "link": "https://variety.com/2026/tv/news/harry-potter-divides-critics-hbo-series-reviews-1236984662/",
+      "source": "Variety",
+      "category": "entertainment",
+      "summary": "Christmas Day brought the unveiling of the first two episodes of HBO’s highly anticipated “Harry Potter” series, which, as one might expect, has also drawn a mixed bag of opinions, analysis and praise from TV critics. The show, touted as a more book-true adaptation that will dedicate each season to one of J.K. Rowling’s seven [ ]",
+      "published": "2026-12-27T00:48:40+00:00",
+      "fetched": "2026-12-27T02:59:16.970006+00:00"
+    },
+    {
+      "id": "e4d63ffb8e651d74",
+      "title": "Jamie Dornan Had Dinner With Robert Pattinson Before ‘Fifty Shades of Grey’ Was Released and Asked Him: ‘Why Didn’t You Just Do It?’",
+      "link": "https://variety.com/2026/film/news/jamie-dornan-robert-pattinson-fifty-shades-of-grey-1236984634/",
+      "source": "Variety",
+      "category": "entertainment",
+      "summary": "A certain generation of fans might best know Jamie Dornan for his role as Christian Grey in the “50 Shades” trilogy, but the actor is opening up about feeling “bamboozled” by the role — and why he told Robert Pattinson he should’ve played the fictional billionaire in the films. While appearing on a recent episode [ ]",
+      "published": "2026-12-26T22:28:28+00:00",
+      "fetched": "2026-12-27T02:59:16.970064+00:00"
+    },
+    {
+      "id": "cf5a49e5c9f11a96",
+      "title": "Elizabeth Debicki on Slapping Brad Pitt in ‘The Further Mis-Adventures of Cliff Booth,’ the NSFW Moment She Improvised and Bonding With David Fincher Over ’70s Cinema Heroines",
+      "link": "https://variety.com/2026/film/features/elizabeth-debicki-brad-pitt-slap-cliff-booth-romance-ending-1236984605/",
+      "source": "Variety",
+      "category": "entertainment",
+      "summary": "Two-thirds of the way through David Fincher’s “The Further Mis-Adventures of Cliff Booth,” Variety makes a cameo. Elizabeth Debicki’s ultrachic movie critic-turned-talent agent Karen Crosby attends a movie premiere at the historic Fox Westwood Village Theatre, and she’s captured in the background of a dozen images snapped for our magazine’s party pages. Shutter flash: there’s [ ]",
+      "published": "2026-12-26T21:47:25+00:00",
+      "fetched": "2026-12-27T02:59:16.970121+00:00"
+    },
     {
       "id": "c7ff14599594923e",
       "title": "Doja Cat Surprise Releases ‘Girljunk Mixtape,’ Collection of 20 Unreleased Songs",
@@ -1472,36 +1502,6 @@
       "summary": "If there were a credible list being made for the Seven Wonders of the Musical World, one clear candidate for inclusion ought to be the thing that happens when Jess Wolfe s and Holly Laessig s vocals meld, forming the singular voice that is Lucius. Unison singing is 100% their thing, not to be confused with harmony [ ]",
       "published": "2026-12-22T03:54:00+00:00",
       "fetched": "2026-12-22T13:01:46.037483+00:00"
-    },
-    {
-      "id": "89ab92f57d4ed46d",
-      "title": "Jay-Z Super Bowl Halftime Performance Teased in New Trailer Narrated by Daughter Rumi Carter",
-      "link": "https://variety.com/2026/music/news/jay-z-super-bowl-performance-rumi-carter-1236982223/",
-      "source": "Variety",
-      "category": "entertainment",
-      "summary": "Jay-Z’s forthcoming Super Bowl Halftime Show has gotten its first trailer, narrated by none other than he and Beyoncé’s 9-year-old daughter Rumi Carter. The black-and-white teaser, shot at the Marcy Projects, the public housing complex in Brooklyn where the rapper grew up, ends on a car with an open trunk filled entirely with CDs of [ ]",
-      "published": "2026-12-22T03:38:18+00:00",
-      "fetched": "2026-12-22T04:31:15.976083+00:00"
-    },
-    {
-      "id": "5cad9e49691c36a5",
-      "title": "Britney Spears Urges People to ‘Leave Justin Alone’ Over ‘Timberlake’ Docuseries",
-      "link": "https://www.rollingstone.com/music/music-news/britney-spears-justin-timberlake-docuseries-defense-1235681413/",
-      "source": "Rolling Stone",
-      "category": "entertainment",
-      "summary": "Spears defended her ex after he addressed her abortion and cheating allegations on camera",
-      "published": "2026-12-22T02:53:11+00:00",
-      "fetched": "2026-12-22T04:31:16.062330+00:00"
-    },
-    {
-      "id": "69165aa174423f0f",
-      "title": "Gene Jankowski, Former CBS Broadcast Group President Who Championed Hits Like ‘Dallas,’ Dies at 92",
-      "link": "https://variety.com/2026/tv/news/gene-jankowski-dies-dead-cbs-broadcast-group-president-1236982083/",
-      "source": "Variety",
-      "category": "entertainment",
-      "summary": "Gene Jankowski, who spent more than a decade as the president of the CBS Broadcast Group and nearly 30 years total at the Eye, died Dec. 15 at his home in Gulf Stream, Florida. He was 92.",
-      "published": "2026-12-22T02:00:00+00:00",
-      "fetched": "2026-12-22T04:31:15.976135+00:00"
     }
   ]
 }
