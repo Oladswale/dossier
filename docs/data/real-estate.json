@@ -1,8 +1,38 @@
 {
   "category": "real-estate",
-  "updated": "2026-12-27T12:12:56.364657+00:00",
+  "updated": "2026-12-27T21:37:27.008786+00:00",
   "count": 150,
   "items": [
+    {
+      "id": "5ad2789f149f1207",
+      "title": "Hollywood’s Biggest Real Estate Legal Battles of 2026: Inside the Property Disputes That Rocked the A-List",
+      "link": "https://www.realtor.com/news/celebrity-real-estate/hollywood-biggest-real-estate-legal-battles-of-2026-inside-property-lawsuits/",
+      "source": "Realtor.com News",
+      "category": "real-estate",
+      "summary": "While some celebrities spent the past year expanding their empires, others found themselves embroiled in court proceedings.",
+      "published": "2026-12-27T16:14:00+00:00",
+      "fetched": "2026-12-27T21:37:27.008165+00:00"
+    },
+    {
+      "id": "844cf8ac21254f85",
+      "title": "Rare Geodesic Dome in the Adirondacks Comes With 15 Acres—and a Big Fixer-Upper Catch",
+      "link": "https://www.realtor.com/news/unique-homes/geodesic-dome-home-for-sale-johnsburg-ny-adirondacks/",
+      "source": "Realtor.com News",
+      "category": "real-estate",
+      "summary": "A solar-powered geodesic dome on 15 acres in Johnsburg, NY, is listed for $289,900. See inside this rare Adirondack fixer-upper.",
+      "published": "2026-12-27T15:30:00+00:00",
+      "fetched": "2026-12-27T21:37:27.008206+00:00"
+    },
+    {
+      "id": "3e7b8096476c90fa",
+      "title": "Surprising Sister Cities Across the Country: How They Found Their International Soulmates",
+      "link": "https://www.realtor.com/news/trends/surprising-international-sister-cities-atlanta/",
+      "source": "Realtor.com News",
+      "category": "real-estate",
+      "summary": "Whether tied by a common name, landmark, or just for fun, sister cities have brought people and communities together for nearly a century.",
+      "published": "2026-12-27T13:13:00+00:00",
+      "fetched": "2026-12-27T21:37:27.008237+00:00"
+    },
     {
       "id": "ee51068d81eed549",
       "title": "Historic 6-Acre Philadelphia Estate Built for Steel Magnate Hits Market for $2.5 Million After Sitting Unoccupied for Decades",
@@ -1472,36 +1502,6 @@
       "summary": "Citing 6.8% mortgage rates and low buyer confidence, the National Association of Realtors forecasts 0% growth for home sales and prices.",
       "published": "2026-12-16T23:04:06+00:00",
       "fetched": "2026-12-17T03:38:50.115421+00:00"
-    },
-    {
-      "id": "ce93e5a12ab3ea15",
-      "title": "Timothée Chalamet and Paul Rudd Once Lived in the Same NYC Building—and There’s a Hilarious Keepsake to Prove It",
-      "link": "https://www.realtor.com/news/celebrity-real-estate/timothee-chalamet-paul-rudd-new-york-city-neighbors/",
-      "source": "Realtor.com News",
-      "category": "real-estate",
-      "summary": "The A-list actors had an unlikely connection after living in the same New York City apartment building, and Chalamet's kept the proof.",
-      "published": "2026-12-16T22:26:34+00:00",
-      "fetched": "2026-12-17T03:38:50.115452+00:00"
-    },
-    {
-      "id": "3597d79ca6b3980d",
-      "title": "He’s Issued Over $100 Million in Crypto-Backed Mortgages—and Says They’re Built To Withstand Bitcoin’s Crash",
-      "link": "https://www.realtor.com/advice/finance/bitcoin-crash-crypto-backed-mortgages/",
-      "source": "Realtor.com News",
-      "category": "real-estate",
-      "summary": "Bitcoin has lost nearly two-thirds of its value since October 2025, testing crypto mortgages and their protections for homeowners.",
-      "published": "2026-12-16T22:07:14+00:00",
-      "fetched": "2026-12-17T03:38:50.115477+00:00"
-    },
-    {
-      "id": "4c3f2c282f24f2e0",
-      "title": "Beach Erosion Threatens Dozens of Long Island Homes on Exclusive North Fork",
-      "link": "https://www.realtor.com/news/trends/long-island-beaches-erosion-mattituck-homes-threatened/",
-      "source": "Realtor.com News",
-      "category": "real-estate",
-      "summary": "The situation is particularly dire on the island’s north fork, where a Mattituck beach is shrinking due to man-made barriers.",
-      "published": "2026-12-16T21:35:56+00:00",
-      "fetched": "2026-12-17T03:38:50.115500+00:00"
     }
   ]
 }
