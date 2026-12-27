@@ -1,8 +1,18 @@
 {
   "category": "entertainment",
-  "updated": "2026-12-27T02:59:17.136118+00:00",
+  "updated": "2026-12-27T12:12:54.653028+00:00",
   "count": 150,
   "items": [
+    {
+      "id": "cd846dbdc5c33dbc",
+      "title": "‘Mobile Suit Gundam RG Xarx-Zero’ Unveils New Cast in Second Trailer as Franchise Convention Plans English-Interpreted Livestreams",
+      "link": "https://variety.com/2026/tv/news/gundam-rg-xarx-zero-trailer-adds-cast-con-stages-stream-live-1236984719/",
+      "source": "Variety",
+      "category": "entertainment",
+      "summary": "Voice actors Nakamura Yuichi, Sakura Ayane and Ishikawa Yui have joined the cast of Mobile Suit Gundam RG Xarx-Zero, an upcoming anime series in Japan s long-running giant robot franchise, which has released its second trailer ahead of an April 2027 premiere. Producer Bandai Namco Filmworks also set out plans to livestream three stage events from [ ]",
+      "published": "2026-12-27T08:49:28+00:00",
+      "fetched": "2026-12-27T12:12:54.381985+00:00"
+    },
     {
       "id": "097867c22308c90d",
       "title": "‘Harry Potter’ Divides Critics: HBO’s Series Is Both a Reboot ‘Worth Embracing’ and an ‘Emotionally, Artistically Empty Void’ That ‘Never Once Justifies Its Existence’",
@@ -1492,16 +1502,6 @@
       "summary": "The clip begins at Marcy Projects, the public housing complex where Jay-Z grew up",
       "published": "2026-12-22T04:31:12+00:00",
       "fetched": "2026-12-22T13:01:46.210550+00:00"
-    },
-    {
-      "id": "121311d42ca3e010",
-      "title": "Lucius Looks Back on Two Decades of Twinned-Out Splendor as ‘A History Worth Repeating’ Tour Hits L.A.’s Largo: Concert Review",
-      "link": "https://variety.com/2026/music/concert-reviews/lucius-concert-review-largo-history-worth-repeating-tour-1236982301/",
-      "source": "Variety",
-      "category": "entertainment",
-      "summary": "If there were a credible list being made for the Seven Wonders of the Musical World, one clear candidate for inclusion ought to be the thing that happens when Jess Wolfe s and Holly Laessig s vocals meld, forming the singular voice that is Lucius. Unison singing is 100% their thing, not to be confused with harmony [ ]",
-      "published": "2026-12-22T03:54:00+00:00",
-      "fetched": "2026-12-22T13:01:46.037483+00:00"
     }
   ]
 }
