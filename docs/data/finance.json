@@ -1,8 +1,38 @@
 {
   "category": "finance",
-  "updated": "2026-12-27T21:37:12.390464+00:00",
+  "updated": "2026-12-28T03:33:27.618236+00:00",
   "count": 150,
   "items": [
+    {
+      "id": "42ad541197bc44a6",
+      "title": "The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates",
+      "link": "https://www.cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html",
+      "source": "CNBC Finance",
+      "category": "finance",
+      "summary": "\"The Federal Reserve, not China, Russia, or anyone else, is our Country's biggest and most dangerous enemy\": Trump",
+      "published": "2026-12-28T02:29:02+00:00",
+      "fetched": "2026-12-28T03:33:27.172427+00:00"
+    },
+    {
+      "id": "2cf2b653e1d5ac3f",
+      "title": "‘I’m tired of being gouged’: Buying an SUV could break my ‘rate lock’ and double my $1,700 car insurance. What can I do?",
+      "link": "https://www.marketwatch.com/story/im-tired-of-being-gouged-buying-an-suv-could-break-my-rate-lock-and-double-my-1-700-car-insurance-what-can-i-do-1638e5f8?mod=mw_rss_topstories",
+      "source": "MarketWatch Top Stories",
+      "category": "finance",
+      "summary": "“We have been under a rate lock with a major car-insurance company for a couple of years.”",
+      "published": "2026-12-28T00:15:00+00:00",
+      "fetched": "2026-12-28T03:33:27.009751+00:00"
+    },
+    {
+      "id": "6064384155892f53",
+      "title": "Ready to retire? Answer these 5 questions to make sure your life after work is a happy one.",
+      "link": "https://www.marketwatch.com/story/ready-to-retire-answer-these-5-questions-to-make-sure-your-life-after-work-is-a-happy-one-ad372f87?mod=mw_rss_topstories",
+      "source": "MarketWatch Top Stories",
+      "category": "finance",
+      "summary": "For decades, the paycheck got you out of bed. Now, you need a new reason.",
+      "published": "2026-12-27T22:56:00+00:00",
+      "fetched": "2026-12-28T03:33:27.009779+00:00"
+    },
     {
       "id": "bb3ee94cfcaa42ad",
       "title": "APC Accuses Peter Obi of Dodging Questions Over Asset Declaration",
@@ -1472,36 +1502,6 @@
       "summary": "The latest CBN data showed the euro-to-Naira rate at N1,495/€1 amid high demand for foreign exchange in the Nigerian currency market. The post Euro holds near N1,495/€1 as Naira year-end liquidity shapes cross-border trade appeared first on Nairametrics .",
       "published": "2026-12-23T11:14:04+00:00",
       "fetched": "2026-12-23T12:46:00.280943+00:00"
-    },
-    {
-      "id": "51fbfee4bcecc723",
-      "title": "SoftBank’s $200 billion OpenAI bet: Why Masayoshi Son isn’t worried about a dot-com repeat",
-      "link": "https://www.marketwatch.com/story/softbanks-200-billion-openai-bet-why-masayoshi-son-isnt-worried-about-a-dot-com-repeat-21b2e73a?mod=mw_rss_topstories",
-      "source": "MarketWatch Top Stories",
-      "category": "finance",
-      "summary": "Artificial intelligence plus physical robotics is going to be responsible for 40% of the world’s gross domestic product by 2040 and generate around $25 trillion in profits is the sensational forecast by the founder and chief executive of Japan’s SoftBank, Masayoshi San.",
-      "published": "2026-12-23T10:58:00+00:00",
-      "fetched": "2026-12-23T12:45:59.749982+00:00"
-    },
-    {
-      "id": "b87c586173f640f3",
-      "title": "Top 5 sports movies to enjoy with family and friends this Christmas",
-      "link": "https://nairametrics.com/2026/12/23/top-5-sports-movies-to-enjoy-with-family-and-friends-this-christmas/",
-      "source": "Nairametrics",
-      "category": "finance",
-      "summary": "Christmas offers many people a chance to step away from work, spend time with family and friends, and catch up on things they may have put off during the year. For film lovers, it is also an opportunity to settle down with a good movie, whether at home or in the company of others. Sports [ ] The post Top 5 sports movies to enjoy with family and friends this Christmas appeared first on Nairametrics .",
-      "published": "2026-12-23T10:57:43+00:00",
-      "fetched": "2026-12-23T12:46:00.280982+00:00"
-    },
-    {
-      "id": "85e568d88ae806d6",
-      "title": "FG set to launch National Poverty Intelligence Lab in January 2027",
-      "link": "https://nairametrics.com/2026/12/23/fg-set-to-launch-national-poverty-intelligence-lab-in-january-2027/",
-      "source": "Nairametrics",
-      "category": "finance",
-      "summary": "The Federal Government will launch the National Poverty Intelligence Lab (NPIL) in January 2027 as part of efforts to strengthen poverty reduction interventions and support President Bola Tinubu’s target of lifting 50 million Nigerians out of poverty. The post FG set to launch National Poverty Intelligence Lab in January 2027 appeared first on Nairametrics .",
-      "published": "2026-12-23T10:42:57+00:00",
-      "fetched": "2026-12-23T12:46:00.281018+00:00"
     }
   ]
 }

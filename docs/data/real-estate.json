@@ -1,6 +1,6 @@
 {
   "category": "real-estate",
-  "updated": "2026-12-27T21:37:27.008786+00:00",
+  "updated": "2026-12-28T03:33:31.396445+00:00",
   "count": 150,
   "items": [
     {
@@ -122,6 +122,26 @@
       "summary": "Three-time Oscar winner Walter Brennan’s historic 300-acre Oregon farm near Wallowa Lake hits the market for $4.1M.",
       "published": "2026-12-25T13:14:00+00:00",
       "fetched": "2026-12-25T22:14:28.198180+00:00"
+    },
+    {
+      "id": "a7ab0e9e54a2181b",
+      "title": "The Lazy Investor’s Guide to Finding Rental Properties",
+      "link": "https://www.biggerpockets.com/blog/rookie-814",
+      "source": "BiggerPockets Blog",
+      "category": "real-estate",
+      "summary": "This is how to find investment properties the lazy way. Many of us work full-time jobs, have kids, or juggle a lot of responsibilities, so we can’t dedicate days each [ ]",
+      "published": "2026-12-25T12:00:37+00:00",
+      "fetched": "2026-12-28T03:33:31.184987+00:00"
+    },
+    {
+      "id": "2ff3e72aa9700c35",
+      "title": "The American Economy Enters Its “Lost Decade”",
+      "link": "https://www.biggerpockets.com/blog/real-estate-1374",
+      "source": "BiggerPockets Blog",
+      "category": "real-estate",
+      "summary": "America could enter what nobody wants—a “lost decade.” No huge gains, no massive price drops, just a slow, stagnating market where inflation eats away at the returns we once thought [ ]",
+      "published": "2026-12-25T12:00:35+00:00",
+      "fetched": "2026-12-28T03:33:31.185018+00:00"
     },
     {
       "id": "7b94cc13b4c28c5a",
@@ -1482,26 +1502,6 @@
       "summary": "Atlanta tops the list of major markets where luxury homebuyers can get the most bang for their buck.",
       "published": "2026-12-17T09:47:00+00:00",
       "fetched": "2026-12-17T11:58:34.000554+00:00"
-    },
-    {
-      "id": "739afc2103261a95",
-      "title": "‘Southern Charm’ Star Rodrigo Reyes Reveals Why He’ll Never Give Up His 1940s Charleston Bungalow—and Shows Off Its Bold Makeover",
-      "link": "https://www.realtor.com/news/celebrity-real-estate/southern-charm-star-rodrigo-reyes-opens-doors-to-charleston-home/",
-      "source": "Realtor.com News",
-      "category": "real-estate",
-      "summary": "Reyes and his fiancé purchased their three-bedroom, two-bathroom residence in 2020.",
-      "published": "2026-12-17T09:32:00+00:00",
-      "fetched": "2026-12-17T11:58:34.000583+00:00"
-    },
-    {
-      "id": "84fa5f75dbaeb106",
-      "title": "Housing Market Isn’t in ‘Recession’ Says NAR—Despite Predicting Zero Growth in 2027",
-      "link": "https://www.realtor.com/news/trends/2027-housing-market-forecast-nar/",
-      "source": "Realtor.com News",
-      "category": "real-estate",
-      "summary": "Citing 6.8% mortgage rates and low buyer confidence, the National Association of Realtors forecasts 0% growth for home sales and prices.",
-      "published": "2026-12-16T23:04:06+00:00",
-      "fetched": "2026-12-17T03:38:50.115421+00:00"
     }
   ]
 }
