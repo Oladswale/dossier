@@ -1,8 +1,138 @@
 {
   "category": "real-estate",
-  "updated": "2026-12-29T14:03:54.338496+00:00",
+  "updated": "2026-12-29T22:54:05.286753+00:00",
   "count": 150,
   "items": [
+    {
+      "id": "5ee882ea2bcdcddd",
+      "title": "American Dream Still Centers on Homeownership—Yet Fewer Think It’s Within Reach",
+      "link": "https://www.realtor.com/news/trends/american-dream-homeownership-within-reach-survey-2026/",
+      "source": "Realtor.com News",
+      "category": "real-estate",
+      "summary": "A survey shows Americans still prize homeownership, but high mortgage rates have left buyers doubtful it is within reach.",
+      "published": "2026-12-29T22:25:10+00:00",
+      "fetched": "2026-12-29T22:54:05.286061+00:00"
+    },
+    {
+      "id": "1015d4cd5e0231c7",
+      "title": "Meghan Markle Offers Rare Glimpse of Her Idyllic British Countryside Life After Spending Christmas at $14.65 Million Montecito Mansion",
+      "link": "https://www.realtor.com/news/celebrity-real-estate/meghan-markle-british-countryside-life-spending-christmas-montecito-mansion/",
+      "source": "Realtor.com News",
+      "category": "real-estate",
+      "summary": "Meghan Markle has shared another glimpse of her idyllic British countryside life after celebrating Christmas at her California mansion.",
+      "published": "2026-12-29T21:27:19+00:00",
+      "fetched": "2026-12-29T22:54:05.286091+00:00"
+    },
+    {
+      "id": "cedee34f0593c25a",
+      "title": "Hollywood’s Real Estate Royalty Revealed: The A-Listers Who Made the Biggest Property Profits of 2026",
+      "link": "https://www.realtor.com/news/celebrity-real-estate/celebrity-real-estate-biggest-home-sale-profits-2026/",
+      "source": "Realtor.com News",
+      "category": "real-estate",
+      "summary": "Discover which A-listers struck real estate gold in 2026 and the lavish homes that earned them millions.",
+      "published": "2026-12-29T19:46:21+00:00",
+      "fetched": "2026-12-29T22:54:05.286115+00:00"
+    },
+    {
+      "id": "00e74122df8d4ee7",
+      "title": "‘Selling Sunset’ Star Bre Tiesi Reveals Plans To Build Her ‘Dream Home’ With Nick Cannon",
+      "link": "https://www.realtor.com/news/reality-tv/selling-sunset-bre-tiesi-building-dream-home-with-nick-cannon/",
+      "source": "Realtor.com News",
+      "category": "real-estate",
+      "summary": "Tiesi revealed that she and Nick Cannon have taken steps toward building a custom home together in a recently-surfaced interview.",
+      "published": "2026-12-29T19:43:20+00:00",
+      "fetched": "2026-12-29T22:54:05.286137+00:00"
+    },
+    {
+      "id": "bc529278616b9bc9",
+      "title": "Can You Still Let Your Home Look ‘Lived In’ Without Hurting Its Value in a Picky Market?",
+      "link": "https://www.realtor.com/advice/sell/home-staging-vs-lived-in-look-selling/",
+      "source": "Realtor.com News",
+      "category": "real-estate",
+      "summary": "Keeping your home tidy while selling is important, yet difficult when you're still living there. Is the 'lived in' look a deal breaker?",
+      "published": "2026-12-29T19:12:31+00:00",
+      "fetched": "2026-12-29T22:54:05.286159+00:00"
+    },
+    {
+      "id": "8066a2d6e28949b9",
+      "title": "EXCLUSIVE: Whitney Way Thore Catches Fiancé Rearranging Her Charlotte Apartment—‘I Hate This!’",
+      "link": "https://www.realtor.com/news/reality-tv/my-big-fat-fabulous-life-clip-whitney-aparment/",
+      "source": "Realtor.com News",
+      "category": "real-estate",
+      "summary": "Thore, 42, is rendered speechless by the rogue design moves Beaudoin immediately made upon moving into their Charlotte, NC, apartment.",
+      "published": "2026-12-29T19:05:16+00:00",
+      "fetched": "2026-12-29T22:54:05.286179+00:00"
+    },
+    {
+      "id": "ddb47c934d0be36e",
+      "title": "Infamous San Francisco Squatter Mansion Sells at Auction For $3.9 Million",
+      "link": "https://www.realtor.com/news/trends/san-francisco-squatter-mansion-sea-cliff-auction-sold/",
+      "source": "Realtor.com News",
+      "category": "real-estate",
+      "summary": "A mansion at the center of a yearlong squatter battle finally has new ownership.",
+      "published": "2026-12-29T18:13:21+00:00",
+      "fetched": "2026-12-29T22:54:05.286197+00:00"
+    },
+    {
+      "id": "7808ab396a086702",
+      "title": "Over 600,000 East Coast Homes Lose Power in Nor’easter, With Thousands Still in the Dark",
+      "link": "https://www.realtor.com/news/trends/east-coast-homes-power-outage-map-noreaster-december-2026/",
+      "source": "Realtor.com News",
+      "category": "real-estate",
+      "summary": "A powerful nor’easter has kept homeowners across the Northeast in the dark, with some potentially living without power for days to come.",
+      "published": "2026-12-29T17:13:54+00:00",
+      "fetched": "2026-12-29T22:54:05.286219+00:00"
+    },
+    {
+      "id": "1057268e39caf83d",
+      "title": "Nancy Guthrie’s Son-in-Law Reveals New Details About Their Final Moments Inside Her Arizona Home Before Her Disappearance",
+      "link": "https://www.realtor.com/news/celebrity-real-estate/nancy-guthrie-son-in-law-reveals-details-inside-home-hours-before-kidnapping/",
+      "source": "Realtor.com News",
+      "category": "real-estate",
+      "summary": "Nancy Guthrie's son-in-law has revealed new details about their final moments together inside her Arizona home before she vanished.",
+      "published": "2026-12-29T16:52:37+00:00",
+      "fetched": "2026-12-29T22:54:05.286240+00:00"
+    },
+    {
+      "id": "6940551f9c23a12f",
+      "title": "Heather Rae El Moussa Shares Adorable Glimpse Inside Blended Family Life as Son Tristan Enjoys Sleepover With Christina Haack’s Son Hudson",
+      "link": "https://www.realtor.com/news/reality-tv/heather-rae-el-moussa-christina-haack-sons-sleepover-blended-family/",
+      "source": "Realtor.com News",
+      "category": "real-estate",
+      "summary": "Heather Rae El Moussa offered a glimpse inside her blended family life as her son, Tristan, enjoyed a sleepover with Christina Haack's son.",
+      "published": "2026-12-29T16:02:48+00:00",
+      "fetched": "2026-12-29T22:54:05.286262+00:00"
+    },
+    {
+      "id": "386ff13e2dc41708",
+      "title": "Wildfire on Hawaii’s Big Island Races Toward Homes, Forcing Hundreds To Evacuate",
+      "link": "https://www.realtor.com/news/real-estate-news/hawaii-kona-wildfire-evacuation-orders-map/",
+      "source": "Realtor.com News",
+      "category": "real-estate",
+      "summary": "An uncontained brush fire has destroyed 140 acres on Hawaii's largest island, and led to the evacuation of hundreds of residents.",
+      "published": "2026-12-29T16:00:46+00:00",
+      "fetched": "2026-12-29T22:54:05.286282+00:00"
+    },
+    {
+      "id": "232c714351ee9c4d",
+      "title": "Home Value Growth Loses Momentum, but Chicago Defies the Slowdown",
+      "link": "https://www.realtor.com/news/trends/home-prices-values-case-shiller-index-october-2026/",
+      "source": "Realtor.com News",
+      "category": "real-estate",
+      "summary": "Home price growth edged down to 1.9% in October, even as inflation slightly eased.",
+      "published": "2026-12-29T15:21:38+00:00",
+      "fetched": "2026-12-29T22:54:05.286297+00:00"
+    },
+    {
+      "id": "b9aa98b7dad4d92a",
+      "title": "Elizabeth Hurley and Billy Ray Cyrus Share Rare Glimpse Inside Their Los Angeles Christmas Celebrations With Blended Family",
+      "link": "https://www.realtor.com/news/celebrity-real-estate/elizabeth-hurley-billy-ray-cyrus-inside-los-angeles-christmas-celebrations-with-family/",
+      "source": "Realtor.com News",
+      "category": "real-estate",
+      "summary": "Hurley, 61, took to Instagram on Dec. 27 to offer a glimpse into the couple's holiday festivities.",
+      "published": "2026-12-29T14:53:53+00:00",
+      "fetched": "2026-12-29T22:54:05.286317+00:00"
+    },
     {
       "id": "2029839b16fb2e62",
       "title": "This Is a Bigger Risk to the Housing Market Than We Realize",
@@ -32,6 +162,16 @@
       "summary": "Parents saving to help their kids buy homes may be overlooking how their children’s ongoing housing costs could threaten their retirement.",
       "published": "2026-12-29T09:48:00+00:00",
       "fetched": "2026-12-29T14:03:54.337849+00:00"
+    },
+    {
+      "id": "9e46b8fa3aa50ae6",
+      "title": "Oahu’s Red-Hot Oceanfront Market Just Listed a $56.5 Million 2-Home Compound in Honolulu",
+      "link": "https://www.realtor.com/news/unique-homes/honolulu-compound-2-parcels-2-homes-direct-beach-most-expensive/",
+      "source": "Realtor.com News",
+      "category": "real-estate",
+      "summary": "Among the most expensive homes listed this week is a Honolulu compound made up of two parcels, two homes, and direct beach access.",
+      "published": "2026-12-29T09:32:00+00:00",
+      "fetched": "2026-12-29T22:54:05.286348+00:00"
     },
     {
       "id": "9822005340090670",
@@ -132,6 +272,16 @@
       "summary": "The reality TV sensation, 28, took to Instagram to reveal that she had purchased a property for her mother, Felicia McLaurin.",
       "published": "2026-12-28T17:19:26+00:00",
       "fetched": "2026-12-29T01:19:00.685428+00:00"
+    },
+    {
+      "id": "4c6d53ea97188a14",
+      "title": "South Florida Prepares for Potential Wave of Refugees After U.S. Missile Strikes on Cuba",
+      "link": "https://www.realtor.com/news/real-estate-news/cuba-military-strike-miami-housing-refugees/",
+      "source": "Realtor.com News",
+      "category": "real-estate",
+      "summary": "Miami leaders have been planning for demonstrations as well as an influx of refugees as tensions between the U.S. and Cuba ratchet up.",
+      "published": "2026-12-28T17:10:55+00:00",
+      "fetched": "2026-12-29T22:54:05.286427+00:00"
     },
     {
       "id": "1af05a397130a0e9",
@@ -1352,156 +1502,6 @@
       "summary": "Taylor has revealed what he believes sparked the devastating fire that reduced his longtime Massachusetts home to ashes earlier this month.",
       "published": "2026-12-18T18:05:20+00:00",
       "fetched": "2026-12-18T21:21:03.479327+00:00"
-    },
-    {
-      "id": "99fb2b8f2b9acb94",
-      "title": "Inside Rob Gronkowski’s Wildly Frugal NFL Rookie Lifestyle That Helped Him Build $45 Million Net Worth—and $13 Million Property Portfolio",
-      "link": "https://www.realtor.com/news/sports/rob-gronkowski-net-worth-homes-nfl/",
-      "source": "Realtor.com News",
-      "category": "real-estate",
-      "summary": "Gronkowski spent the first years of his NFL career living a frugal lifestyle that helped him amass an impressive property portfolio.",
-      "published": "2026-12-18T17:39:00+00:00",
-      "fetched": "2026-12-18T21:21:03.479356+00:00"
-    },
-    {
-      "id": "54f0d4fddd47391c",
-      "title": "Nick Cannon Gets Candid About Mariah Carey and the Chaos of Raising 12 Kids Across Multiple Homes in Netflix’s ‘Raising the Cannons’",
-      "link": "https://www.realtor.com/news/reality-tv/nick-cannon-the-drama-of-raising-kids-homes-netflix-raising-the-cannons/",
-      "source": "Realtor.com News",
-      "category": "real-estate",
-      "summary": "In “Raising the Cannons,” which premiered on Dec. 18, the father of 12 gives viewers a glimpse of home life with his blended family.",
-      "published": "2026-12-18T15:56:00+00:00",
-      "fetched": "2026-12-18T16:58:36.850111+00:00"
-    },
-    {
-      "id": "e4ea1192b28e5ef7",
-      "title": "‘The Gotti Files’ To Share Unseen Home Videos From Infamous Crime Family—Inside John Gotti’s Surprisingly Modest Home",
-      "link": "https://www.realtor.com/news/celebrity-real-estate/john-gotti-new-york-home-the-gotti-files/",
-      "source": "Realtor.com News",
-      "category": "real-estate",
-      "summary": "The family is often associated with the lavish mansion from \"Growing Up Gotti,\" but John Gotti spent his life in a much simpler dwelling.",
-      "published": "2026-12-18T15:46:00+00:00",
-      "fetched": "2026-12-18T16:58:36.850138+00:00"
-    },
-    {
-      "id": "f3d9dc08eebb9b05",
-      "title": "Mortgage Calculator: Here’s How Much You Need To Buy a $430K Home at a 7.15% Rate",
-      "link": "https://www.realtor.com/advice/finance/mortgage-payment-calculator-afford-december-17/",
-      "source": "Realtor.com News",
-      "category": "real-estate",
-      "summary": "Mortgage rates are starting to fall, a great sign that the winter buying season could be profitable for eager buyers.",
-      "published": "2026-12-18T14:58:00+00:00",
-      "fetched": "2026-12-18T16:58:36.850157+00:00"
-    },
-    {
-      "id": "1b291cfe9f7a5d0b",
-      "title": "How to Become a Real Estate Developer Without Moving to Memphis",
-      "link": "https://www.biggerpockets.com/blog/how-to-become-a-real-estate-developer",
-      "source": "BiggerPockets Blog",
-      "category": "real-estate",
-      "summary": "How to become a real estate developer from out of state: we ran the math on a Memphis build-to-rent deal with $33,740 in and a $430,000 appraisal.",
-      "published": "2026-12-18T14:19:20+00:00",
-      "fetched": "2026-12-18T16:58:36.681222+00:00"
-    },
-    {
-      "id": "96d847e6f171cdfb",
-      "title": "Deal Diary: How Conner Kinney Used Seller Financing to Buy 68 Units by Age 23",
-      "link": "https://www.biggerpockets.com/blog/deal-diary-conner-kinney",
-      "source": "BiggerPockets Blog",
-      "category": "real-estate",
-      "summary": "Conner Kinney bought his first duplex for $235,000 with $20,000 down and seller financing at 5%. Here's how he scaled to 68 rental units by age 23.",
-      "published": "2026-12-18T14:17:26+00:00",
-      "fetched": "2026-12-18T16:58:36.681246+00:00"
-    },
-    {
-      "id": "0b7eb747c2504b06",
-      "title": "Home Prices Finally Catch Up to Reality | Dec. 2026 Housing Market Update",
-      "link": "https://www.biggerpockets.com/blog/real-estate-1371",
-      "source": "BiggerPockets Blog",
-      "category": "real-estate",
-      "summary": "The Federal Reserve just raised rates, the median home price in the U.S. just went negative, and buyers are walking away in droves. The essential ingredients for a housing market [ ]",
-      "published": "2026-12-18T12:00:30+00:00",
-      "fetched": "2026-12-18T16:58:36.681268+00:00"
-    },
-    {
-      "id": "204bb886ace0e529",
-      "title": "Live in It Now, Rent It Later? A Rookie’s First-Rental Plan (Rookie Reply)",
-      "link": "https://www.biggerpockets.com/blog/rookie-811",
-      "source": "BiggerPockets Blog",
-      "category": "real-estate",
-      "summary": "Not every deal that feels safe is the right fit for your goals. Before you buy, it pays to stress-test the assumptions behind future rent growth, tax savings, and bargain [ ]",
-      "published": "2026-12-18T12:00:09+00:00",
-      "fetched": "2026-12-18T16:58:36.681289+00:00"
-    },
-    {
-      "id": "50402a3c725c2321",
-      "title": "Beyond Silicon Valley: The Surprising Luxury Markets Courting Newly Minted AI Millionaires",
-      "link": "https://www.realtor.com/news/trends/surprising-luxury-markets-courting-new-ai-millionaires/",
-      "source": "Realtor.com News",
-      "category": "real-estate",
-      "summary": "These tech millionaires and billionaires are expanding their real estate portfolios into luxury markets beyond California.",
-      "published": "2026-12-18T10:00:00+00:00",
-      "fetched": "2026-12-18T11:40:46.744878+00:00"
-    },
-    {
-      "id": "03a4a3c0f5f6cb22",
-      "title": "I Quit Corporate Law To Build a 30-Lot Tiny-Home Village for $350K—Here’s How I Replaced My Paycheck",
-      "link": "https://www.realtor.com/news/first-person/quit-job-to-build-poplar-creek-tiny-home-village/",
-      "source": "Realtor.com News",
-      "category": "real-estate",
-      "summary": "Burned out as a corporate lawyer, Dedria Kolb bought land for $359K to build a 30-lot tiny-home village and replace her corporate paycheck.",
-      "published": "2026-12-18T09:47:00+00:00",
-      "fetched": "2026-12-18T11:40:46.744922+00:00"
-    },
-    {
-      "id": "2cdd38941cccdc3d",
-      "title": "EXCLUSIVE: Singer Børns Sells His Los Angeles Bungalow for $1.3 Million—Just 2 Years After Snapping It Up",
-      "link": "https://www.realtor.com/news/celebrity-real-estate/singer-borns-sells-los-angeles-home-two-years-after-buying-it/",
-      "source": "Realtor.com News",
-      "category": "real-estate",
-      "summary": "The musician, whose real name is Garrett Borns, snapped up the three-bedroom, two-bathroom dwelling in 2024.",
-      "published": "2026-12-17T21:58:14+00:00",
-      "fetched": "2026-12-18T02:52:58.614162+00:00"
-    },
-    {
-      "id": "7c3acaae8bcd4781",
-      "title": "Joanna Gaines Teases Plans To Turn Her 40-Acre Texas Farm Into a ‘Family Compound’ for Her 5 Kids",
-      "link": "https://www.realtor.com/news/reality-tv/joanna-gaines-build-a-family-compound-for-five-children/",
-      "source": "Realtor.com News",
-      "category": "real-estate",
-      "summary": "The couple teased the idea of building a compound for their five children to reside on at their 40-acre Texas property.",
-      "published": "2026-12-17T21:47:19+00:00",
-      "fetched": "2026-12-18T02:52:58.614191+00:00"
-    },
-    {
-      "id": "d75d141fd84bfd28",
-      "title": "Kim Kardashian Reunites with Kanye West for Son Saint’s 11th Birthday—After Revealing ‘Open-Door Policy’ to Maintain Rapper’s Relationship with Kids",
-      "link": "https://www.realtor.com/news/celebrity-real-estate/kim-kardashian-kanye-west-reunion-son-saint-birthday-party/",
-      "source": "Realtor.com News",
-      "category": "real-estate",
-      "summary": "The Skims founder has said she has extended an open invitation for her ex to spend time with the children within her California home.",
-      "published": "2026-12-17T21:45:00+00:00",
-      "fetched": "2026-12-18T02:52:58.614214+00:00"
-    },
-    {
-      "id": "f79ebcb7b2fb1e03",
-      "title": "Everything You Need To Know About the ‘Home Alone’ House—and Whether the McCallisters Could Afford It Today",
-      "link": "https://www.realtor.com/news/celebrity-real-estate/where-is-home-alone-house-located-illinois/",
-      "source": "Realtor.com News",
-      "category": "real-estate",
-      "summary": "More than 36 years after the film's release, fans are still fascinated by the gorgeous Georgian Colonial-style house in \"Home Alone.\"",
-      "published": "2026-12-17T21:40:22+00:00",
-      "fetched": "2026-12-18T02:52:58.614235+00:00"
-    },
-    {
-      "id": "bebeb13946536e76",
-      "title": "San Francisco Tenants Facing Christmas With No Running Water Blame Ex-Con Landlord",
-      "link": "https://www.realtor.com/news/trends/san-fransisco-landlord-darrick-chavis-lawsuit/",
-      "source": "Realtor.com News",
-      "category": "real-estate",
-      "summary": "A landlord who served time in prison for a fraudulent home repair scheme is now accused of leaving his tenants without heat or hot water.",
-      "published": "2026-12-17T21:35:42+00:00",
-      "fetched": "2026-12-18T02:52:58.614253+00:00"
     }
   ]
 }
