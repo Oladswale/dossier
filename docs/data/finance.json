@@ -1,8 +1,38 @@
 {
   "category": "finance",
-  "updated": "2026-12-29T22:53:50.226046+00:00",
+  "updated": "2026-12-30T03:52:13.691627+00:00",
   "count": 150,
   "items": [
+    {
+      "id": "1d918cd16254f996",
+      "title": "My late brother left 70% of his estate to his favorite charities. How can I undo this?",
+      "link": "https://www.marketwatch.com/story/my-brother-left-70-of-his-estate-to-charities-can-i-challenge-these-beneficiary-designations-3130aff3?mod=mw_rss_topstories",
+      "source": "MarketWatch Top Stories",
+      "category": "finance",
+      "summary": "“Both of my brothers have struggled with mental illness throughout their lives.”",
+      "published": "2026-12-30T01:45:00+00:00",
+      "fetched": "2026-12-30T03:52:12.898642+00:00"
+    },
+    {
+      "id": "27b6dd9bb21a8018",
+      "title": "My brother kindly took in our father — but now he’s evicting my sisters from our family home. What can I do?",
+      "link": "https://www.marketwatch.com/story/my-brother-took-in-our-father-now-hes-evicting-my-sisters-from-our-family-home-what-can-i-do-6a3a19cf?mod=mw_rss_topstories",
+      "source": "MarketWatch Top Stories",
+      "category": "finance",
+      "summary": "“He has given them until March 2027 to move out.”",
+      "published": "2026-12-30T00:00:00+00:00",
+      "fetched": "2026-12-30T03:52:12.898676+00:00"
+    },
+    {
+      "id": "6cafe45aa5bbe105",
+      "title": "AI’s top CEOs to face off with new Democratic-led Congress. Why more safety rules could benefit Big Tech.",
+      "link": "https://www.marketwatch.com/story/ais-top-ceos-to-face-off-with-new-democratic-led-congress-why-more-safety-rules-could-benefit-big-tech-4a8c995d?mod=mw_rss_topstories",
+      "source": "MarketWatch Top Stories",
+      "category": "finance",
+      "summary": "Some experts see the coming hearings as just ‘political theater,’ while others say new AI safety regulations could actually help Big Tech by raising costs for their rivals.",
+      "published": "2026-12-29T23:11:00+00:00",
+      "fetched": "2026-12-30T03:52:12.898702+00:00"
+    },
     {
       "id": "7e804636005122fb",
       "title": "Dow and S&P 500 see their first ‘death crosses’ since April 2025",
@@ -1472,36 +1502,6 @@
       "summary": "“My father has diabetes, my mother has arthritis, and neither has long-term-care insurance.”",
       "published": "2026-12-24T19:30:00+00:00",
       "fetched": "2026-12-24T22:15:22.744267+00:00"
-    },
-    {
-      "id": "5711d0debb7b7d25",
-      "title": "SpaceX stands to be the biggest contributor to the AI buildout — and these stocks could benefit",
-      "link": "https://www.marketwatch.com/story/spacex-stands-to-be-the-biggest-contributor-to-the-ai-buildout-and-these-stocks-could-benefit-1d919c16?mod=mw_rss_topstories",
-      "source": "MarketWatch Top Stories",
-      "category": "finance",
-      "summary": "SpaceX’s big spending is key to revving power stocks once more, according to Jefferies analysts.",
-      "published": "2026-12-24T19:08:00+00:00",
-      "fetched": "2026-12-24T22:15:22.744294+00:00"
-    },
-    {
-      "id": "edfe788b3cb3f7aa",
-      "title": "I’m the Secret Santa for an unpopular co-worker. Do I buy him a $25 copy of ‘How to Win Friends and Influence People’?",
-      "link": "https://www.marketwatch.com/story/im-the-secret-santa-for-an-unpopular-coworker-do-i-buy-him-a-25-copy-of-how-to-win-friends-and-influence-people-dfbb0625?mod=mw_rss_topstories",
-      "source": "MarketWatch Top Stories",
-      "category": "finance",
-      "summary": "“All he does is grunt and groan, and give people side-eye and the silent treatment.”",
-      "published": "2026-12-24T19:00:00+00:00",
-      "fetched": "2026-12-24T22:15:22.744320+00:00"
-    },
-    {
-      "id": "5222a75c043b93d1",
-      "title": "Nigeria Customs board approves 90-day amnesty for vehicle importers",
-      "link": "https://nairametrics.com/2026/12/24/nigeria-customs-board-approves-90-day-amnesty-for-vehicle-importers/",
-      "source": "Nairametrics",
-      "category": "finance",
-      "summary": "The Nigeria Customs Service Board (NCSB) has approved a one-time, non-renewable 90-day amnesty to enable owners of vehicles improperly imported into Nigeria to voluntarily regularise their import status through the payment of applicable Customs duties and taxes. The post Nigeria Customs board approves 90-day amnesty for vehicle importers appeared first on Nairametrics .",
-      "published": "2026-12-24T18:46:00+00:00",
-      "fetched": "2026-12-24T22:15:23.140534+00:00"
     }
   ]
 }
