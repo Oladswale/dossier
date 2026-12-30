@@ -1,8 +1,108 @@
 {
   "category": "real-estate",
-  "updated": "2026-12-30T13:15:45.855118+00:00",
+  "updated": "2026-12-30T23:00:26.776685+00:00",
   "count": 150,
   "items": [
+    {
+      "id": "199ceb19caa64107",
+      "title": "Ella Langley Reveals She Moved In With 3 Strangers at Age 20 and Survived on Gas Station Taquitos and Tequila Before Finding Fame",
+      "link": "https://www.realtor.com/news/celebrity-real-estate/ella-langley-nashville-home-three-men-tequila-before-fame/",
+      "source": "Realtor.com News",
+      "category": "real-estate",
+      "summary": "Ella Langley reveals how she moved in with three men at age 20 and survived on tequila and gas station food before achieving fame.",
+      "published": "2026-12-30T21:06:28+00:00",
+      "fetched": "2026-12-30T23:00:26.776035+00:00"
+    },
+    {
+      "id": "d0d27f6ecab3035e",
+      "title": "Kate Gosselin and Son Collin Gosselin Clash Over Where the Kids Spent Christmas",
+      "link": "https://www.realtor.com/news/reality-tv/collin-gosselin-kate-gosselin-family-christmas-at-home/",
+      "source": "Realtor.com News",
+      "category": "real-estate",
+      "summary": "The estranged \"Jon and Kate Plus 8\" family moved out of the Pennsylvania home viewers saw, and members are now spread across the country.",
+      "published": "2026-12-30T20:37:26+00:00",
+      "fetched": "2026-12-30T23:00:26.776063+00:00"
+    },
+    {
+      "id": "27fb102d8cd18e28",
+      "title": "Forget Spring Cleaning—Smart Homeowners Declutter in January",
+      "link": "https://www.realtor.com/advice/home-improvement/how-to-declutter-in-january/",
+      "source": "Realtor.com News",
+      "category": "real-estate",
+      "summary": "Don't wait. The start of the year is the perfect time to take stock and starting decluttering your home.",
+      "published": "2026-12-30T20:01:12+00:00",
+      "fetched": "2026-12-30T23:00:26.776085+00:00"
+    },
+    {
+      "id": "51208be1c9b2c536",
+      "title": "The Iran War Sent Mortgage Rates Back Above 7%. Will U.S. Strikes in Cuba Trigger Another Shock?",
+      "link": "https://www.realtor.com/news/trends/us-strikes-cuba-iran-war-mortgage-rates/",
+      "source": "Realtor.com News",
+      "category": "real-estate",
+      "summary": "Following a U.S. strike against Cuba, potential homebuyers have their eyes on whether more uncertainty will be priced into their interest rates.",
+      "published": "2026-12-30T18:32:40+00:00",
+      "fetched": "2026-12-30T23:00:26.776105+00:00"
+    },
+    {
+      "id": "cd577809fe38f6e1",
+      "title": "Florida Lawyer Freed After 9 Months in Jail Over Legal Battle With His HOA",
+      "link": "https://www.realtor.com/news/trends/florida-lawyer-jailed-after-hoa-dispute-released-after-9-months-in-custody/",
+      "source": "Realtor.com News",
+      "category": "real-estate",
+      "summary": "Bruce Burtoff was jailed after refusing to reveal the identities of two anonymous plaintiffs in a lawsuit against a Florida HOA.",
+      "published": "2026-12-30T17:51:49+00:00",
+      "fetched": "2026-12-30T23:00:26.776125+00:00"
+    },
+    {
+      "id": "72cc6cbe2ad2c75c",
+      "title": "Oakberry Founder Georgios Frangulis Buys Record-Breaking $7.6 Million Hollywood Hills Home: ‘It’s Been My Dream’",
+      "link": "https://www.realtor.com/news/unique-homes/oakberry-founder-georgios-frangulis-hollywood-hills-home/",
+      "source": "Realtor.com News",
+      "category": "real-estate",
+      "summary": "The entrepreneur, who is engaged to tennis star Aryna Sabalenka, snapped up a $7.6 million property in Hollywood Hills.",
+      "published": "2026-12-30T17:26:07+00:00",
+      "fetched": "2026-12-30T23:00:26.776146+00:00"
+    },
+    {
+      "id": "2f5ad4ec522e475f",
+      "title": "Zach Bryan and Wife Samantha Leonard Are Expecting Their First Child—Months After Buying $18 Million Tennessee Estate",
+      "link": "https://www.realtor.com/news/celebrity-real-estate/zach-bryan-samantha-leonard-pregnant-baby-tennessee-home/",
+      "source": "Realtor.com News",
+      "category": "real-estate",
+      "summary": "Zach Bryan and Samantha Leonard are expecting their first child, months after the country star purchased an $18.25 million Tennessee estate.",
+      "published": "2026-12-30T17:17:04+00:00",
+      "fetched": "2026-12-30T23:00:26.776186+00:00"
+    },
+    {
+      "id": "ac845f84e88bf7b7",
+      "title": "Travis Kelce Reveals Sweet Gifts He and Taylor Swift Received for Their Marital Home as They Celebrate First Christmas as Newlyweds",
+      "link": "https://www.realtor.com/news/celebrity-real-estate/travis-kelce-taylor-swift-christmas-gifts-marital-home/",
+      "source": "Realtor.com News",
+      "category": "real-estate",
+      "summary": "Travis Kelce revealed how he and Taylor Swift marked their first Christmas as newlyweds—and shared details of his latest home project.",
+      "published": "2026-12-30T16:06:53+00:00",
+      "fetched": "2026-12-30T23:00:26.776214+00:00"
+    },
+    {
+      "id": "31777f0087f67e77",
+      "title": "Lindsay Clancy Returns to Court Ahead of March Retrial Over Deaths of Her 3 Children Inside Massachusetts Family Home",
+      "link": "https://www.realtor.com/news/trends/lindsay-clancy-trial-jury-deadlock-massachusetts-home/",
+      "source": "Realtor.com News",
+      "category": "real-estate",
+      "summary": "Clancy has returned to court today as her legal team and prosecutors argue a slew of motions ahead of her March 2027 retrial.",
+      "published": "2026-12-30T14:57:00+00:00",
+      "fetched": "2026-12-30T23:00:26.776233+00:00"
+    },
+    {
+      "id": "b317a6a01d2c62ff",
+      "title": "EXCLUSIVE: ‘Selling Sunset’ Star Christine Quinn’s Husband Removes L.A. Home From the Market—Weeks After Slashing Half a Million From the Asking Price",
+      "link": "https://www.realtor.com/news/reality-tv/selling-sunset-christine-quinn-ex-husband-removes-los-angeles-home-from-market/",
+      "source": "Realtor.com News",
+      "category": "real-estate",
+      "summary": "Quinn's ex-husband listed the property for $5.5 million, months later he reduced the price by $500,000 before taking it off the market.",
+      "published": "2026-12-30T13:42:37+00:00",
+      "fetched": "2026-12-30T23:00:26.776255+00:00"
+    },
     {
       "id": "b292e376162debd2",
       "title": "Morgan Housel: This Simple “System” Makes You Wealthy",
@@ -1402,106 +1502,6 @@
       "summary": "Two travel influencers say all-inclusive casino living could cost less than keeping a home. Do the numbers add up?",
       "published": "2026-12-19T11:04:00+00:00",
       "fetched": "2026-12-19T16:06:45.865681+00:00"
-    },
-    {
-      "id": "43e92d408c302e75",
-      "title": "A $100 Billion Chip Plant Is Sparking a Real Estate Boom in America’s Hottest Housing Market",
-      "link": "https://www.realtor.com/news/trends/syracuse-housing-market-2027-micron-chip-plant/",
-      "source": "Realtor.com News",
-      "category": "real-estate",
-      "summary": "Buyers are rushing to get ahead of a hiring boom that could test affordability in America's top housing market for 2027.",
-      "published": "2026-12-18T23:49:42+00:00",
-      "fetched": "2026-12-19T02:49:09.495916+00:00"
-    },
-    {
-      "id": "c41a9d7d5f10eb6e",
-      "title": "How to Get Your Home Ready for a Oregon Winter",
-      "link": "https://www.realtor.com/advice/hyperlocal/oregon-winter-forecast-what-to-expect/",
-      "source": "Realtor.com News",
-      "category": "real-estate",
-      "summary": "Oregon has a good chance of a White Christmas., but what about the rest of the winter season?",
-      "published": "2026-12-18T23:04:00+00:00",
-      "fetched": "2026-12-19T02:49:09.495950+00:00"
-    },
-    {
-      "id": "9eff533749b707cc",
-      "title": "Ellen DeGeneres and Portia de Rossi Step Out for Christmas Shopping in London After Trading California for the English Countryside",
-      "link": "https://www.realtor.com/news/celebrity-real-estate/ellen-degeneres-and-portia-de-rossi-christmas-shopping-london/",
-      "source": "Realtor.com News",
-      "category": "real-estate",
-      "summary": "The former daytime talk show host and her actress wife were spotted enjoying a Christmas shopping outing in London.",
-      "published": "2026-12-18T22:08:16+00:00",
-      "fetched": "2026-12-19T02:49:09.495980+00:00"
-    },
-    {
-      "id": "299d414e84eefc5f",
-      "title": "Roofer Accused of Gambling Away $130K in Homeowners’ Deposits Blames Nigerian Hackers",
-      "link": "https://www.realtor.com/news/trends/roofing-contractor-arrested-wyoming-kyle-staley-gambling/",
-      "source": "Realtor.com News",
-      "category": "real-estate",
-      "summary": "A Wyoming roofer faces seven felony theft charges after allegedly gambling away more than $130,000 paid by homeowners for roof repairs.",
-      "published": "2026-12-18T21:58:27+00:00",
-      "fetched": "2026-12-19T02:49:09.496011+00:00"
-    },
-    {
-      "id": "c7e9f8bc438fee76",
-      "title": "Jonathan Scott Gives a Tour of Festive L.A. Home—Including a Cat-Themed Christmas Tree and a Nod to Zooey Deschanel’s ‘Elf’ Role",
-      "link": "https://www.realtor.com/news/celebrity-real-estate/jonathan-scott-zooey-deschanel-christmas-decor-tour/",
-      "source": "Realtor.com News",
-      "category": "real-estate",
-      "summary": "As expected, the \"Property Brothers\" designer and the \"Elf\" star have an elaborately-decorated home for the holidays.",
-      "published": "2026-12-18T21:44:42+00:00",
-      "fetched": "2026-12-19T02:49:09.496042+00:00"
-    },
-    {
-      "id": "d9256f8050cd8a54",
-      "title": "Prince Harry and Meghan Markle Return to California Ahead of Christmas",
-      "link": "https://www.realtor.com/news/celebrity-real-estate/prince-harry-meghan-markle-return-california-christmas/",
-      "source": "Realtor.com News",
-      "category": "real-estate",
-      "summary": "The Duke and Duchess of Sussex were reportedly planning to spend the holidays in their new U.K. home, but have touched down in California.",
-      "published": "2026-12-18T20:59:58+00:00",
-      "fetched": "2026-12-18T21:21:03.479088+00:00"
-    },
-    {
-      "id": "16d94537a5bb29aa",
-      "title": "Mapped: These 17 States Have Shrinking Populations—the Most Since WWII",
-      "link": "https://www.realtor.com/news/trends/map-states-shrinking-populations-census-2026/",
-      "source": "Realtor.com News",
-      "category": "real-estate",
-      "summary": "This year, 17 states and Washington, DC, lost population ss negative net international migration slowed U.S. growth to a record low.",
-      "published": "2026-12-18T20:55:11+00:00",
-      "fetched": "2026-12-19T02:49:09.496086+00:00"
-    },
-    {
-      "id": "04d26b0191669130",
-      "title": "Mapped: These 17 States Have Shrinking Populations—The Most Since WWII",
-      "link": "https://www.realtor.com/news/trends/map-states-shrinking-populations-census-2026/",
-      "source": "Realtor.com News",
-      "category": "real-estate",
-      "summary": "This year, 17 states and Washington, D.C. lost population ss negative net international migration slowed U.S. growth to a record low.",
-      "published": "2026-12-18T20:55:11+00:00",
-      "fetched": "2026-12-18T21:21:03.479128+00:00"
-    },
-    {
-      "id": "8d783c1ea8de4301",
-      "title": "Marlo Thomas Moved Out of the ‘Beautiful Apartment’ She Resided in With Husband Phil Donahue for 40 Years",
-      "link": "https://www.realtor.com/news/celebrity-real-estate/marlo-thomas-moved-apartment-late-husband-phil-donahue/",
-      "source": "Realtor.com News",
-      "category": "real-estate",
-      "summary": "The actress has moved on to a \"really pretty\" new home after making the difficult decision to leave the apartment they shared for 40 years.",
-      "published": "2026-12-18T20:08:23+00:00",
-      "fetched": "2026-12-18T21:21:03.479161+00:00"
-    },
-    {
-      "id": "fa71fd7a1e279abe",
-      "title": "Taylor Swift’s Former Beverly Hills Estate Where She Penned ‘1989’ Sells for $6.9 Million",
-      "link": "https://www.realtor.com/news/celebrity-real-estate/taylor-swift-former-beverly-hills-home-where-she-wrote-1989-sells/",
-      "source": "Realtor.com News",
-      "category": "real-estate",
-      "summary": "The Grammy winner reportedly worked on her hugely successful 2014 album, \"1989,\" while living at the Beverly Crest property.",
-      "published": "2026-12-18T19:44:54+00:00",
-      "fetched": "2026-12-18T21:21:03.479189+00:00"
     }
   ]
 }
