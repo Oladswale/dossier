@@ -1,6 +1,6 @@
 {
   "category": "real-estate",
-  "updated": "2026-12-30T23:00:26.776685+00:00",
+  "updated": "2026-12-31T03:59:02.569014+00:00",
   "count": 150,
   "items": [
     {
@@ -22,6 +22,16 @@
       "summary": "The estranged \"Jon and Kate Plus 8\" family moved out of the Pennsylvania home viewers saw, and members are now spread across the country.",
       "published": "2026-12-30T20:37:26+00:00",
       "fetched": "2026-12-30T23:00:26.776063+00:00"
+    },
+    {
+      "id": "8394ef23c5a92d15",
+      "title": "Forget Spring-Cleaning—Smart Homeowners Declutter in January",
+      "link": "https://www.realtor.com/advice/home-improvement/how-to-declutter-in-january/",
+      "source": "Realtor.com News",
+      "category": "real-estate",
+      "summary": "Don't wait. The start of the year is the perfect time to take stock and start decluttering your home.",
+      "published": "2026-12-30T20:01:12+00:00",
+      "fetched": "2026-12-31T03:59:02.568439+00:00"
     },
     {
       "id": "27fb102d8cd18e28",
@@ -1492,16 +1502,6 @@
       "summary": "Built in 1901 and once home to former U.S. Rep. Elizabeth Holtzman, this 6-bed Brooklyn mansion features a tiger oak staircase.",
       "published": "2026-12-19T14:13:00+00:00",
       "fetched": "2026-12-19T16:06:45.865660+00:00"
-    },
-    {
-      "id": "b25e73d94b9ff027",
-      "title": "They Checked Into This Las Vegas Hotel To Test Whether Living on the Strip Beats Paying Rent",
-      "link": "https://www.realtor.com/news/trends/cost-of-living-las-vegas-casino-cheaper-than-renting/",
-      "source": "Realtor.com News",
-      "category": "real-estate",
-      "summary": "Two travel influencers say all-inclusive casino living could cost less than keeping a home. Do the numbers add up?",
-      "published": "2026-12-19T11:04:00+00:00",
-      "fetched": "2026-12-19T16:06:45.865681+00:00"
     }
   ]
 }
