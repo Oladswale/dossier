@@ -1,8 +1,18 @@
 {
   "category": "education",
-  "updated": "2026-12-31T13:33:15.226000+00:00",
+  "updated": "2026-12-31T22:53:40.265458+00:00",
   "count": 150,
   "items": [
+    {
+      "id": "4027b92b7e4615df",
+      "title": "AI-powered approach could unlock more powerful magnets for fusion energy",
+      "link": "https://news.mit.edu/2026/ai-powered-approach-could-unlock-more-powerful-magnets-fusion-energy-1231",
+      "source": "MIT News",
+      "category": "education",
+      "summary": "MIT researchers developed a way to simulate the effect of microstructural defects in the superconducting magnets that enable smaller fusion reactors.",
+      "published": "2026-12-31T16:00:00+00:00",
+      "fetched": "2026-12-31T22:53:39.785531+00:00"
+    },
     {
       "id": "a60fc44392931c5e",
       "title": "Watch the World’s Most Popular New Year’s Eve Movie: The Soviet Rom-Com The Irony of Fate (1976)",
@@ -1492,16 +1502,6 @@
       "summary": "Earlier this month, Salon announced that it’s ceasing publication after 31 years. In its farewell address, the magazine writes: “The business realities of independent digital journalism have changed profoundly over the years. After careful consideration, we have reached the difficult decision that our publishing model is no longer sustainable.” We can sympathize.",
       "published": "2026-11-18T09:00:39+00:00",
       "fetched": "2026-11-18T14:39:42.957460+00:00"
-    },
-    {
-      "id": "02b0689a39e0cbd1",
-      "title": "Designing the next chapter for professional athletes",
-      "link": "https://news.mit.edu/2026/founders-academy-designing-next-chapter-professional-athletes-1118",
-      "source": "MIT News",
-      "category": "education",
-      "summary": "MIT Sloan student Collin Johnson, a former NFL player, worked with MIT DesignX faculty to create Founders Academy, a program to help athletes plan their futures off the field.",
-      "published": "2026-11-18T08:30:00+00:00",
-      "fetched": "2026-11-18T23:38:24.074921+00:00"
     }
   ]
 }

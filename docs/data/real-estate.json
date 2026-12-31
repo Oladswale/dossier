@@ -1,8 +1,118 @@
 {
   "category": "real-estate",
-  "updated": "2026-12-31T13:33:15.784164+00:00",
+  "updated": "2026-12-31T22:53:40.943660+00:00",
   "count": 150,
   "items": [
+    {
+      "id": "7be1a7e15c3fe854",
+      "title": "Miami Shatters Luxury Sales Records in 2026 as Cash Buyers Lead the Bidding",
+      "link": "https://www.realtor.com/news/trends/miami-luxury-home-sales-record-2026/",
+      "source": "Realtor.com News",
+      "category": "real-estate",
+      "summary": "Miami has seen an influx of wealthy AI and tech moguls, boosting its ultra-luxury market for a record-breaking year of home sales.",
+      "published": "2026-12-31T21:16:00+00:00",
+      "fetched": "2026-12-31T22:53:40.942845+00:00"
+    },
+    {
+      "id": "583fd73f39f73492",
+      "title": "Inside the Most Expensive Residential Real Estate Transactions of 2026",
+      "link": "https://www.realtor.com/news/unique-homes/most-expensive-residential-real-estate-transactions-2026/",
+      "source": "Realtor.com News",
+      "category": "real-estate",
+      "summary": "Alexander Ali of the Provenance Record has been tracking the priciest press-verified homes sold in Los Angeles, Miami, and New York City.",
+      "published": "2026-12-31T19:05:33+00:00",
+      "fetched": "2026-12-31T22:53:40.942895+00:00"
+    },
+    {
+      "id": "35ffdfa895a2ea76",
+      "title": "Why NYC’s Luxury Market Shrugged Off the ‘Mamdani Effect’ in 2026 to Hit $13 Billion in Sales",
+      "link": "https://www.realtor.com/news/trends/manhattan-new-york-luxury-market-zohran-mamdani-2026/",
+      "source": "Realtor.com News",
+      "category": "real-estate",
+      "summary": "Manhattan’s luxury real estate market had its second-biggest year ever, defying the pied-à-terre tax and high mortgage rates.",
+      "published": "2026-12-31T18:34:00+00:00",
+      "fetched": "2026-12-31T22:53:40.942931+00:00"
+    },
+    {
+      "id": "b48b1ed28599bd8d",
+      "title": "Finding Holes in Your Winter Sweaters? Pest Pros Reveal the Real Culprit in Your Closet",
+      "link": "https://www.realtor.com/advice/home-improvement/carpet-beetles-clothes-moths-closet-sweater-holes/",
+      "source": "Realtor.com News",
+      "category": "real-estate",
+      "summary": "If you notice mysterious holes in your sweaters this winter, you're probably thinking it's moths—but there are other pests to consider.",
+      "published": "2026-12-31T18:12:00+00:00",
+      "fetched": "2026-12-31T22:53:40.942964+00:00"
+    },
+    {
+      "id": "5f6d6c1aab4d8733",
+      "title": "Andy Cohen Announces Engagement to Kevin Sobieski—Weeks After Expanding His $21.3 Million New York City Real Estate Portfolio",
+      "link": "https://www.realtor.com/news/reality-tv/andy-cohen-engaged-kevin-sobieski-new-york-city-homes/",
+      "source": "Realtor.com News",
+      "category": "real-estate",
+      "summary": "Andy Cohen has announced his engagement to Kevin Sobieski just weeks after spending $3.1 million on another West Village property.",
+      "published": "2026-12-31T17:43:40+00:00",
+      "fetched": "2026-12-31T22:53:40.942996+00:00"
+    },
+    {
+      "id": "844a8d642077c91a",
+      "title": "Arnold Schwarzenegger and Ex-Wife Maria Shriver Reunite for Family Christmas Celebration as Daughter Katherine Shares Glimpse Inside At-Home Festivities",
+      "link": "https://www.realtor.com/news/celebrity-real-estate/arnold-schwarzenegger-maria-shriver-christmas-family-home-katherine/",
+      "source": "Realtor.com News",
+      "category": "real-estate",
+      "summary": "Schwarzenegger and Shriver reunited for Christmas as their daughter Katherine offered a glimpse inside the family's celebrations.",
+      "published": "2026-12-31T17:25:31+00:00",
+      "fetched": "2026-12-31T22:53:40.943025+00:00"
+    },
+    {
+      "id": "62aff78b4df200b6",
+      "title": "Mortgage Rates Climb on New Year’s Eve as Fed Signals Rate Hikes in 2027",
+      "link": "https://www.realtor.com/news/trends/mortgage-rates-this-week-december-31-2026/",
+      "source": "Realtor.com News",
+      "category": "real-estate",
+      "summary": "The final rate reading of the year lands more than a full percentage point above the last reading of 2025, when the rate averaged 6.15%.",
+      "published": "2026-12-31T17:00:00+00:00",
+      "fetched": "2026-12-31T22:53:40.943054+00:00"
+    },
+    {
+      "id": "b552c5ff66619578",
+      "title": "Andrea Bocelli Sued Over Alleged $535,000 Burglary at His Luxury Italian Villa After Guest Paid $74,000 To Rent the Property",
+      "link": "https://www.realtor.com/news/celebrity-real-estate/andrea-bocelli-italian-villa-lawsuit-burglary-tuscany/",
+      "source": "Realtor.com News",
+      "category": "real-estate",
+      "summary": "Bocelli is facing a lawsuit from a former guest who claims more than $535,000 in valuables were stolen during a stay at his Italian villa.",
+      "published": "2026-12-31T16:48:00+00:00",
+      "fetched": "2026-12-31T22:53:40.943082+00:00"
+    },
+    {
+      "id": "121611e82ff6f3f2",
+      "title": "‘Real Housewives’ Star Brandi Glanville Sues Landlord Over Alleged Sewage Issues Inside Her $4,450-a-Month Los Angeles Rental",
+      "link": "https://www.realtor.com/news/reality-tv/brandi-glanville-sues-landlord-sherman-oaks-rental-home/",
+      "source": "Realtor.com News",
+      "category": "real-estate",
+      "summary": "The former \"Real Housewives of Beverly Hills\" star alleges that her $4,450-a-month Los Angeles rental has been plagued by sewage issues.",
+      "published": "2026-12-31T15:42:57+00:00",
+      "fetched": "2026-12-31T22:53:40.943113+00:00"
+    },
+    {
+      "id": "76c5bae02d6cfa2d",
+      "title": "Where Homebuyers Got the Most Leverage in 2026: 10 Metros With the Biggest Inventory Gains",
+      "link": "https://www.realtor.com/news/trends/markets-biggest-inventory-gains-2026-seattle-washington/",
+      "source": "Realtor.com News",
+      "category": "real-estate",
+      "summary": "Nowhere was that jump sharper than in Seattle, WA, where average year-to-date active listings climbed 29.5% over 2025 through November.",
+      "published": "2026-12-31T15:33:44+00:00",
+      "fetched": "2026-12-31T22:53:40.943140+00:00"
+    },
+    {
+      "id": "86909a5503a0ad3c",
+      "title": "Buyers No Longer Want Fixed Rooms—See How Flexible Kitchens and Baths Raise Your Home’s Value",
+      "link": "https://www.realtor.com/advice/buy/fixed-rooms-vs-flexible-layouts-kitchens-bathrooms/",
+      "source": "Realtor.com News",
+      "category": "real-estate",
+      "summary": "With multi-generational living continuing to be on the rise, every room in the home needs to be flexible—including the kitchen and bathroom.",
+      "published": "2026-12-31T15:31:28+00:00",
+      "fetched": "2026-12-31T22:53:40.943172+00:00"
+    },
     {
       "id": "a33f8beebf7c7e94",
       "title": "How We’d Invest $100,000 TODAY in Real Estate (Would We?) w/One Rental at a Time",
@@ -1392,116 +1502,6 @@
       "summary": "When it comes to the future of the family home, experts agree that the tough conversation is worth having sooner rather than later.",
       "published": "2026-12-21T09:48:00+00:00",
       "fetched": "2026-12-21T13:38:55.495708+00:00"
-    },
-    {
-      "id": "7c9e6ca09a241dc8",
-      "title": "Housing Week Ahead: Spotlight on Steamboat Springs, New-Home Sales, and Mortgage Rates",
-      "link": "https://www.realtor.com/news/trends/housing-week-ahead-video-december-20-2026/",
-      "source": "Realtor.com News",
-      "category": "real-estate",
-      "summary": "The holiday week brings a lighter schedule of housing data, but there will still be several indicators and new research from Realtor.com.",
-      "published": "2026-12-21T09:32:00+00:00",
-      "fetched": "2026-12-21T13:38:55.495732+00:00"
-    },
-    {
-      "id": "85164e3d549d8d2e",
-      "title": "How to Get Your Home Ready for a Virginia Winter",
-      "link": "https://www.realtor.com/advice/hyperlocal/virginia-winter-forecast-el-nino-2027/",
-      "source": "Realtor.com News",
-      "category": "real-estate",
-      "summary": "For homeowners in Virginia, the winter forecast presents a mixed bag of conditions.",
-      "published": "2026-12-20T20:55:00+00:00",
-      "fetched": "2026-12-21T13:38:55.495751+00:00"
-    },
-    {
-      "id": "40423b7b66c1584f",
-      "title": "How to Get Your Home Ready for a Vermont Winter",
-      "link": "https://www.realtor.com/advice/hyperlocal/vermont-winter-forecast-el-nino-2027/",
-      "source": "Realtor.com News",
-      "category": "real-estate",
-      "summary": "For homeowners in Vermont, the winter forecast is split, but snow is definitely on the way.",
-      "published": "2026-12-20T19:53:00+00:00",
-      "fetched": "2026-12-21T13:38:55.495769+00:00"
-    },
-    {
-      "id": "3de6742eaf0ed3a6",
-      "title": "How to Get Your Home Ready for a Utah Winter",
-      "link": "https://www.realtor.com/advice/hyperlocal/utah-winter-forecast-2027-home-prep/",
-      "source": "Realtor.com News",
-      "category": "real-estate",
-      "summary": "After a steady stream of storms made the fall the wettest in state history, Utah is in for an eventful winter.",
-      "published": "2026-12-20T18:48:57+00:00",
-      "fetched": "2026-12-21T13:38:55.495789+00:00"
-    },
-    {
-      "id": "208c442d17868efe",
-      "title": "How to Get Your Home Ready for a Texas Winter",
-      "link": "https://www.realtor.com/advice/hyperlocal/texas-winter-forecast-2026-27-el-nino-homeowners/",
-      "source": "Realtor.com News",
-      "category": "real-estate",
-      "summary": "The chances of a White Christmas are low for most of Texas, but rain could still very much be on the way.",
-      "published": "2026-12-20T17:44:00+00:00",
-      "fetched": "2026-12-21T13:38:55.495807+00:00"
-    },
-    {
-      "id": "a9e05cb5b69664d8",
-      "title": "Why This $1.1 Million Michigan Home Looks Straight Out of Frank Lloyd Wright’s Playbook",
-      "link": "https://www.realtor.com/news/unique-homes/frank-lloyd-wright-taliesin-architects-home-st-joseph-mi/",
-      "source": "Realtor.com News",
-      "category": "real-estate",
-      "summary": "Designed by Taliesin Associated Architects in 1963, this $1.1M St. Joseph, MI home offers Frank Lloyd Wright-inspired Usonian river living.",
-      "published": "2026-12-20T16:06:00+00:00",
-      "fetched": "2026-12-20T16:24:10.881079+00:00"
-    },
-    {
-      "id": "0d875fb4a084e9bd",
-      "title": "Double A-Frame Cabin in the Catskills Hits the Market Fully Furnished for $1.2 Million",
-      "link": "https://www.realtor.com/news/unique-homes/double-a-frame-catskills-retreat-swan-lake-ny/",
-      "source": "Realtor.com News",
-      "category": "real-estate",
-      "summary": "Two A-frames form this 3,200-square-foot retreat in Swan Lake, NY, listed fully furnished for $1.198 million, with lake views and 5 acres.",
-      "published": "2026-12-20T15:30:00+00:00",
-      "fetched": "2026-12-20T16:24:10.881101+00:00"
-    },
-    {
-      "id": "74b1c3435c0634a3",
-      "title": "This $5.95 Million Mansion Near Chicago Looks Like an Aspen Ski Chalet—And Has an Indoor Basketball Court",
-      "link": "https://www.realtor.com/news/unique-homes/woodhaven-barrington-hills-aspen-chalet-estate/",
-      "source": "Realtor.com News",
-      "category": "real-estate",
-      "summary": "Tour Woodhaven, an estate on 22 acres in Barrington Hills, IL, featuring 30-foot ceilings, seven fireplaces, and an indoor court.",
-      "published": "2026-12-20T14:34:00+00:00",
-      "fetched": "2026-12-20T16:24:10.881120+00:00"
-    },
-    {
-      "id": "a498451b5092bc5d",
-      "title": "Former Cottonwood Mall Site in Utah Now Hosts $5 Million ‘Whole-Home Wellness’ Estates",
-      "link": "https://www.realtor.com/news/trends/holladay-hills-tri-pointe-development-utah/",
-      "source": "Realtor.com News",
-      "category": "real-estate",
-      "summary": "The six luxury estates are inside Holladay Hills, a 58-acre master-planned community erected atop the site of a former mall.",
-      "published": "2026-12-20T14:02:00+00:00",
-      "fetched": "2026-12-20T16:24:10.881136+00:00"
-    },
-    {
-      "id": "c9c404e8297eee1c",
-      "title": "How to Get Your Home Ready for a Tennessee Winter",
-      "link": "https://www.realtor.com/advice/hyperlocal/how-to-get-your-home-ready-for-a-tennessee-winter/",
-      "source": "Realtor.com News",
-      "category": "real-estate",
-      "summary": "Meteorologists are maintaining that the coming winter months will be heavily impacted by the ongoing super El Niño climate event. This weather pattern will create different conditions depending on where",
-      "published": "2026-12-19T21:57:00+00:00",
-      "fetched": "2026-12-20T16:24:10.881155+00:00"
-    },
-    {
-      "id": "ce6a3df4acf1f239",
-      "title": "How to Get Your Home Ready for a South Dakota Winter",
-      "link": "https://www.realtor.com/advice/hyperlocal/south-dakota-winter-forecast-el-nino-2026-2027/",
-      "source": "Realtor.com News",
-      "category": "real-estate",
-      "summary": "The coming winter months are expected to be heavily influenced by an ongoing super El Niño climate event. According to the NOAA’s U.S. Winter Outlook, this will likely result in",
-      "published": "2026-12-19T21:14:00+00:00",
-      "fetched": "2026-12-20T16:24:10.881176+00:00"
     }
   ]
 }
