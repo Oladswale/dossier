@@ -1,8 +1,18 @@
 {
   "category": "education",
-  "updated": "2026-12-31T03:59:02.050299+00:00",
+  "updated": "2026-12-31T13:33:15.226000+00:00",
   "count": 150,
   "items": [
+    {
+      "id": "a60fc44392931c5e",
+      "title": "Watch the World’s Most Popular New Year’s Eve Movie: The Soviet Rom-Com The Irony of Fate (1976)",
+      "link": "https://www.openculture.com/2026/12/watch-the-worlds-most-popular-new-years-eve-movie.html",
+      "source": "Open Culture",
+      "category": "education",
+      "summary": "Four old school buddies reunite at a bathhouse and have a drink or ten in celebration of New Year’s Eve. Since one of them has to catch a plane back home, they decide to go to the airport together. Two of them pass out there, and one of the fallen was booked on the flight, [ ]",
+      "published": "2026-12-31T09:20:29+00:00",
+      "fetched": "2026-12-31T13:33:15.225809+00:00"
+    },
     {
       "id": "2b998b9f44cba192",
       "title": "What’s Entering the Public Domain in 2027: Classic Dracula and Frankenstein Films, Babar, the Marx Brothers, Charlie Chaplin & More",
@@ -1492,16 +1502,6 @@
       "summary": "MIT Sloan student Collin Johnson, a former NFL player, worked with MIT DesignX faculty to create Founders Academy, a program to help athletes plan their futures off the field.",
       "published": "2026-11-18T08:30:00+00:00",
       "fetched": "2026-11-18T23:38:24.074921+00:00"
-    },
-    {
-      "id": "6fa4a47210c62cd4",
-      "title": "Helping AI text detectors keep up with changing conditions",
-      "link": "https://news.mit.edu/2026/helping-ai-text-detectors-keep-up-with-changing-conditions-1118",
-      "source": "MIT News",
-      "category": "education",
-      "summary": "A more flexible training method can make AI text detectors more robust when new models emerge or AI-generated text is disguised to appear human.",
-      "published": "2026-11-18T05:00:00+00:00",
-      "fetched": "2026-11-18T14:39:42.306672+00:00"
     }
   ]
 }
