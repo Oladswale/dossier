@@ -1,8 +1,38 @@
 {
   "category": "real-estate",
-  "updated": "2027-01-01T04:14:20.925195+00:00",
+  "updated": "2027-01-01T14:00:36.928037+00:00",
   "count": 150,
   "items": [
+    {
+      "id": "3ece102d08808288",
+      "title": "New Housing Laws for 2027: What Homeowners, Landlords, and Renters Need To Know",
+      "link": "https://www.realtor.com/news/real-estate-news/new-real-estate-laws-homeowners-2027/",
+      "source": "Realtor.com News",
+      "category": "real-estate",
+      "summary": "A host of new housing laws takes effect this year, including some major changes at the federal and state level.",
+      "published": "2027-01-01T10:00:00+00:00",
+      "fetched": "2027-01-01T14:00:36.927408+00:00"
+    },
+    {
+      "id": "fd9f5337ab85d0cf",
+      "title": "Resolve To Own: 5 Steps for First-Time Buyers To Get Mortgage-Ready in 2027",
+      "link": "https://www.realtor.com/news/trends/steps-first-time-buyers-mortgage-ready-this-year/",
+      "source": "Realtor.com News",
+      "category": "real-estate",
+      "summary": "If one of your resolutions for 2027 is to get yourself in position to become a first-time homebuyer, here's how to get started.",
+      "published": "2027-01-01T09:37:00+00:00",
+      "fetched": "2027-01-01T14:00:36.927447+00:00"
+    },
+    {
+      "id": "c46fff07e470ac0c",
+      "title": "I Bought 11 Acres in Texas and Turned It Into a Glamping Resort That Grossed $260,000 in a Year",
+      "link": "https://www.realtor.com/news/first-person/texas-glamping-rental-property-first-deal/",
+      "source": "Realtor.com News",
+      "category": "real-estate",
+      "summary": "He started out flipping condos, but his big break was buying land in Texas and turning into a glamping rental retreat.",
+      "published": "2027-01-01T09:23:00+00:00",
+      "fetched": "2027-01-01T14:00:36.927477+00:00"
+    },
     {
       "id": "7be1a7e15c3fe854",
       "title": "Miami Shatters Luxury Sales Records in 2026 as Cash Buyers Lead the Bidding",
@@ -1472,36 +1502,6 @@
       "summary": "The son of Cindy Crawford and Rande Gerber died on Sept. 20. He snapped up the property for $3.4 million in March 2023.",
       "published": "2026-12-21T14:45:54+00:00",
       "fetched": "2026-12-21T23:51:44.987770+00:00"
-    },
-    {
-      "id": "c25c5f1f36b25558",
-      "title": "Making $6,000+/Month from Small Multifamily Units (In Only 5 Years)",
-      "link": "https://www.biggerpockets.com/blog/real-estate-1372",
-      "source": "BiggerPockets Blog",
-      "category": "real-estate",
-      "summary": "10 years ago, Larry Frank was working as a stock trader. The stock market was all he knew. But he realized that if he wanted to achieve true financial independence, [ ]",
-      "published": "2026-12-21T12:00:41+00:00",
-      "fetched": "2026-12-21T13:38:55.268451+00:00"
-    },
-    {
-      "id": "f81d5ca7f4c23d30",
-      "title": "From Tired Renter to Landlord with 3 Units by Building Rentals (Not Buying)",
-      "link": "https://www.biggerpockets.com/blog/rookie-812",
-      "source": "BiggerPockets Blog",
-      "category": "real-estate",
-      "summary": "What if the best rental property for you isn t one you buy, but one you build? Today s guest turned the empty lot next to his first home into a brand-new [ ]",
-      "published": "2026-12-21T12:00:18+00:00",
-      "fetched": "2026-12-21T13:38:55.268485+00:00"
-    },
-    {
-      "id": "911625516a4d9870",
-      "title": "Where the Wealthy Are Buying Now: Inside 2026’s Most Resilient Luxury Real Estate Markets",
-      "link": "https://www.realtor.com/news/trends/top-luxury-housing-markets-ranking-2026/",
-      "source": "Realtor.com News",
-      "category": "real-estate",
-      "summary": "Across the country, a handful of housing markets quietly dominated the luxury real estate scene in 2026.",
-      "published": "2026-12-21T10:00:00+00:00",
-      "fetched": "2026-12-21T13:38:55.495678+00:00"
     }
   ]
 }
