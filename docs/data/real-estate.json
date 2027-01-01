@@ -1,6 +1,6 @@
 {
   "category": "real-estate",
-  "updated": "2026-12-31T22:53:40.943660+00:00",
+  "updated": "2027-01-01T04:14:20.925195+00:00",
   "count": 150,
   "items": [
     {
@@ -22,6 +22,16 @@
       "summary": "Alexander Ali of the Provenance Record has been tracking the priciest press-verified homes sold in Los Angeles, Miami, and New York City.",
       "published": "2026-12-31T19:05:33+00:00",
       "fetched": "2026-12-31T22:53:40.942895+00:00"
+    },
+    {
+      "id": "a3766f10b9ea5b6d",
+      "title": "Why NYC’s Luxury Market Shrugged Off the ‘Mamdani Effect’ in 2026 To Hit $13 Billion in Sales",
+      "link": "https://www.realtor.com/news/trends/manhattan-new-york-luxury-market-zohran-mamdani-2026/",
+      "source": "Realtor.com News",
+      "category": "real-estate",
+      "summary": "Manhattan’s luxury real estate market had its second-biggest year ever, defying the pied-à-terre tax and high mortgage rates.",
+      "published": "2026-12-31T18:34:00+00:00",
+      "fetched": "2027-01-01T04:14:20.924661+00:00"
     },
     {
       "id": "35ffdfa895a2ea76",
@@ -1492,16 +1502,6 @@
       "summary": "Across the country, a handful of housing markets quietly dominated the luxury real estate scene in 2026.",
       "published": "2026-12-21T10:00:00+00:00",
       "fetched": "2026-12-21T13:38:55.495678+00:00"
-    },
-    {
-      "id": "878df81ec68cfc27",
-      "title": "Who Gets the Family Home? How To Have the Estate Planning Talk Over Holiday Dinner Without Drama",
-      "link": "https://www.realtor.com/advice/finance/estate-planning-holiday-conversation-money-monday/",
-      "source": "Realtor.com News",
-      "category": "real-estate",
-      "summary": "When it comes to the future of the family home, experts agree that the tough conversation is worth having sooner rather than later.",
-      "published": "2026-12-21T09:48:00+00:00",
-      "fetched": "2026-12-21T13:38:55.495708+00:00"
     }
   ]
 }

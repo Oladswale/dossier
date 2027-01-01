@@ -1,8 +1,48 @@
 {
   "category": "finance",
-  "updated": "2026-12-31T22:53:25.841893+00:00",
+  "updated": "2027-01-01T04:14:06.786806+00:00",
   "count": 150,
   "items": [
+    {
+      "id": "1ce663ba56e1c4f5",
+      "title": "BREAKING: CBN extends payment data localisation deadline to Sept 2027",
+      "link": "https://nairametrics.com/2027/01/01/cbn-extends-payment-data-localisation-deadline-to-sept-2027/",
+      "source": "Nairametrics",
+      "category": "finance",
+      "summary": "The Central Bank of Nigeria (CBN) has extended the deadline for banks, fintech companies and other payment service providers to comply with its payment transaction data localisation directive by nine months, moving the compliance date from January 1, 2027, to September 30, 2027. The extension gives financial institutions additional time to complete arrangements with domestic [ ] The post BREAKING: CBN extends payment data localisation deadline to Sept 2027 appeared first on Nairametrics .",
+      "published": "2027-01-01T00:22:11+00:00",
+      "fetched": "2027-01-01T04:14:06.653751+00:00"
+    },
+    {
+      "id": "076b67fc1521a39a",
+      "title": "The year’s most popular Moneyist letter came from a Walmart worker in his 70s",
+      "link": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
+      "source": "MarketWatch Top Stories",
+      "category": "finance",
+      "summary": "Other popular letters concerned the future of Social Security and a marital dispute over an $8,000 trip to Italy.",
+      "published": "2026-12-31T23:31:00+00:00",
+      "fetched": "2027-01-01T04:14:06.331173+00:00"
+    },
+    {
+      "id": "2ccb0a87dea3d0e0",
+      "title": "How do you stack up financially against your peers? Our most-read money stories answer that question and nine more worth asking in 2027.",
+      "link": "https://www.marketwatch.com/story/how-do-you-stack-up-financially-against-your-peers-our-most-read-money-stories-answer-that-question-and-nine-more-worth-asking-in-2027-f98418ca?mod=mw_rss_topstories",
+      "source": "MarketWatch Top Stories",
+      "category": "finance",
+      "summary": "Four of MarketWatch’s top 10 personal-finance stories this year were about buying, selling or owning a home. The most popular offered readers a way to see how their wealth stacks up.",
+      "published": "2026-12-31T23:07:00+00:00",
+      "fetched": "2027-01-01T04:14:06.331217+00:00"
+    },
+    {
+      "id": "c270b046639228ea",
+      "title": "CBN gives banks till September 2027 to move transaction data home",
+      "link": "https://techcabal.com/2026/12/31/cbn-data-localisation-extension-2027/",
+      "source": "TechCabal",
+      "category": "finance",
+      "summary": "The Central Bank of Nigeria (CBN) has extended the deadline for banks and payment service providers to localise payment transaction data by nine months, moving the compliance date from January 1 to September 30, 2027. While recent inspections confirmed that domestic data centres have the capacity to host the data, the extension gives financial institutions more time to finalise contracts, test systems, and complete migrations without disrupting live payments.",
+      "published": "2026-12-31T22:43:32+00:00",
+      "fetched": "2027-01-01T04:14:06.786595+00:00"
+    },
     {
       "id": "e23047ee8bfe734b",
       "title": "Nvidia’s stock just had its worst year since 2022. Why analysts are betting on a big 2027 comeback.",
@@ -1462,46 +1502,6 @@
       "summary": "Nearly all Gulf Coast energy exports must squeeze past Cuba to reach global markets — any disruption could cause a supply glut",
       "published": "2026-12-28T20:55:00+00:00",
       "fetched": "2026-12-29T01:18:43.448824+00:00"
-    },
-    {
-      "id": "9be1a72facc4fa47",
-      "title": "The ‘Dogs of the Dow’ have lagged the S&P 500 for years. This blue-chip strategy does better.",
-      "link": "https://www.marketwatch.com/story/the-dogs-of-the-dow-have-lagged-the-s-p-500-for-years-this-blue-chip-strategy-does-better-61c5a65b?mod=mw_rss_topstories",
-      "source": "MarketWatch Top Stories",
-      "category": "finance",
-      "summary": "When picking dividend stocks, look beyond simply the yield",
-      "published": "2026-12-28T19:31:00+00:00",
-      "fetched": "2026-12-29T01:18:43.448845+00:00"
-    },
-    {
-      "id": "79d86a0c592a6fd1",
-      "title": "Medicare Advantage to cut back on drugstore freebies, from bandages to vitamins — what’s next?",
-      "link": "https://www.marketwatch.com/story/medicare-advantage-to-cut-back-on-drugstore-freebies-from-bandages-to-vitamins-whats-next-3e0ce678?mod=mw_rss_topstories",
-      "source": "MarketWatch Top Stories",
-      "category": "finance",
-      "summary": "Coverage for first aid and safety supplies dropped the most, followed by eyewear",
-      "published": "2026-12-28T19:15:00+00:00",
-      "fetched": "2026-12-29T01:18:43.448864+00:00"
-    },
-    {
-      "id": "9f2c4394970e2d03",
-      "title": "It’s not just chips — how new controls on exports to China could hit the broader AI trade",
-      "link": "https://www.marketwatch.com/story/its-not-just-chips-how-new-controls-on-exports-to-china-could-hit-the-broader-ai-trade-7a982943?mod=mw_rss_topstories",
-      "source": "MarketWatch Top Stories",
-      "category": "finance",
-      "summary": "Optical stocks are falling and rare earth stocks are rallying as Trump’s comments about the bill to restrict AI chip exports could spark retaliation from China.",
-      "published": "2026-12-28T18:13:00+00:00",
-      "fetched": "2026-12-29T01:18:43.448891+00:00"
-    },
-    {
-      "id": "361ce45d6ae7e512",
-      "title": "Nigeria’s data centres form coalition before January 1 CBN deadline",
-      "link": "https://techcabal.com/2026/12/28/nigeria-data-centres-coalition-deadline/",
-      "source": "TechCabal",
-      "category": "finance",
-      "summary": "Fifteen of Nigeria’s leading data centre and cloud providers have formed the Nigeria Digital Infrastructure Coalition to help financial institutions meet the Central Bank of Nigeria’s January 1, 2027 deadline for localising payment data. They aim to reassure banks of domestic capacity, guide migration plans, and position Nigeria as a regional cloud and AI hub.",
-      "published": "2026-12-28T17:51:24+00:00",
-      "fetched": "2026-12-29T01:18:44.544209+00:00"
     }
   ]
 }
