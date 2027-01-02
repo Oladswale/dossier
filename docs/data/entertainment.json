@@ -1,8 +1,18 @@
 {
   "category": "entertainment",
-  "updated": "2027-01-02T03:48:48.266174+00:00",
+  "updated": "2027-01-02T12:42:17.780054+00:00",
   "count": 150,
   "items": [
+    {
+      "id": "79f059221a380a46",
+      "title": "‘Spider-Man,’ ‘The Odyssey’ and ‘Avengers: Doomsday’ Drive 2026 U.K., Ireland Box Office to $1.78 Billion, Fourth-Best Year on Record",
+      "link": "https://variety.com/2027/film/box-office/spiderman-odyssey-avengers-2026-uk-ireland-box-office-1236987599/",
+      "source": "Variety",
+      "category": "entertainment",
+      "summary": "Spider-Man: Brand New Day, The Odyssey and Avengers: Doomsday carried the U.K. and Ireland box office to £1.33 billion ($1.78 billion) in 2026, up 24% on the previous year and the fourth-highest annual total the territory has recorded in sterling terms, according to Rentrak. The result is the market s best since 2019.",
+      "published": "2027-01-02T08:08:08+00:00",
+      "fetched": "2027-01-02T12:42:17.447685+00:00"
+    },
     {
       "id": "3311ce823e59504f",
       "title": "20 Best Movies New to Streaming in January: ‘Primetime,’ ‘Fjord,’ ‘Hope,’ ‘Buddy,’ ‘Frankenstein: The Reborn Cut’ and More",
@@ -1492,16 +1502,6 @@
       "summary": "Kahan showed gratitude for his fans and tremendous year, which included his \"ugly ass\" appearing on the cover of Rolling Stone this June",
       "published": "2026-12-28T22:35:44+00:00",
       "fetched": "2026-12-29T01:18:59.089524+00:00"
-    },
-    {
-      "id": "801e6c07ad6116aa",
-      "title": "‘The Wire’ Cast Speaks Out After Woman Calls Police Over Their Season 4 Reunion Photoshoot: ‘The Irony Isn’t Lost On Us’",
-      "link": "https://variety.com/2026/tv/news/the-wire-cast-white-woman-calls-cops-photoshoot-1236985169/",
-      "source": "Variety",
-      "category": "entertainment",
-      "summary": "“The Wire” actor Julito McCullum said it was “disheartening” that a recent Harlem photoshoot of him and his former co-stars was interrupted by a woman threatening to call the police over their gathering, and that the irony of the situation “isn t lost on us.” Variety reached out to McCullum, his co-stars and photographer Anthony Prince [ ]",
-      "published": "2026-12-28T21:56:15+00:00",
-      "fetched": "2026-12-29T01:18:58.863860+00:00"
     }
   ]
 }

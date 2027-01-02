@@ -1,8 +1,18 @@
 {
   "category": "education",
-  "updated": "2027-01-02T03:48:49.264525+00:00",
+  "updated": "2027-01-02T12:42:18.874319+00:00",
   "count": 150,
   "items": [
+    {
+      "id": "2e96a8cece6b034f",
+      "title": "Stewart Brand’s List of 76 Books for Rebuilding Civilization",
+      "link": "https://www.openculture.com/2027/01/stewart-brands-list-76-books-for-rebuilding-civilization.html",
+      "source": "Open Culture",
+      "category": "education",
+      "summary": "Note: With the passing of Stewart Brand, age 88, we’re resurfacing a post from our archive. It was originally published in November 2016. When the future looks dim, we can attend to the present with furious agency, spinning from task to task, forgetting for days on end to practice forethought.",
+      "published": "2027-01-02T08:25:41+00:00",
+      "fetched": "2027-01-02T12:42:18.874096+00:00"
+    },
     {
       "id": "b38d7edb2d84c44e",
       "title": "Carl Sagan’s “Cosmic Calendar” Packs the History of the Universe into One Year: New Year’s Day Begins with the Big Bang",
@@ -1492,16 +1502,6 @@
       "summary": "During his time at the Institute, Higgins has guided MIT’s physical campus through a transformative period, delivering 2030 Capital Plan projects, improving critical facilities, and advancing decarbonization.",
       "published": "2026-11-18T16:20:00+00:00",
       "fetched": "2026-11-18T23:38:24.074890+00:00"
-    },
-    {
-      "id": "5c1b4079bdd6a738",
-      "title": "The Directing Genius of Akira Kurosawa Explained",
-      "link": "https://www.openculture.com/2026/11/the-directing-genius-of-akira-kurosawa-explained.html",
-      "source": "Open Culture",
-      "category": "education",
-      "summary": "Generations of Westerners have come to appreciate Japanese cinema through the films of Akira Kurosawa, but many have been shocked to find out that Kurosawa himself isn’t as beloved in Japan as they’d imagined. It’s less that his homeland rejects him than that his work has been regarded there as a somewhat foreign taste. That [ ]",
-      "published": "2026-11-18T10:00:45+00:00",
-      "fetched": "2026-11-18T14:39:42.957402+00:00"
     }
   ]
 }
