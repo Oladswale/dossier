@@ -1,8 +1,18 @@
 {
   "category": "finance",
-  "updated": "2027-01-01T22:56:57.381938+00:00",
+  "updated": "2027-01-02T03:48:34.571232+00:00",
   "count": 150,
   "items": [
+    {
+      "id": "6f918c56ea3e756f",
+      "title": "Oil jumps in offshore trading, bitcoin slides as U.S. and Israel launch new strikes on Iran",
+      "link": "https://www.marketwatch.com/story/oil-prices-climb-bitcoin-slides-as-u-s-and-israel-launch-new-strikes-on-iran-21184e67?mod=mw_rss_topstories",
+      "source": "MarketWatch Top Stories",
+      "category": "finance",
+      "summary": "Crude prices spiked on offshore platforms like Hyperliquid, even though U.S. markets were closed for the New Year’s Day holiday.",
+      "published": "2027-01-02T02:26:00+00:00",
+      "fetched": "2027-01-02T03:48:33.915816+00:00"
+    },
     {
       "id": "27aef63bbd94ec35",
       "title": "My husband has two kids. Should they get a share of his $650,000 401(k)?",
@@ -1492,16 +1502,6 @@
       "summary": "U.S. worker engagement fell to 29% this year — the lowest it’s been since 2011.",
       "published": "2026-12-29T13:38:00+00:00",
       "fetched": "2026-12-29T14:03:26.915989+00:00"
-    },
-    {
-      "id": "684e1db7b90fc07b",
-      "title": "I’m 32 and want to invest in prediction markets. Is this a bad way to diversify my portfolio?",
-      "link": "https://www.marketwatch.com/story/im-32-and-want-to-invest-in-prediction-markets-is-this-a-bad-way-to-diversify-my-portfolio-a2a20088?mod=mw_rss_topstories",
-      "source": "MarketWatch Top Stories",
-      "category": "finance",
-      "summary": "“Would allocating 1% to 5% of my portfolio to prediction markets be prudent, and could it provide a meaningful hedge against broader market risk?”",
-      "published": "2026-12-29T13:11:00+00:00",
-      "fetched": "2026-12-29T14:03:26.916039+00:00"
     }
   ]
 }
